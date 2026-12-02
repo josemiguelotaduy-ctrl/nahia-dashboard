@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 05:17",
+ "generated": "2026-12-02 06:16",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20443,6 +20443,23 @@
      1,
      26.1,
      11.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "c": "SE",
+   "g": 61.6,
+   "s": 6.16,
+   "k": 25.0,
+   "u": "0b28e05b",
+   "r": 0,
+   "i": [
+    [
+     "Taza de caf\u00e9 c/plato Perloa, C\u00f4t\u00e9 Table",
+     10,
+     61.6,
+     25.0
     ]
    ]
   }
@@ -40937,7 +40954,7 @@
    "cogs": 0.0,
    "meta_spend": 13.72,
    "meta_clicks": 77.0,
-   "meta_impr": 2439.0,
+   "meta_impr": 2440.0,
    "meta_ic": 1.0,
    "meta_atc": 5.0,
    "meta_vc": 95.0,
@@ -40948,20 +40965,20 @@
    "google_impr": 629.0
   },
   "2026-12-02": {
-   "orders": 1.0,
-   "gross": 29.91,
-   "tax": 0.0,
-   "shipping_charged": 6.42,
-   "discounts": 2.61,
+   "orders": 2.0,
+   "gross": 91.51,
+   "tax": 12.32,
+   "shipping_charged": 12.58,
+   "discounts": 8.77,
    "refunds": 0.0,
-   "cogs": 11.0,
+   "cogs": 36.0,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 29.91,
-   "shopify_payments_orders": 1.0,
-   "sp_fees": 1.52,
+   "shopify_payments_amount": 91.51,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 6.15,
    "meta_spend": 1.07,
    "meta_clicks": 4.0,
-   "meta_impr": 73.0,
+   "meta_impr": 74.0,
    "meta_ic": 1.0,
    "meta_atc": 4.0,
    "meta_vc": 9.0
