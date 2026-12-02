@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 21:41",
+ "generated": "2026-12-02 05:17",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20409,6 +20409,40 @@
      1,
      70.0,
      29.17
+    ]
+   ]
+  },
+  {
+   "d": "2026-11-30",
+   "c": "CH",
+   "g": 67.6,
+   "s": 6.44,
+   "k": 24.5,
+   "u": "d4f64964",
+   "r": 0,
+   "i": [
+    [
+     "Kit Esencial para Amantes de Mariscos",
+     1,
+     61.16,
+     24.5
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "c": "CH",
+   "g": 29.91,
+   "s": 6.42,
+   "k": 11.0,
+   "u": "fb9b39c8",
+   "r": 0,
+   "i": [
+    [
+     "Inserto Joyero Lux, Mojoo",
+     1,
+     26.1,
+     11.0
     ]
    ]
   }
@@ -40869,30 +40903,68 @@
    "google_impr": 2983.0
   },
   "2026-11-30": {
-   "orders": 1.0,
-   "gross": 75.9,
+   "orders": 2.0,
+   "gross": 143.5,
    "tax": 14.6903,
-   "shipping_charged": 5.9,
+   "shipping_charged": 12.34,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 29.17,
+   "cogs": 53.67,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 75.9,
-   "shopify_payments_orders": 1.0,
-   "sp_fees": 1.89,
-   "meta_spend": 11.75,
-   "meta_clicks": 70.0,
-   "meta_impr": 1868.0,
+   "shopify_payments_amount": 143.5,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 4.93,
+   "meta_spend": 13.64,
+   "meta_clicks": 85.0,
+   "meta_impr": 2158.0,
    "meta_conv": 1.0,
    "meta_ic": 3.0,
    "meta_atc": 4.0,
-   "meta_vc": 84.0,
+   "meta_vc": 109.0,
    "meta_value": 75.9,
-   "google_spend": 0.68,
-   "google_clicks": 2.0,
+   "google_spend": 9.16,
+   "google_clicks": 20.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 136.0
+   "google_impr": 1268.0
+  },
+  "2026-12-01": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0,
+   "meta_spend": 13.72,
+   "meta_clicks": 77.0,
+   "meta_impr": 2439.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 95.0,
+   "google_spend": 1.39,
+   "google_clicks": 4.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 629.0
+  },
+  "2026-12-02": {
+   "orders": 1.0,
+   "gross": 29.91,
+   "tax": 0.0,
+   "shipping_charged": 6.42,
+   "discounts": 2.61,
+   "refunds": 0.0,
+   "cogs": 11.0,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 29.91,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 1.52,
+   "meta_spend": 1.07,
+   "meta_clicks": 4.0,
+   "meta_impr": 73.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 9.0
   }
  },
  "meta_campaigns": [
@@ -56893,9 +56965,9 @@
   {
    "d": "2026-11-30",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 6.64,
-   "cl": 40,
-   "vc": 44,
+   "sp": 7.38,
+   "cl": 45,
+   "vc": 56,
    "atc": 1,
    "ic": 1,
    "cv": 0,
@@ -56904,13 +56976,57 @@
   {
    "d": "2026-11-30",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 5.11,
-   "cl": 30,
-   "vc": 40,
+   "sp": 6.26,
+   "cl": 40,
+   "vc": 53,
    "atc": 3,
    "ic": 2,
    "cv": 1,
    "val": 75.9
+  },
+  {
+   "d": "2026-12-01",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 8.19,
+   "cl": 30,
+   "vc": 36,
+   "atc": 1,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-01",
+   "n": "M2_Nov2026_Retargeting_Warm_PanEU",
+   "sp": 5.53,
+   "cl": 47,
+   "vc": 59,
+   "atc": 4,
+   "ic": 1,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-02",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 1.07,
+   "cl": 4,
+   "vc": 9,
+   "atc": 4,
+   "ic": 1,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-02",
+   "n": "M2_Nov2026_Retargeting_Warm_PanEU",
+   "sp": 0.0,
+   "cl": 0,
+   "vc": 0,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
   }
  ],
  "google_campaigns": [
@@ -57557,8 +57673,16 @@
   {
    "d": "2026-11-30",
    "n": "Sales-Shopping-1",
-   "sp": 0.68,
-   "cl": 2,
+   "sp": 9.16,
+   "cl": 20,
+   "cv": 0.0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-01",
+   "n": "Sales-Shopping-1",
+   "sp": 1.39,
+   "cl": 4,
    "cv": 0.0,
    "val": 0.0
   }
