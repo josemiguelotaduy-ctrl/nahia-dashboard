@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 06:16",
+ "generated": "2026-12-03 09:55",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20462,6 +20462,144 @@
      25.0
     ]
    ]
+  },
+  {
+   "d": "2026-12-02",
+   "c": "IE",
+   "g": 40.9,
+   "s": 5.9,
+   "k": 16.0,
+   "u": "2cffbbc7",
+   "r": 0,
+   "i": [
+    [
+     "Tetera Artesanal, Leaf 1,5L",
+     1,
+     35.0,
+     16.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "c": "DE",
+   "g": 25.9,
+   "s": 5.9,
+   "k": 6.7,
+   "u": "5047c960",
+   "r": 0,
+   "i": [
+    [
+     "Botella Poisson, C\u00f4t\u00e9 Table, 1,1 L",
+     1,
+     20.0,
+     6.7
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "c": "FR",
+   "g": 42.9,
+   "s": 5.9,
+   "k": 15.52,
+   "u": "59049350",
+   "r": 0,
+   "i": [
+    [
+     "Ensaladera Costa Nova, Pearl 27cm",
+     1,
+     37.0,
+     15.52
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "c": "BE",
+   "g": 153.0,
+   "s": 0.0,
+   "k": 89.86,
+   "u": "bf8b6589",
+   "r": 0,
+   "i": [
+    [
+     "Puzle Sea Life 1000 piezas, John Derian",
+     1,
+     28.0,
+     13.51
+    ],
+    [
+     "Puzle LEGO NINJAGO 500 piezas, Chronicle Books",
+     1,
+     25.0,
+     11.49
+    ],
+    [
+     "Cabana \u2014 Casa Cabana",
+     1,
+     90.0,
+     52.7
+    ],
+    [
+     "Puzle Dancing Butterflies 750 piezas, John Derian",
+     1,
+     27.0,
+     12.16
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "c": "GB",
+   "g": 163.2,
+   "s": 0.0,
+   "k": 70.0,
+   "u": "81eb3784",
+   "r": 0,
+   "i": [
+    [
+     "Plancha Cirrus 3 Iron, Steamery",
+     1,
+     163.2,
+     70.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "c": "GB",
+   "g": 284.88,
+   "s": 0.0,
+   "k": 139.5,
+   "u": "760fc4fc",
+   "r": 0,
+   "i": [
+    [
+     "Cuenco Sopa / Cereales Costa Nova, PEARL 16cm",
+     6,
+     64.74,
+     33.54
+    ],
+    [
+     "Plato hondo Costa Nova, Rosa 24cm",
+     6,
+     86.34,
+     37.14
+    ],
+    [
+     "Plato Llano Costa Nova, Pearl 28cm",
+     6,
+     86.34,
+     37.8
+    ],
+    [
+     "Plato de postre Costa Nova, Pearl 22cm",
+     6,
+     79.14,
+     31.02
+    ]
+   ]
   }
  ],
  "days": {
@@ -40859,8 +40997,8 @@
    "meta_vc": 45.0,
    "google_spend": 21.97,
    "google_clicks": 31.0,
-   "google_conv": 1.0,
-   "google_value": 19.3529,
+   "google_conv": 1.0293,
+   "google_value": 20.4353,
    "google_impr": 2473.0
   },
   "2026-11-28": {
@@ -40952,36 +41090,68 @@
    "discounts": 0.0,
    "refunds": 0.0,
    "cogs": 0.0,
-   "meta_spend": 13.72,
-   "meta_clicks": 77.0,
-   "meta_impr": 2440.0,
+   "meta_spend": 13.73,
+   "meta_clicks": 78.0,
+   "meta_impr": 2444.0,
    "meta_ic": 1.0,
    "meta_atc": 5.0,
    "meta_vc": 95.0,
-   "google_spend": 1.39,
-   "google_clicks": 4.0,
+   "google_spend": 23.86,
+   "google_clicks": 22.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 629.0
+   "google_impr": 2265.0
   },
   "2026-12-02": {
-   "orders": 2.0,
-   "gross": 91.51,
-   "tax": 12.32,
-   "shipping_charged": 12.58,
-   "discounts": 8.77,
+   "orders": 6.0,
+   "gross": 354.21,
+   "tax": 57.807,
+   "shipping_charged": 30.28,
+   "discounts": 25.77,
    "refunds": 0.0,
-   "cogs": 36.0,
+   "cogs": 164.08,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 91.51,
-   "shopify_payments_orders": 2.0,
-   "sp_fees": 6.15,
-   "meta_spend": 1.07,
-   "meta_clicks": 4.0,
-   "meta_impr": 74.0,
+   "shopify_payments_amount": 328.31,
+   "shopify_payments_orders": 5.0,
+   "paypal_amount": 25.9,
+   "paypal_orders": 1.0,
+   "sp_fees": 12.02,
+   "paypal_fees": 1.1,
+   "meta_spend": 14.4,
+   "meta_clicks": 80.0,
+   "meta_impr": 1925.0,
+   "meta_conv": 1.0,
    "meta_ic": 1.0,
-   "meta_atc": 4.0,
-   "meta_vc": 9.0
+   "meta_atc": 6.0,
+   "meta_vc": 82.0,
+   "meta_value": 153.0,
+   "google_spend": 19.77,
+   "google_clicks": 38.0,
+   "google_conv": 3.9707,
+   "google_value": 146.2829,
+   "google_impr": 3100.0
+  },
+  "2026-12-03": {
+   "orders": 2.0,
+   "gross": 448.08,
+   "tax": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 31.68,
+   "refunds": 0.0,
+   "cogs": 209.5,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 448.08,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 26.7,
+   "meta_spend": 2.41,
+   "meta_clicks": 16.0,
+   "meta_impr": 342.0,
+   "meta_vc": 15.0,
+   "google_spend": 2.01,
+   "google_clicks": 2.0,
+   "google_conv": 1.0,
+   "google_value": 162.9566,
+   "google_impr": 242.0
   }
  },
  "meta_campaigns": [
@@ -57004,7 +57174,7 @@
   {
    "d": "2026-12-01",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 8.19,
+   "sp": 8.2,
    "cl": 30,
    "vc": 36,
    "atc": 1,
@@ -57016,7 +57186,7 @@
    "d": "2026-12-01",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
    "sp": 5.53,
-   "cl": 47,
+   "cl": 48,
    "vc": 59,
    "atc": 4,
    "ic": 1,
@@ -57026,20 +57196,42 @@
   {
    "d": "2026-12-02",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 1.07,
-   "cl": 4,
-   "vc": 9,
-   "atc": 4,
+   "sp": 8.53,
+   "cl": 50,
+   "vc": 48,
+   "atc": 6,
    "ic": 1,
-   "cv": 0,
-   "val": 0.0
+   "cv": 1,
+   "val": 153.0
   },
   {
    "d": "2026-12-02",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 0.0,
-   "cl": 0,
-   "vc": 0,
+   "sp": 5.87,
+   "cl": 30,
+   "vc": 34,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-03",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 1.74,
+   "cl": 11,
+   "vc": 9,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-03",
+   "n": "M2_Nov2026_Retargeting_Warm_PanEU",
+   "sp": 0.67,
+   "cl": 5,
+   "vc": 6,
    "atc": 0,
    "ic": 0,
    "cv": 0,
@@ -57668,8 +57860,8 @@
    "n": "Sales-Shopping-1",
    "sp": 21.97,
    "cl": 31,
-   "cv": 1.0,
-   "val": 19.35
+   "cv": 1.03,
+   "val": 20.44
   },
   {
    "d": "2026-11-28",
@@ -57698,10 +57890,26 @@
   {
    "d": "2026-12-01",
    "n": "Sales-Shopping-1",
-   "sp": 1.39,
-   "cl": 4,
+   "sp": 23.86,
+   "cl": 22,
    "cv": 0.0,
    "val": 0.0
+  },
+  {
+   "d": "2026-12-02",
+   "n": "Sales-Shopping-1",
+   "sp": 19.77,
+   "cl": 38,
+   "cv": 3.97,
+   "val": 146.28
+  },
+  {
+   "d": "2026-12-03",
+   "n": "Sales-Shopping-1",
+   "sp": 2.01,
+   "cl": 2,
+   "cv": 1.0,
+   "val": 162.96
   }
  ],
  "config": {
