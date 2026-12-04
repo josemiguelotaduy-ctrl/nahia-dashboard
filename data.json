@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 10:40",
+ "generated": "2026-12-04 16:49",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20600,6 +20600,86 @@
      31.02
     ]
    ]
+  },
+  {
+   "d": "2026-12-03",
+   "c": "GB",
+   "g": 0.0,
+   "s": 0.0,
+   "k": 0.0,
+   "u": "b025df0c",
+   "r": 0,
+   "i": [
+    [
+     "Cuchillo de mesa Pop Ivoire, Sabre Paris",
+     0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "c": "GB",
+   "g": 111.11,
+   "s": 0.0,
+   "k": 70.27,
+   "u": "928fdadd",
+   "r": 0,
+   "i": [
+    [
+     "Jazz Kissa \u2014 The Soul of Japanese Listening Culture",
+     1,
+     123.45,
+     70.27
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "c": "NL",
+   "g": 59.9,
+   "s": 5.9,
+   "k": 31.43,
+   "u": "c174e6fe",
+   "r": 0,
+   "i": [
+    [
+     "Tetera con infusor Pearl, Costa Nova",
+     1,
+     36.0,
+     16.45
+    ],
+    [
+     "Taza de t\u00e9 con plato Costa Nova, Pearl",
+     2,
+     24.0,
+     14.98
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "c": "GR",
+   "g": 104.9,
+   "s": 5.9,
+   "k": 48.0,
+   "u": "864b023f",
+   "r": 0,
+   "i": [
+    [
+     "Grifo de jard\u00edn con roseta Sand, LIVLIG",
+     1,
+     34.0,
+     14.0
+    ],
+    [
+     "Soporte de Manguera Sand, LIVLIG",
+     2,
+     76.0,
+     34.0
+    ]
+   ]
   }
  ],
  "days": {
@@ -41098,8 +41178,8 @@
    "meta_vc": 95.0,
    "google_spend": 23.86,
    "google_clicks": 22.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
+   "google_conv": 0.0293,
+   "google_value": 3.7907,
    "google_impr": 2265.0
   },
   "2026-12-02": {
@@ -41117,9 +41197,9 @@
    "paypal_orders": 1.0,
    "sp_fees": 12.02,
    "paypal_fees": 1.1,
-   "meta_spend": 14.4,
+   "meta_spend": 14.41,
    "meta_clicks": 80.0,
-   "meta_impr": 1925.0,
+   "meta_impr": 1926.0,
    "meta_conv": 1.0,
    "meta_ic": 1.0,
    "meta_atc": 6.0,
@@ -41129,29 +41209,59 @@
    "google_clicks": 38.0,
    "google_conv": 3.9707,
    "google_value": 146.2829,
-   "google_impr": 3100.0
+   "google_impr": 3099.0
   },
   "2026-12-03": {
-   "orders": 2.0,
+   "orders": 3.0,
    "gross": 448.08,
    "tax": 0.0,
    "shipping_charged": 0.0,
    "discounts": 31.68,
-   "refunds": 0.0,
+   "refunds": 129.66,
    "cogs": 209.5,
    "repeat_orders": 0.0,
    "shopify_payments_amount": 448.08,
    "shopify_payments_orders": 2.0,
+   "paypal_amount": 0.0,
+   "paypal_orders": 1.0,
    "sp_fees": 26.7,
-   "meta_spend": 3.26,
-   "meta_clicks": 19.0,
-   "meta_impr": 408.0,
-   "meta_vc": 18.0,
-   "google_spend": 2.01,
-   "google_clicks": 2.0,
+   "paypal_fees": 4.83,
+   "meta_spend": 12.01,
+   "meta_clicks": 79.0,
+   "meta_impr": 2023.0,
+   "meta_atc": 2.0,
+   "meta_vc": 79.0,
+   "google_spend": 19.04,
+   "google_clicks": 32.0,
+   "google_conv": 1.9707,
+   "google_value": 288.7458,
+   "google_impr": 1954.0
+  },
+  "2026-12-04": {
+   "orders": 3.0,
+   "gross": 275.91,
+   "tax": 30.6991,
+   "shipping_charged": 11.8,
+   "discounts": 29.34,
+   "refunds": 0.0,
+   "cogs": 149.7,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 171.01,
+   "shopify_payments_orders": 2.0,
+   "paypal_amount": 104.9,
+   "paypal_orders": 1.0,
+   "sp_fees": 6.51,
+   "meta_spend": 11.43,
+   "meta_clicks": 96.0,
+   "meta_impr": 2207.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 79.0,
+   "google_spend": 4.23,
+   "google_clicks": 7.0,
    "google_conv": 1.0,
-   "google_value": 162.9566,
-   "google_impr": 242.0
+   "google_value": 111.1451,
+   "google_impr": 290.0
   }
  },
  "meta_campaigns": [
@@ -57207,7 +57317,7 @@
   {
    "d": "2026-12-02",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 5.87,
+   "sp": 5.88,
    "cl": 30,
    "vc": 34,
    "atc": 0,
@@ -57218,10 +57328,10 @@
   {
    "d": "2026-12-03",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 1.87,
-   "cl": 11,
-   "vc": 10,
-   "atc": 0,
+   "sp": 7.27,
+   "cl": 42,
+   "vc": 39,
+   "atc": 2,
    "ic": 0,
    "cv": 0,
    "val": 0.0
@@ -57229,9 +57339,31 @@
   {
    "d": "2026-12-03",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 0.88,
-   "cl": 8,
-   "vc": 8,
+   "sp": 4.74,
+   "cl": 37,
+   "vc": 40,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-04",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 6.16,
+   "cl": 60,
+   "vc": 50,
+   "atc": 4,
+   "ic": 1,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-04",
+   "n": "M2_Nov2026_Retargeting_Warm_PanEU",
+   "sp": 5.27,
+   "cl": 36,
+   "vc": 29,
    "atc": 0,
    "ic": 0,
    "cv": 0,
@@ -57892,8 +58024,8 @@
    "n": "Sales-Shopping-1",
    "sp": 23.86,
    "cl": 22,
-   "cv": 0.0,
-   "val": 0.0
+   "cv": 0.03,
+   "val": 3.79
   },
   {
    "d": "2026-12-02",
@@ -57906,10 +58038,18 @@
   {
    "d": "2026-12-03",
    "n": "Sales-Shopping-1",
-   "sp": 2.01,
-   "cl": 2,
+   "sp": 19.04,
+   "cl": 32,
+   "cv": 1.97,
+   "val": 288.75
+  },
+  {
+   "d": "2026-12-04",
+   "n": "Sales-Shopping-1",
+   "sp": 4.23,
+   "cl": 7,
    "cv": 1.0,
-   "val": 162.96
+   "val": 111.15
   }
  ],
  "config": {
