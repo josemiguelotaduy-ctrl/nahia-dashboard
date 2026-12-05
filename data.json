@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 17:34",
+ "generated": "2026-12-05 10:55",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20680,6 +20680,29 @@
      34.0
     ]
    ]
+  },
+  {
+   "d": "2026-12-04",
+   "c": "GB",
+   "g": 110.7,
+   "s": 22.19,
+   "k": 46.41,
+   "u": "47d4ce17",
+   "r": 0,
+   "i": [
+    [
+     "Taza de t\u00e9 con plato Costa Nova, Pearl",
+     4,
+     57.56,
+     29.96
+    ],
+    [
+     "Tetera con infusor Pearl, Costa Nova",
+     1,
+     40.79,
+     16.45
+    ]
+   ]
   }
  ],
  "days": {
@@ -41233,35 +41256,55 @@
    "meta_vc": 79.0,
    "google_spend": 19.04,
    "google_clicks": 32.0,
-   "google_conv": 1.9707,
-   "google_value": 288.7458,
+   "google_conv": 2.9707,
+   "google_value": 377.2303,
    "google_impr": 1954.0
   },
   "2026-12-04": {
-   "orders": 3.0,
-   "gross": 275.91,
+   "orders": 4.0,
+   "gross": 386.61,
    "tax": 30.6991,
-   "shipping_charged": 11.8,
-   "discounts": 29.34,
+   "shipping_charged": 33.99,
+   "discounts": 39.18,
    "refunds": 0.0,
-   "cogs": 149.7,
+   "cogs": 196.11,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 171.01,
-   "shopify_payments_orders": 2.0,
+   "shopify_payments_amount": 281.71,
+   "shopify_payments_orders": 3.0,
    "paypal_amount": 104.9,
    "paypal_orders": 1.0,
-   "sp_fees": 6.51,
-   "meta_spend": 11.9,
-   "meta_clicks": 102.0,
-   "meta_impr": 2315.0,
+   "sp_fees": 12.52,
+   "paypal_fees": 3.39,
+   "meta_spend": 16.65,
+   "meta_clicks": 147.0,
+   "meta_impr": 3110.0,
    "meta_ic": 1.0,
-   "meta_atc": 4.0,
-   "meta_vc": 83.0,
-   "google_spend": 4.23,
-   "google_clicks": 7.0,
-   "google_conv": 1.0,
-   "google_value": 111.1451,
-   "google_impr": 290.0
+   "meta_atc": 7.0,
+   "meta_vc": 147.0,
+   "google_spend": 20.98,
+   "google_clicks": 26.0,
+   "google_conv": 2.0,
+   "google_value": 165.1451,
+   "google_impr": 994.0
+  },
+  "2026-12-05": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0,
+   "meta_spend": 5.76,
+   "meta_clicks": 38.0,
+   "meta_impr": 844.0,
+   "meta_ic": 1.0,
+   "meta_atc": 3.0,
+   "meta_vc": 28.0,
+   "google_spend": 0.59,
+   "google_clicks": 3.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 385.0
   }
  },
  "meta_campaigns": [
@@ -57350,10 +57393,10 @@
   {
    "d": "2026-12-04",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 6.42,
-   "cl": 61,
-   "vc": 52,
-   "atc": 4,
+   "sp": 8.86,
+   "cl": 85,
+   "vc": 89,
+   "atc": 7,
    "ic": 1,
    "cv": 0,
    "val": 0.0
@@ -57361,11 +57404,33 @@
   {
    "d": "2026-12-04",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 5.48,
-   "cl": 41,
-   "vc": 31,
+   "sp": 7.79,
+   "cl": 62,
+   "vc": 58,
    "atc": 0,
    "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-05",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 3.02,
+   "cl": 23,
+   "vc": 16,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-05",
+   "n": "M2_Nov2026_Retargeting_Warm_PanEU",
+   "sp": 2.74,
+   "cl": 15,
+   "vc": 12,
+   "atc": 3,
+   "ic": 1,
    "cv": 0,
    "val": 0.0
   }
@@ -58040,16 +58105,24 @@
    "n": "Sales-Shopping-1",
    "sp": 19.04,
    "cl": 32,
-   "cv": 1.97,
-   "val": 288.75
+   "cv": 2.97,
+   "val": 377.23
   },
   {
    "d": "2026-12-04",
    "n": "Sales-Shopping-1",
-   "sp": 4.23,
-   "cl": 7,
-   "cv": 1.0,
-   "val": 111.15
+   "sp": 20.98,
+   "cl": 26,
+   "cv": 2.0,
+   "val": 165.15
+  },
+  {
+   "d": "2026-12-05",
+   "n": "Sales-Shopping-1",
+   "sp": 0.59,
+   "cl": 3,
+   "cv": 0.0,
+   "val": 0.0
   }
  ],
  "config": {
