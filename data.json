@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 10:55",
+ "generated": "2026-12-05 17:18",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20703,6 +20703,35 @@
      16.45
     ]
    ]
+  },
+  {
+   "d": "2026-12-05",
+   "c": "FI",
+   "g": 147.9,
+   "s": 9.9,
+   "k": 59.81,
+   "u": "83dc6125",
+   "r": 0,
+   "i": [
+    [
+     "Ensaladera Perloa 21 cm, C\u00f4t\u00e9 Table",
+     1,
+     20.0,
+     9.7
+    ],
+    [
+     "Copa de vino \"Abeille\", 240 ml",
+     6,
+     48.0,
+     20.94
+    ],
+    [
+     "Jarra De Servicio Oiseaux, Casa L\u00f3pez (Paris)",
+     1,
+     70.0,
+     29.17
+    ]
+   ]
   }
  ],
  "days": {
@@ -41288,18 +41317,23 @@
    "google_impr": 994.0
   },
   "2026-12-05": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
+   "orders": 1.0,
+   "gross": 147.9,
+   "tax": 29.58,
+   "shipping_charged": 9.9,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0,
-   "meta_spend": 5.76,
-   "meta_clicks": 38.0,
-   "meta_impr": 844.0,
+   "cogs": 59.81,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 147.9,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 7.73,
+   "meta_spend": 9.56,
+   "meta_clicks": 58.0,
+   "meta_impr": 1413.0,
    "meta_ic": 1.0,
    "meta_atc": 3.0,
-   "meta_vc": 28.0,
+   "meta_vc": 64.0,
    "google_spend": 0.59,
    "google_clicks": 3.0,
    "google_conv": 0.0,
@@ -57415,9 +57449,9 @@
   {
    "d": "2026-12-05",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 3.02,
-   "cl": 23,
-   "vc": 16,
+   "sp": 4.99,
+   "cl": 38,
+   "vc": 49,
    "atc": 0,
    "ic": 0,
    "cv": 0,
@@ -57426,9 +57460,9 @@
   {
    "d": "2026-12-05",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 2.74,
-   "cl": 15,
-   "vc": 12,
+   "sp": 4.57,
+   "cl": 20,
+   "vc": 15,
    "atc": 3,
    "ic": 1,
    "cv": 0,
