@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 17:18",
+ "generated": "2026-12-05 17:43",
  "start": "2022-08-01",
  "orders": [
   {
@@ -41328,9 +41328,9 @@
    "shopify_payments_amount": 147.9,
    "shopify_payments_orders": 1.0,
    "sp_fees": 7.73,
-   "meta_spend": 9.56,
-   "meta_clicks": 58.0,
-   "meta_impr": 1413.0,
+   "meta_spend": 9.8,
+   "meta_clicks": 59.0,
+   "meta_impr": 1441.0,
    "meta_ic": 1.0,
    "meta_atc": 3.0,
    "meta_vc": 64.0,
@@ -57449,7 +57449,7 @@
   {
    "d": "2026-12-05",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 4.99,
+   "sp": 5.17,
    "cl": 38,
    "vc": 49,
    "atc": 0,
@@ -57460,8 +57460,8 @@
   {
    "d": "2026-12-05",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 4.57,
-   "cl": 20,
+   "sp": 4.63,
+   "cl": 21,
    "vc": 15,
    "atc": 3,
    "ic": 1,
