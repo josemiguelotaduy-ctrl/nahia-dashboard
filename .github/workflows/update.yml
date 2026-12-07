@@ -1,9 +1,9 @@
 name: Update dashboard
 on:
   schedule:
-    # 09:00 Madrid (08:00 UTC en invierno UTC+1, 07:00 UTC en verano UTC+2)
-    - cron: "0 7 * * *"
-    - cron: "0 8 * * *"
+    # 07:37 UTC = 08:37 Madrid en invierno (09:37 en verano).
+    # Evitamos el minuto :00 porque GitHub retrasa horas los crons en punto.
+    - cron: "37 7 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
