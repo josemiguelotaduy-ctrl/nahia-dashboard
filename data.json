@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 16:12",
+ "generated": "2026-12-07 19:30",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20880,6 +20880,23 @@
      6.19
     ]
    ]
+  },
+  {
+   "d": "2026-12-07",
+   "c": "GR",
+   "g": 54.7,
+   "s": 16.9,
+   "k": 19.15,
+   "u": "1b9534ed",
+   "r": 0,
+   "i": [
+    [
+     "Jarra Bordemer, C\u00f4t\u00e9 Table 4L",
+     1,
+     42.0,
+     19.15
+    ]
+   ]
   }
  ],
  "days": {
@@ -41515,22 +41532,22 @@
    "google_impr": 1792.0
   },
   "2026-12-07": {
-   "orders": 2.0,
-   "gross": 245.7,
-   "tax": 42.6422,
-   "shipping_charged": 5.9,
-   "discounts": 25.2,
+   "orders": 3.0,
+   "gross": 300.4,
+   "tax": 53.2293,
+   "shipping_charged": 22.8,
+   "discounts": 29.4,
    "refunds": 0.0,
-   "cogs": 122.54,
+   "cogs": 141.69,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 245.7,
-   "shopify_payments_orders": 2.0,
-   "sp_fees": 8.26,
-   "meta_spend": 5.47,
-   "meta_clicks": 30.0,
-   "meta_impr": 1093.0,
+   "shopify_payments_amount": 300.4,
+   "shopify_payments_orders": 3.0,
+   "sp_fees": 9.71,
+   "meta_spend": 7.75,
+   "meta_clicks": 37.0,
+   "meta_impr": 1334.0,
    "meta_atc": 1.0,
-   "meta_vc": 34.0,
+   "meta_vc": 35.0,
    "google_spend": 3.84,
    "google_clicks": 7.0,
    "google_conv": 0.0,
@@ -57690,9 +57707,9 @@
   {
    "d": "2026-12-07",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 3.11,
-   "cl": 19,
-   "vc": 23,
+   "sp": 3.24,
+   "cl": 20,
+   "vc": 24,
    "atc": 1,
    "ic": 0,
    "cv": 0,
@@ -57701,9 +57718,20 @@
   {
    "d": "2026-12-07",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 2.36,
+   "sp": 2.43,
    "cl": 11,
    "vc": 11,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-07",
+   "n": "M3_Dec2026_AdvantagePlus_ABTest",
+   "sp": 2.08,
+   "cl": 6,
+   "vc": 0,
    "atc": 0,
    "ic": 0,
    "cv": 0,
