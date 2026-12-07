@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 17:44",
+ "generated": "2026-12-07 16:12",
  "start": "2022-08-01",
  "orders": [
   {
@@ -11971,7 +11971,7 @@
    "c": "IT",
    "g": 1596.0,
    "s": 0.0,
-   "k": 798.04,
+   "k": 800.68,
    "u": "e9ed005c",
    "r": 0,
    "i": [
@@ -11991,7 +11991,7 @@
      "Fuente Oval Costa Nova, Pearl 50cm.",
      2,
      78.0,
-     47.18
+     49.82
     ],
     [
      "Plato Llano Costa Nova, Pearl 28cm",
@@ -13487,7 +13487,7 @@
    "c": "DE",
    "g": 283.0,
    "s": 0.0,
-   "k": 142.47,
+   "k": 143.79,
    "u": "ffa0e7d1",
    "r": 0,
    "i": [
@@ -13519,7 +13519,7 @@
      "Fuente Oval Costa Nova, Pearl 50cm.",
      1,
      39.0,
-     23.59
+     24.91
     ],
     [
      "Plato de pan Pearl, Costa Nova",
@@ -17944,7 +17944,7 @@
    "c": "ES",
    "g": 39.0,
    "s": 0.0,
-   "k": 23.59,
+   "k": 24.91,
    "u": "c0fd097d",
    "r": 0,
    "i": [
@@ -17952,7 +17952,7 @@
      "Fuente Oval Costa Nova, Pearl 50cm.",
      1,
      39.0,
-     23.59
+     24.91
     ]
    ]
   },
@@ -20798,6 +20798,86 @@
      2,
      68.0,
      28.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-06",
+   "c": "GB",
+   "g": 108.55,
+   "s": 22.19,
+   "k": 49.82,
+   "u": "9991faf2",
+   "r": 0,
+   "i": [
+    [
+     "Fuente Oval Costa Nova, Pearl 50cm",
+     2,
+     86.36,
+     49.82
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-06",
+   "c": "ES",
+   "g": 0.0,
+   "s": 0.0,
+   "k": 9.45,
+   "u": "c193f435",
+   "r": 1,
+   "i": [
+    [
+     "Taza de cer\u00e1mica \"Abeille\", 52 cl",
+     1,
+     0.0,
+     9.45
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ES",
+   "g": 226.8,
+   "s": 0.0,
+   "k": 116.35,
+   "u": "29a7ada1",
+   "r": 0,
+   "i": [
+    [
+     "Soporte de Manguera Sand, LIVLIG",
+     2,
+     76.0,
+     34.0
+    ],
+    [
+     "Grifo de jard\u00edn con roseta Sand, LIVLIG",
+     4,
+     136.0,
+     56.0
+    ],
+    [
+     "The Gourmand \u2014 The Gourmand\u2019s Lemon",
+     1,
+     40.0,
+     26.35
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ES",
+   "g": 18.9,
+   "s": 5.9,
+   "k": 6.19,
+   "u": "28ecbcf6",
+   "r": 0,
+   "i": [
+    [
+     "Plato hondo Costa Nova, Rosa 24cm",
+     1,
+     13.0,
+     6.19
     ]
    ]
   }
@@ -41329,7 +41409,7 @@
    "google_clicks": 38.0,
    "google_conv": 3.9707,
    "google_value": 146.2829,
-   "google_impr": 3099.0
+   "google_impr": 3098.0
   },
   "2026-12-03": {
    "orders": 3.0,
@@ -41409,30 +41489,53 @@
    "google_impr": 3812.0
   },
   "2026-12-06": {
-   "orders": 3.0,
-   "gross": 144.7,
+   "orders": 5.0,
+   "gross": 253.25,
    "tax": 25.1132,
-   "shipping_charged": 17.7,
-   "discounts": 0.0,
+   "shipping_charged": 39.89,
+   "discounts": 21.0,
    "refunds": 0.0,
-   "cogs": 53.49,
-   "repeat_orders": 0.0,
-   "shopify_payments_amount": 144.7,
-   "shopify_payments_orders": 3.0,
-   "sp_fees": 2.96,
-   "meta_spend": 12.9,
-   "meta_clicks": 83.0,
-   "meta_impr": 1597.0,
+   "cogs": 110.12,
+   "repeat_orders": 1.0,
+   "shopify_payments_amount": 253.25,
+   "shopify_payments_orders": 5.0,
+   "sp_fees": 8.86,
+   "meta_spend": 17.26,
+   "meta_clicks": 121.0,
+   "meta_impr": 2389.0,
    "meta_conv": 1.0,
    "meta_ic": 4.0,
-   "meta_atc": 11.0,
-   "meta_vc": 80.0,
+   "meta_atc": 12.0,
+   "meta_vc": 143.0,
    "meta_value": 73.9,
-   "google_spend": 11.85,
-   "google_clicks": 4.0,
+   "google_spend": 19.4,
+   "google_clicks": 17.0,
+   "google_conv": 1.0,
+   "google_value": 25.0,
+   "google_impr": 1792.0
+  },
+  "2026-12-07": {
+   "orders": 2.0,
+   "gross": 245.7,
+   "tax": 42.6422,
+   "shipping_charged": 5.9,
+   "discounts": 25.2,
+   "refunds": 0.0,
+   "cogs": 122.54,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 245.7,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 8.26,
+   "meta_spend": 5.47,
+   "meta_clicks": 30.0,
+   "meta_impr": 1093.0,
+   "meta_atc": 1.0,
+   "meta_vc": 34.0,
+   "google_spend": 3.84,
+   "google_clicks": 7.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 420.0
+   "google_impr": 294.0
   }
  },
  "meta_campaigns": [
@@ -57565,10 +57668,10 @@
   {
    "d": "2026-12-06",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 6.91,
-   "cl": 45,
-   "vc": 47,
-   "atc": 1,
+   "sp": 9.87,
+   "cl": 67,
+   "vc": 91,
+   "atc": 2,
    "ic": 0,
    "cv": 0,
    "val": 0.0
@@ -57576,13 +57679,35 @@
   {
    "d": "2026-12-06",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 5.99,
-   "cl": 38,
-   "vc": 33,
+   "sp": 7.39,
+   "cl": 54,
+   "vc": 52,
    "atc": 10,
    "ic": 4,
    "cv": 1,
    "val": 73.9
+  },
+  {
+   "d": "2026-12-07",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 3.11,
+   "cl": 19,
+   "vc": 23,
+   "atc": 1,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-07",
+   "n": "M2_Nov2026_Retargeting_Warm_PanEU",
+   "sp": 2.36,
+   "cl": 11,
+   "vc": 11,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
   }
  ],
  "google_campaigns": [
@@ -58277,8 +58402,16 @@
   {
    "d": "2026-12-06",
    "n": "Sales-Shopping-1",
-   "sp": 11.85,
-   "cl": 4,
+   "sp": 19.4,
+   "cl": 17,
+   "cv": 1.0,
+   "val": 25.0
+  },
+  {
+   "d": "2026-12-07",
+   "n": "Sales-Shopping-1",
+   "sp": 3.84,
+   "cl": 7,
    "cv": 0.0,
    "val": 0.0
   }
