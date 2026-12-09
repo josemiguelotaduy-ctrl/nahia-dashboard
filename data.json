@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 21:51",
+ "generated": "2026-12-09 09:57",
  "start": "2022-08-01",
  "orders": [
   {
@@ -41426,7 +41426,7 @@
    "google_clicks": 38.0,
    "google_conv": 3.9707,
    "google_value": 146.2829,
-   "google_impr": 3098.0
+   "google_impr": 3097.0
   },
   "2026-12-03": {
    "orders": 3.0,
@@ -41561,16 +41561,33 @@
    "discounts": 0.0,
    "refunds": 0.0,
    "cogs": 0.0,
-   "meta_spend": 14.14,
-   "meta_clicks": 88.0,
-   "meta_impr": 2087.0,
+   "meta_spend": 15.11,
+   "meta_clicks": 97.0,
+   "meta_impr": 2285.0,
    "meta_ic": 1.0,
-   "meta_vc": 74.0,
-   "google_spend": 2.17,
-   "google_clicks": 3.0,
+   "meta_vc": 84.0,
+   "google_spend": 19.24,
+   "google_clicks": 34.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 289.0
+   "google_impr": 3045.0
+  },
+  "2026-12-09": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0,
+   "meta_spend": 3.62,
+   "meta_clicks": 22.0,
+   "meta_impr": 687.0,
+   "meta_vc": 21.0,
+   "google_spend": 0.4,
+   "google_clicks": 4.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 351.0
   }
  },
  "meta_campaigns": [
@@ -57769,8 +57786,8 @@
   {
    "d": "2026-12-08",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 6.08,
-   "cl": 28,
+   "sp": 6.38,
+   "cl": 29,
    "vc": 23,
    "atc": 0,
    "ic": 1,
@@ -57780,9 +57797,31 @@
   {
    "d": "2026-12-08",
    "n": "M3_Dec2026_AdvantagePlus_ABTest",
-   "sp": 8.1,
-   "cl": 61,
-   "vc": 48,
+   "sp": 8.73,
+   "cl": 68,
+   "vc": 58,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-09",
+   "n": "M2_Nov2026_Retargeting_Warm_PanEU",
+   "sp": 0.41,
+   "cl": 2,
+   "vc": 4,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-09",
+   "n": "M3_Dec2026_AdvantagePlus_ABTest",
+   "sp": 3.21,
+   "cl": 20,
+   "vc": 17,
    "atc": 0,
    "ic": 0,
    "cv": 0,
@@ -58497,8 +58536,16 @@
   {
    "d": "2026-12-08",
    "n": "Sales-Shopping-1",
-   "sp": 2.17,
-   "cl": 3,
+   "sp": 19.24,
+   "cl": 34,
+   "cv": 0.0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-09",
+   "n": "Sales-Shopping-1",
+   "sp": 0.4,
+   "cl": 4,
    "cv": 0.0,
    "val": 0.0
   }
