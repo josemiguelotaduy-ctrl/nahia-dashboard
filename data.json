@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 10:35",
+ "generated": "2026-12-10 00:43",
  "start": "2022-08-01",
  "orders": [
   {
@@ -41579,15 +41579,25 @@
    "discounts": 0.0,
    "refunds": 0.0,
    "cogs": 0.0,
-   "meta_spend": 4.06,
-   "meta_clicks": 25.0,
-   "meta_impr": 776.0,
-   "meta_vc": 21.0,
+   "meta_spend": 12.48,
+   "meta_clicks": 80.0,
+   "meta_impr": 1843.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 77.0,
    "google_spend": 0.4,
    "google_clicks": 4.0,
    "google_conv": 0.0,
    "google_value": 0.0,
    "google_impr": 351.0
+  },
+  "2026-12-10": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0
   }
  },
  "meta_campaigns": [
@@ -57807,10 +57817,21 @@
   },
   {
    "d": "2026-12-09",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 0.0,
+   "cl": 0,
+   "vc": 2,
+   "atc": 0,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-09",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 0.6,
-   "cl": 3,
-   "vc": 4,
+   "sp": 4.08,
+   "cl": 25,
+   "vc": 27,
    "atc": 0,
    "ic": 0,
    "cv": 0,
@@ -57819,11 +57840,11 @@
   {
    "d": "2026-12-09",
    "n": "M3_Dec2026_AdvantagePlus_ABTest",
-   "sp": 3.46,
-   "cl": 22,
-   "vc": 17,
-   "atc": 0,
-   "ic": 0,
+   "sp": 8.4,
+   "cl": 55,
+   "vc": 48,
+   "atc": 2,
+   "ic": 1,
    "cv": 0,
    "val": 0.0
   }
