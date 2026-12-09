@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 09:57",
+ "generated": "2026-12-09 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -41579,9 +41579,9 @@
    "discounts": 0.0,
    "refunds": 0.0,
    "cogs": 0.0,
-   "meta_spend": 3.62,
-   "meta_clicks": 22.0,
-   "meta_impr": 687.0,
+   "meta_spend": 4.06,
+   "meta_clicks": 25.0,
+   "meta_impr": 776.0,
    "meta_vc": 21.0,
    "google_spend": 0.4,
    "google_clicks": 4.0,
@@ -57808,8 +57808,8 @@
   {
    "d": "2026-12-09",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 0.41,
-   "cl": 2,
+   "sp": 0.6,
+   "cl": 3,
    "vc": 4,
    "atc": 0,
    "ic": 0,
@@ -57819,8 +57819,8 @@
   {
    "d": "2026-12-09",
    "n": "M3_Dec2026_AdvantagePlus_ABTest",
-   "sp": 3.21,
-   "cl": 20,
+   "sp": 3.46,
+   "cl": 22,
    "vc": 17,
    "atc": 0,
    "ic": 0,
