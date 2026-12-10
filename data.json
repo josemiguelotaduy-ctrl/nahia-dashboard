@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 09:47",
+ "generated": "2026-12-10 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20897,6 +20897,23 @@
      19.15
     ]
    ]
+  },
+  {
+   "d": "2026-12-10",
+   "c": "DE",
+   "g": 88.9,
+   "s": 9.9,
+   "k": 31.6,
+   "u": "3c07d483",
+   "r": 0,
+   "i": [
+    [
+     "Set de P\u00f3ker Cl\u00e1sico, Printworks",
+     1,
+     79.0,
+     31.6
+    ]
+   ]
   }
  ],
  "days": {
@@ -41592,16 +41609,21 @@
    "google_impr": 1239.0
   },
   "2026-12-10": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
+   "orders": 1.0,
+   "gross": 88.9,
+   "tax": 14.1941,
+   "shipping_charged": 9.9,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0,
-   "meta_spend": 1.45,
-   "meta_clicks": 4.0,
-   "meta_impr": 180.0,
-   "meta_vc": 3.0,
+   "cogs": 31.6,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 88.9,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 4.79,
+   "meta_spend": 2.79,
+   "meta_clicks": 9.0,
+   "meta_impr": 310.0,
+   "meta_vc": 4.0,
    "google_spend": 1.55,
    "google_clicks": 6.0,
    "google_conv": 0.0,
@@ -57860,9 +57882,9 @@
   {
    "d": "2026-12-10",
    "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
-   "sp": 0.35,
-   "cl": 3,
-   "vc": 1,
+   "sp": 0.86,
+   "cl": 7,
+   "vc": 2,
    "atc": 0,
    "ic": 0,
    "cv": 0,
@@ -57871,8 +57893,8 @@
   {
    "d": "2026-12-10",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 1.1,
-   "cl": 1,
+   "sp": 1.93,
+   "cl": 2,
    "vc": 1,
    "atc": 0,
    "ic": 0,
