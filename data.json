@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 02:54",
+ "generated": "2026-12-12 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -39867,12 +39867,7 @@
    "meta_clicks": 74.0,
    "meta_impr": 1417.0,
    "meta_atc": 2.0,
-   "meta_vc": 69.0,
-   "google_spend": 25.2023,
-   "google_clicks": 54.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 342.0
+   "meta_vc": 69.0
   },
   "2026-09-13": {
    "orders": 1.0,
@@ -41521,7 +41516,7 @@
    "google_clicks": 32.0,
    "google_conv": 3.9707,
    "google_value": 604.0303,
-   "google_impr": 1954.0
+   "google_impr": 1952.0
   },
   "2026-12-04": {
    "orders": 4.0,
@@ -41572,7 +41567,7 @@
    "google_clicks": 45.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 3812.0
+   "google_impr": 3811.0
   },
   "2026-12-06": {
    "orders": 5.0,
@@ -41680,7 +41675,7 @@
    "google_clicks": 57.0,
    "google_conv": 1.0,
    "google_value": 79.0,
-   "google_impr": 4641.0
+   "google_impr": 4640.0
   },
   "2026-12-11": {
    "orders": 2.0,
@@ -41694,15 +41689,15 @@
    "paypal_amount": 224.9,
    "paypal_orders": 2.0,
    "paypal_fees": 7.22,
-   "meta_spend": 7.95,
+   "meta_spend": 8.0,
    "meta_clicks": 53.0,
-   "meta_impr": 1184.0,
+   "meta_impr": 1186.0,
    "meta_vc": 68.0,
-   "google_spend": 5.62,
-   "google_clicks": 8.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 218.0
+   "google_spend": 21.86,
+   "google_clicks": 52.0,
+   "google_conv": 1.0,
+   "google_value": 76.0,
+   "google_impr": 3400.0
   },
   "2026-12-12": {
    "orders": 0.0,
@@ -41714,7 +41709,12 @@
    "meta_spend": 0.0,
    "meta_clicks": 0.0,
    "meta_impr": 0.0,
-   "meta_vc": 6.0
+   "meta_vc": 6.0,
+   "google_spend": 1.37,
+   "google_clicks": 9.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 274.0
   }
  },
  "meta_campaigns": [
@@ -58012,7 +58012,7 @@
   {
    "d": "2026-12-11",
    "n": "M2_Nov2026_Retargeting_Warm_PanEU",
-   "sp": 2.58,
+   "sp": 2.63,
    "cl": 16,
    "vc": 18,
    "atc": 0,
@@ -58044,14 +58044,6 @@
   }
  ],
  "google_campaigns": [
-  {
-   "d": "2026-09-12",
-   "n": "PMAX",
-   "sp": 25.2,
-   "cl": 54,
-   "cv": 0.0,
-   "val": 0.0
-  },
   {
    "d": "2026-09-13",
    "n": "PMAX",
@@ -58775,8 +58767,16 @@
   {
    "d": "2026-12-11",
    "n": "Sales-Shopping-1",
-   "sp": 5.62,
-   "cl": 8,
+   "sp": 21.86,
+   "cl": 52,
+   "cv": 1.0,
+   "val": 76.0
+  },
+  {
+   "d": "2026-12-12",
+   "n": "Sales-Shopping-1",
+   "sp": 1.37,
+   "cl": 9,
    "cv": 0.0,
    "val": 0.0
   }
