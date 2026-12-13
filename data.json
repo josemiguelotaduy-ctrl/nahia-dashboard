@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 01:32",
+ "generated": "2026-12-13 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -39901,12 +39901,7 @@
    "meta_spend": 3.83,
    "meta_clicks": 6.0,
    "meta_impr": 142.0,
-   "meta_vc": 4.0,
-   "google_spend": 17.8196,
-   "google_clicks": 57.0,
-   "google_conv": 1.0,
-   "google_value": 50.4,
-   "google_impr": 1746.0
+   "meta_vc": 4.0
   },
   "2026-09-14": {
    "orders": 2.0,
@@ -41560,7 +41555,7 @@
    "google_clicks": 26.0,
    "google_conv": 2.0,
    "google_value": 165.1451,
-   "google_impr": 994.0
+   "google_impr": 993.0
   },
   "2026-12-05": {
    "orders": 2.0,
@@ -41727,11 +41722,11 @@
    "meta_clicks": 0.0,
    "meta_impr": 0.0,
    "meta_vc": 15.0,
-   "google_spend": 1.37,
-   "google_clicks": 9.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 274.0
+   "google_spend": 25.7,
+   "google_clicks": 97.0,
+   "google_conv": 1.0,
+   "google_value": 155.6824,
+   "google_impr": 6872.0
   },
   "2026-12-13": {
    "orders": 1.0,
@@ -41744,7 +41739,17 @@
    "repeat_orders": 0.0,
    "shopify_payments_amount": 177.86,
    "shopify_payments_orders": 1.0,
-   "sp_fees": 9.48
+   "sp_fees": 9.48,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_atc": 2.0,
+   "meta_vc": 5.0,
+   "google_spend": 2.54,
+   "google_clicks": 12.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 737.0
   }
  },
  "meta_campaigns": [
@@ -58071,17 +58076,31 @@
    "ic": 0,
    "cv": 0,
    "val": 0.0
+  },
+  {
+   "d": "2026-12-13",
+   "n": "M1_Nov2026_Prospecting_Tier1EU_Test",
+   "sp": 0.0,
+   "cl": 0,
+   "vc": 3,
+   "atc": 1,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-13",
+   "n": "M3_Dec2026_AdvantagePlus_ABTest",
+   "sp": 0.0,
+   "cl": 0,
+   "vc": 2,
+   "atc": 1,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
   }
  ],
  "google_campaigns": [
-  {
-   "d": "2026-09-13",
-   "n": "PMAX",
-   "sp": 17.82,
-   "cl": 57,
-   "cv": 1.0,
-   "val": 50.4
-  },
   {
    "d": "2026-09-14",
    "n": "PMAX",
@@ -58805,8 +58824,16 @@
   {
    "d": "2026-12-12",
    "n": "Sales-Shopping-1",
-   "sp": 1.37,
-   "cl": 9,
+   "sp": 25.7,
+   "cl": 97,
+   "cv": 1.0,
+   "val": 155.68
+  },
+  {
+   "d": "2026-12-13",
+   "n": "Sales-Shopping-1",
+   "sp": 2.54,
+   "cl": 12,
    "cv": 0.0,
    "val": 0.0
   }
