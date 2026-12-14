@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 10:35",
+ "generated": "2026-12-14 01:08",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20983,6 +20983,23 @@
      63.0
     ]
    ]
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ES",
+   "g": 37.4,
+   "s": 5.9,
+   "k": 20.95,
+   "u": "bcac2ad7",
+   "r": 0,
+   "i": [
+    [
+     "The Important Flowers Planner 2027 \u2013 Sofia Coppola",
+     1,
+     35.0,
+     20.95
+    ]
+   ]
   }
  ],
  "days": {
@@ -41729,27 +41746,35 @@
    "google_impr": 6872.0
   },
   "2026-12-13": {
-   "orders": 1.0,
-   "gross": 177.86,
-   "tax": 0.0,
-   "shipping_charged": 22.16,
-   "discounts": 0.0,
+   "orders": 2.0,
+   "gross": 215.26,
+   "tax": 6.4909,
+   "shipping_charged": 28.06,
+   "discounts": 3.5,
    "refunds": 0.0,
-   "cogs": 63.0,
+   "cogs": 83.95,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 177.86,
-   "shopify_payments_orders": 1.0,
-   "sp_fees": 9.48,
+   "shopify_payments_amount": 215.26,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 10.57,
    "meta_spend": 0.0,
    "meta_clicks": 0.0,
    "meta_impr": 0.0,
    "meta_atc": 2.0,
-   "meta_vc": 5.0,
+   "meta_vc": 9.0,
    "google_spend": 2.54,
    "google_clicks": 12.0,
    "google_conv": 0.0,
    "google_value": 0.0,
    "google_impr": 737.0
+  },
+  "2026-12-14": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0
   }
  },
  "meta_campaigns": [
@@ -58093,7 +58118,7 @@
    "n": "M3_Dec2026_AdvantagePlus_ABTest",
    "sp": 0.0,
    "cl": 0,
-   "vc": 2,
+   "vc": 6,
    "atc": 1,
    "ic": 0,
    "cv": 0,
