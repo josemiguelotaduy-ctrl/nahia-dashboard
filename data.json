@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 01:08",
+ "generated": "2026-12-14 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21000,6 +21000,23 @@
      20.95
     ]
    ]
+  },
+  {
+   "d": "2026-12-14",
+   "c": "NL",
+   "g": 44.9,
+   "s": 9.9,
+   "k": 20.95,
+   "u": "f4fc6717",
+   "r": 0,
+   "i": [
+    [
+     "The Important Flowers Planner 2027 \u2013 Sofia Coppola",
+     1,
+     35.0,
+     20.95
+    ]
+   ]
   }
  ],
  "days": {
@@ -39942,12 +39959,7 @@
    "meta_ic": 1.0,
    "meta_atc": 2.0,
    "meta_vc": 1.0,
-   "meta_value": 84.0,
-   "google_spend": 33.5411,
-   "google_clicks": 156.0,
-   "google_conv": 1.0,
-   "google_value": 88.3433,
-   "google_impr": 2029.0
+   "meta_value": 84.0
   },
   "2026-09-15": {
    "orders": 0.0,
@@ -41762,19 +41774,29 @@
    "meta_impr": 0.0,
    "meta_atc": 2.0,
    "meta_vc": 9.0,
-   "google_spend": 2.54,
-   "google_clicks": 12.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 737.0
+   "google_spend": 48.87,
+   "google_clicks": 122.0,
+   "google_conv": 1.0,
+   "google_value": 31.5,
+   "google_impr": 9097.0
   },
   "2026-12-14": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
+   "orders": 1.0,
+   "gross": 44.9,
+   "tax": 7.7926,
+   "shipping_charged": 9.9,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 20.95,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 44.9,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 1.24,
+   "google_spend": 10.16,
+   "google_clicks": 7.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 327.0
   }
  },
  "meta_campaigns": [
@@ -58127,14 +58149,6 @@
  ],
  "google_campaigns": [
   {
-   "d": "2026-09-14",
-   "n": "PMAX",
-   "sp": 33.54,
-   "cl": 156,
-   "cv": 1.0,
-   "val": 88.34
-  },
-  {
    "d": "2026-09-15",
    "n": "PMAX",
    "sp": 11.2,
@@ -58857,8 +58871,16 @@
   {
    "d": "2026-12-13",
    "n": "Sales-Shopping-1",
-   "sp": 2.54,
-   "cl": 12,
+   "sp": 48.87,
+   "cl": 122,
+   "cv": 1.0,
+   "val": 31.5
+  },
+  {
+   "d": "2026-12-14",
+   "n": "Sales-Shopping-1",
+   "sp": 10.16,
+   "cl": 7,
    "cv": 0.0,
    "val": 0.0
   }
