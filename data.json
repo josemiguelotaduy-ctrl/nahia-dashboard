@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 06:40",
+ "generated": "2026-12-15 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21068,6 +21068,23 @@
      20.95
     ]
    ]
+  },
+  {
+   "d": "2026-12-15",
+   "c": "SE",
+   "g": 60.09,
+   "s": 17.23,
+   "k": 19.15,
+   "u": "93cf67c6",
+   "r": 0,
+   "i": [
+    [
+     "Jarra Bordemer, C\u00f4t\u00e9 Table 4L",
+     1,
+     42.86,
+     19.15
+    ]
+   ]
   }
  ],
  "days": {
@@ -40022,12 +40039,7 @@
    "meta_spend": 0.0,
    "meta_clicks": 0.0,
    "meta_impr": 0.0,
-   "meta_vc": 1.0,
-   "google_spend": 11.2005,
-   "google_clicks": 45.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 2709.0
+   "meta_vc": 1.0
   },
   "2026-09-16": {
    "orders": 1.0,
@@ -41850,19 +41862,29 @@
    "meta_clicks": 0.0,
    "meta_impr": 0.0,
    "meta_vc": 4.0,
-   "google_spend": 10.16,
-   "google_clicks": 7.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 327.0
+   "google_spend": 32.5,
+   "google_clicks": 44.0,
+   "google_conv": 3.0,
+   "google_value": 126.7559,
+   "google_impr": 3048.0
   },
   "2026-12-15": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
+   "orders": 1.0,
+   "gross": 60.09,
+   "tax": 12.018,
+   "shipping_charged": 17.23,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 19.15,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 60.09,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 4.53,
+   "google_spend": 2.78,
+   "google_clicks": 10.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 466.0
   }
  },
  "meta_campaigns": [
@@ -58226,14 +58248,6 @@
  ],
  "google_campaigns": [
   {
-   "d": "2026-09-15",
-   "n": "PMAX",
-   "sp": 11.2,
-   "cl": 45,
-   "cv": 0.0,
-   "val": 0.0
-  },
-  {
    "d": "2026-09-16",
    "n": "PMAX",
    "sp": 21.85,
@@ -58956,8 +58970,16 @@
   {
    "d": "2026-12-14",
    "n": "Sales-Shopping-1",
-   "sp": 10.16,
-   "cl": 7,
+   "sp": 32.5,
+   "cl": 44,
+   "cv": 3.0,
+   "val": 126.76
+  },
+  {
+   "d": "2026-12-15",
+   "n": "Sales-Shopping-1",
+   "sp": 2.78,
+   "cl": 10,
    "cv": 0.0,
    "val": 0.0
   }
