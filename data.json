@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:35",
+ "generated": "2026-12-15 06:40",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21017,6 +21017,57 @@
      20.95
     ]
    ]
+  },
+  {
+   "d": "2026-12-14",
+   "c": "DE",
+   "g": 61.9,
+   "s": 9.9,
+   "k": 24.76,
+   "u": "39c076bd",
+   "r": 0,
+   "i": [
+    [
+     "Plato hondo Costa Nova, Rosa 24cm",
+     4,
+     52.0,
+     24.76
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "c": "BE",
+   "g": 81.9,
+   "s": 9.9,
+   "k": 31.1,
+   "u": "13ba75f6",
+   "r": 0,
+   "i": [
+    [
+     "Cubiertos de ensalada, Panda Bamboo, Sabre Paris",
+     1,
+     72.0,
+     31.1
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "c": "CH",
+   "g": 65.55,
+   "s": 25.79,
+   "k": 20.95,
+   "u": "b171e9ea",
+   "r": 0,
+   "i": [
+    [
+     "The Important Flowers Planner 2027 \u2013 Sofia Coppola",
+     1,
+     39.76,
+     20.95
+    ]
+   ]
   }
  ],
  "days": {
@@ -41781,22 +41832,37 @@
    "google_impr": 9097.0
   },
   "2026-12-14": {
-   "orders": 1.0,
-   "gross": 44.9,
-   "tax": 7.7926,
-   "shipping_charged": 9.9,
+   "orders": 4.0,
+   "gross": 254.25,
+   "tax": 31.8898,
+   "shipping_charged": 55.49,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 20.95,
+   "cogs": 97.76,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 44.9,
-   "shopify_payments_orders": 1.0,
-   "sp_fees": 1.24,
+   "shopify_payments_amount": 192.35,
+   "shopify_payments_orders": 3.0,
+   "paypal_amount": 61.9,
+   "paypal_orders": 1.0,
+   "sp_fees": 6.23,
+   "paypal_fees": 2.15,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 4.0,
    "google_spend": 10.16,
    "google_clicks": 7.0,
    "google_conv": 0.0,
    "google_value": 0.0,
    "google_impr": 327.0
+  },
+  "2026-12-15": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0
   }
  },
  "meta_campaigns": [
@@ -58142,6 +58208,17 @@
    "cl": 0,
    "vc": 6,
    "atc": 1,
+   "ic": 0,
+   "cv": 0,
+   "val": 0.0
+  },
+  {
+   "d": "2026-12-14",
+   "n": "M3_Dec2026_AdvantagePlus_ABTest",
+   "sp": 0.0,
+   "cl": 0,
+   "vc": 4,
+   "atc": 0,
    "ic": 0,
    "cv": 0,
    "val": 0.0
