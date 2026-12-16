@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 10:35",
+ "generated": "2026-12-16 20:08",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21085,6 +21085,69 @@
      19.15
     ]
    ]
+  },
+  {
+   "d": "2026-12-16",
+   "c": "BE",
+   "g": 93.9,
+   "s": 9.9,
+   "k": 38.28,
+   "u": "4a079481",
+   "r": 0,
+   "i": [
+    [
+     "Vaso agua \"Abeille\", 260 ml",
+     6,
+     42.0,
+     18.6
+    ],
+    [
+     "Vaso agua \"Abeille\", 260 ml",
+     6,
+     42.0,
+     19.68
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "c": "DK",
+   "g": 388.03,
+   "s": 0.0,
+   "k": 157.0,
+   "u": "a2d0ea9c",
+   "r": 0,
+   "i": [
+    [
+     "Bandeja Lacada Lux, Mojoo",
+     1,
+     81.73,
+     32.0
+    ],
+    [
+     "Mantel Individual Lino Majorque Glacier Blue, Casa L\u00f3pez (Paris)",
+     10,
+     306.3,
+     125.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ES",
+   "g": 120.0,
+   "s": 0.0,
+   "k": 70.27,
+   "u": "4c242421",
+   "r": 0,
+   "i": [
+    [
+     "Jazz Kissa \u2014 The Soul of Japanese Listening Culture",
+     1,
+     120.0,
+     70.27
+    ]
+   ]
   }
  ],
  "days": {
@@ -41882,12 +41945,17 @@
    "google_impr": 4250.0
   },
   "2026-12-16": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
+   "orders": 3.0,
+   "gross": 601.93,
+   "tax": 114.7291,
+   "shipping_charged": 9.9,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0,
+   "cogs": 265.55,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 601.93,
+   "shopify_payments_orders": 3.0,
+   "sp_fees": 21.38,
    "google_spend": 3.85,
    "google_clicks": 8.0,
    "google_conv": 0.0,
