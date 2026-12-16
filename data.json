@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 10:35",
+ "generated": "2026-12-16 04:56",
  "start": "2022-08-01",
  "orders": [
   {
@@ -41885,6 +41885,14 @@
    "google_conv": 0.0,
    "google_value": 0.0,
    "google_impr": 466.0
+  },
+  "2026-12-16": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0
   }
  },
  "meta_campaigns": [
