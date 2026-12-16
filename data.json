@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 04:56",
+ "generated": "2026-12-16 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -40056,12 +40056,7 @@
    "meta_spend": 0.0,
    "meta_clicks": 0.0,
    "meta_impr": 0.0,
-   "meta_vc": 1.0,
-   "google_spend": 21.8546,
-   "google_clicks": 37.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 4111.0
+   "meta_vc": 1.0
   },
   "2026-09-17": {
    "orders": 0.0,
@@ -41777,8 +41772,8 @@
    "meta_vc": 71.0,
    "google_spend": 18.89,
    "google_clicks": 57.0,
-   "google_conv": 1.0,
-   "google_value": 79.0,
+   "google_conv": 1.0199,
+   "google_value": 79.853,
    "google_impr": 4640.0
   },
   "2026-12-11": {
@@ -41816,8 +41811,8 @@
    "meta_vc": 15.0,
    "google_spend": 25.7,
    "google_clicks": 97.0,
-   "google_conv": 1.0,
-   "google_value": 155.6824,
+   "google_conv": 1.0199,
+   "google_value": 156.5355,
    "google_impr": 6872.0
   },
   "2026-12-13": {
@@ -41841,7 +41836,7 @@
    "google_clicks": 122.0,
    "google_conv": 1.0,
    "google_value": 31.5,
-   "google_impr": 9097.0
+   "google_impr": 9096.0
   },
   "2026-12-14": {
    "orders": 4.0,
@@ -41864,8 +41859,8 @@
    "meta_vc": 4.0,
    "google_spend": 32.5,
    "google_clicks": 44.0,
-   "google_conv": 3.0,
-   "google_value": 126.7559,
+   "google_conv": 3.4801,
+   "google_value": 147.3457,
    "google_impr": 3048.0
   },
   "2026-12-15": {
@@ -41880,11 +41875,11 @@
    "shopify_payments_amount": 60.09,
    "shopify_payments_orders": 1.0,
    "sp_fees": 4.53,
-   "google_spend": 2.78,
-   "google_clicks": 10.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 466.0
+   "google_spend": 36.47,
+   "google_clicks": 54.0,
+   "google_conv": 0.4801,
+   "google_value": 20.5898,
+   "google_impr": 4250.0
   },
   "2026-12-16": {
    "orders": 0.0,
@@ -41892,7 +41887,12 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "google_spend": 3.85,
+   "google_clicks": 8.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 431.0
   }
  },
  "meta_campaigns": [
@@ -58256,14 +58256,6 @@
  ],
  "google_campaigns": [
   {
-   "d": "2026-09-16",
-   "n": "PMAX",
-   "sp": 21.85,
-   "cl": 37,
-   "cv": 0.0,
-   "val": 0.0
-  },
-  {
    "d": "2026-10-06",
    "n": "Sales-Shopping-1",
    "sp": 21.55,
@@ -58948,8 +58940,8 @@
    "n": "Sales-Shopping-1",
    "sp": 18.89,
    "cl": 57,
-   "cv": 1.0,
-   "val": 79.0
+   "cv": 1.02,
+   "val": 79.85
   },
   {
    "d": "2026-12-11",
@@ -58964,8 +58956,8 @@
    "n": "Sales-Shopping-1",
    "sp": 25.7,
    "cl": 97,
-   "cv": 1.0,
-   "val": 155.68
+   "cv": 1.02,
+   "val": 156.54
   },
   {
    "d": "2026-12-13",
@@ -58980,14 +58972,22 @@
    "n": "Sales-Shopping-1",
    "sp": 32.5,
    "cl": 44,
-   "cv": 3.0,
-   "val": 126.76
+   "cv": 3.48,
+   "val": 147.35
   },
   {
    "d": "2026-12-15",
    "n": "Sales-Shopping-1",
-   "sp": 2.78,
-   "cl": 10,
+   "sp": 36.47,
+   "cl": 54,
+   "cv": 0.48,
+   "val": 20.59
+  },
+  {
+   "d": "2026-12-16",
+   "n": "Sales-Shopping-1",
+   "sp": 3.85,
+   "cl": 8,
    "cv": 0.0,
    "val": 0.0
   }
