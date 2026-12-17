@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 20:08",
+ "generated": "2026-12-17 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21148,6 +21148,40 @@
      70.27
     ]
    ]
+  },
+  {
+   "d": "2026-12-17",
+   "c": "DK",
+   "g": 35.58,
+   "s": 10.03,
+   "k": 11.0,
+   "u": "97c7139b",
+   "r": 0,
+   "i": [
+    [
+     "Inserto Joyero Lux, Mojoo",
+     1,
+     25.55,
+     11.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ES",
+   "g": 31.9,
+   "s": 5.9,
+   "k": 11.49,
+   "u": "a8735e76",
+   "r": 0,
+   "i": [
+    [
+     "Puzle libro Basquiat Bird on Money 500 piezas, Galison",
+     1,
+     26.0,
+     11.49
+    ]
+   ]
   }
  ],
  "days": {
@@ -41876,7 +41910,7 @@
    "google_clicks": 97.0,
    "google_conv": 1.0199,
    "google_value": 156.5355,
-   "google_impr": 6872.0
+   "google_impr": 6871.0
   },
   "2026-12-13": {
    "orders": 2.0,
@@ -41924,7 +41958,7 @@
    "google_clicks": 44.0,
    "google_conv": 3.4801,
    "google_value": 147.3457,
-   "google_impr": 3048.0
+   "google_impr": 3047.0
   },
   "2026-12-15": {
    "orders": 1.0,
@@ -41956,11 +41990,29 @@
    "shopify_payments_amount": 601.93,
    "shopify_payments_orders": 3.0,
    "sp_fees": 21.38,
-   "google_spend": 3.85,
-   "google_clicks": 8.0,
+   "google_spend": 31.96,
+   "google_clicks": 97.0,
+   "google_conv": 1.0,
+   "google_value": 120.0,
+   "google_impr": 7045.0
+  },
+  "2026-12-17": {
+   "orders": 2.0,
+   "gross": 67.48,
+   "tax": 12.6524,
+   "shipping_charged": 15.93,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 22.49,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 67.48,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 2.72,
+   "google_spend": 2.38,
+   "google_clicks": 9.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 431.0
+   "google_impr": 635.0
   }
  },
  "meta_campaigns": [
@@ -59054,8 +59106,16 @@
   {
    "d": "2026-12-16",
    "n": "Sales-Shopping-1",
-   "sp": 3.85,
-   "cl": 8,
+   "sp": 31.96,
+   "cl": 97,
+   "cv": 1.0,
+   "val": 120.0
+  },
+  {
+   "d": "2026-12-17",
+   "n": "Sales-Shopping-1",
+   "sp": 2.38,
+   "cl": 9,
    "cv": 0.0,
    "val": 0.0
   }
