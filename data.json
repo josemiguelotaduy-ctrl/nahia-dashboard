@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 10:35",
+ "generated": "2026-12-17 16:22",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21182,6 +21182,23 @@
      11.49
     ]
    ]
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ES",
+   "g": 32.9,
+   "s": 5.9,
+   "k": 12.16,
+   "u": "7747ccc7",
+   "r": 0,
+   "i": [
+    [
+     "Puzle Dancing Butterflies 750 piezas, John Derian",
+     1,
+     27.0,
+     12.16
+    ]
+   ]
   }
  ],
  "days": {
@@ -41997,17 +42014,17 @@
    "google_impr": 7045.0
   },
   "2026-12-17": {
-   "orders": 2.0,
-   "gross": 67.48,
-   "tax": 12.6524,
-   "shipping_charged": 15.93,
+   "orders": 3.0,
+   "gross": 100.38,
+   "tax": 18.3623,
+   "shipping_charged": 21.83,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 22.49,
+   "cogs": 34.65,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 67.48,
-   "shopify_payments_orders": 2.0,
-   "sp_fees": 2.72,
+   "shopify_payments_amount": 100.38,
+   "shopify_payments_orders": 3.0,
+   "sp_fees": 4.07,
    "google_spend": 2.38,
    "google_clicks": 9.0,
    "google_conv": 0.0,
