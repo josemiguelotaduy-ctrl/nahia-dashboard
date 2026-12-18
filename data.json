@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 16:22",
+ "generated": "2026-12-18 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21199,6 +21199,41 @@
      12.16
     ]
    ]
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ES",
+   "g": 289.0,
+   "s": 0.0,
+   "k": 136.81,
+   "u": "ead71c13",
+   "r": 1,
+   "i": [
+    [
+     "Servilleta Lino Costa Nova, BELLA",
+     14,
+     210.0,
+     102.76
+    ],
+    [
+     "Cuaderno de lino Rose Dust, Tinne+Mia",
+     1,
+     20.0,
+     9.05
+    ],
+    [
+     "Puzle Dinner with Monet 1000 piezas, Thames & Hudson",
+     1,
+     32.0,
+     12.84
+    ],
+    [
+     "Puzle The World of Hercule Poirot 1000 piezas, Laurence King",
+     1,
+     27.0,
+     12.16
+    ]
+   ]
   }
  ],
  "days": {
@@ -41950,7 +41985,7 @@
    "google_clicks": 122.0,
    "google_conv": 1.0,
    "google_value": 31.5,
-   "google_impr": 9096.0
+   "google_impr": 9095.0
   },
   "2026-12-14": {
    "orders": 4.0,
@@ -41975,7 +42010,7 @@
    "google_clicks": 44.0,
    "google_conv": 3.4801,
    "google_value": 147.3457,
-   "google_impr": 3047.0
+   "google_impr": 3045.0
   },
   "2026-12-15": {
    "orders": 1.0,
@@ -42014,22 +42049,35 @@
    "google_impr": 7045.0
   },
   "2026-12-17": {
-   "orders": 3.0,
-   "gross": 100.38,
-   "tax": 18.3623,
+   "orders": 4.0,
+   "gross": 389.38,
+   "tax": 68.5193,
    "shipping_charged": 21.83,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 34.65,
-   "repeat_orders": 0.0,
-   "shopify_payments_amount": 100.38,
-   "shopify_payments_orders": 3.0,
-   "sp_fees": 4.07,
-   "google_spend": 2.38,
-   "google_clicks": 9.0,
+   "cogs": 171.46,
+   "repeat_orders": 1.0,
+   "shopify_payments_amount": 389.38,
+   "shopify_payments_orders": 4.0,
+   "sp_fees": 13.62,
+   "google_spend": 36.24,
+   "google_clicks": 86.0,
+   "google_conv": 2.0,
+   "google_value": 51.5493,
+   "google_impr": 5786.0
+  },
+  "2026-12-18": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0,
+   "google_spend": 1.55,
+   "google_clicks": 2.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 635.0
+   "google_impr": 493.0
   }
  },
  "meta_campaigns": [
@@ -59131,8 +59179,16 @@
   {
    "d": "2026-12-17",
    "n": "Sales-Shopping-1",
-   "sp": 2.38,
-   "cl": 9,
+   "sp": 36.24,
+   "cl": 86,
+   "cv": 2.0,
+   "val": 51.55
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Sales-Shopping-1",
+   "sp": 1.55,
+   "cl": 2,
    "cv": 0.0,
    "val": 0.0
   }
