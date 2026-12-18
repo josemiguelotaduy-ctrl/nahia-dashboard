@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 10:35",
+ "generated": "2026-12-18 16:19",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21234,6 +21234,57 @@
      12.16
     ]
    ]
+  },
+  {
+   "d": "2026-12-18",
+   "c": "SE",
+   "g": 87.69,
+   "s": 17.27,
+   "k": 27.1,
+   "u": "f0be1917",
+   "r": 0,
+   "i": [
+    [
+     "Ajedrez Cl\u00e1sico, Printworks",
+     1,
+     70.42,
+     27.1
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "c": "FR",
+   "g": 69.9,
+   "s": 9.9,
+   "k": 28.0,
+   "u": "43d22fe3",
+   "r": 0,
+   "i": [
+    [
+     "Taza de t\u00e9 c/plato, ROYAL ALBERT x Miranda Kerr, Friendship",
+     1,
+     60.0,
+     28.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "c": "GB",
+   "g": 42.63,
+   "s": 22.15,
+   "k": 6.7,
+   "u": "7876d2f0",
+   "r": 0,
+   "i": [
+    [
+     "Botella Poisson, C\u00f4t\u00e9 Table, 1,1 L",
+     1,
+     22.75,
+     6.7
+    ]
+   ]
   }
  ],
  "days": {
@@ -42067,12 +42118,17 @@
    "google_impr": 5786.0
   },
   "2026-12-18": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
-   "discounts": 0.0,
+   "orders": 3.0,
+   "gross": 200.22,
+   "tax": 29.188,
+   "shipping_charged": 49.32,
+   "discounts": 2.27,
    "refunds": 0.0,
-   "cogs": 0.0,
+   "cogs": 61.8,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 200.22,
+   "shopify_payments_orders": 3.0,
+   "sp_fees": 8.13,
    "google_spend": 1.55,
    "google_clicks": 2.0,
    "google_conv": 0.0,
