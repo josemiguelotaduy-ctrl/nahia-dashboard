@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 16:19",
+ "generated": "2026-12-19 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21285,6 +21285,57 @@
      6.7
     ]
    ]
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ES",
+   "g": 135.0,
+   "s": 0.0,
+   "k": 65.0,
+   "u": "9c5116c8",
+   "r": 0,
+   "i": [
+    [
+     "Abanico de Lino Milos, The Viana Fan",
+     2,
+     150.0,
+     65.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "c": "SE",
+   "g": 81.61,
+   "s": 17.34,
+   "k": 29.5,
+   "u": "6bd93c23",
+   "r": 0,
+   "i": [
+    [
+     "Centro de mesa Costa Nova, Pearl 32cm",
+     1,
+     71.41,
+     29.5
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "c": "NL",
+   "g": 105.9,
+   "s": 9.9,
+   "k": 43.2,
+   "u": "55783713",
+   "r": 0,
+   "i": [
+    [
+     "Taza de t\u00e9 c/plato Perloa, C\u00f4t\u00e9 Table",
+     12,
+     96.0,
+     43.2
+    ]
+   ]
   }
  ],
  "days": {
@@ -41972,8 +42023,8 @@
    "meta_vc": 71.0,
    "google_spend": 18.89,
    "google_clicks": 57.0,
-   "google_conv": 1.0199,
-   "google_value": 79.853,
+   "google_conv": 2.0199,
+   "google_value": 214.853,
    "google_impr": 4640.0
   },
   "2026-12-11": {
@@ -42061,7 +42112,7 @@
    "google_clicks": 44.0,
    "google_conv": 3.4801,
    "google_value": 147.3457,
-   "google_impr": 3045.0
+   "google_impr": 3044.0
   },
   "2026-12-15": {
    "orders": 1.0,
@@ -42079,7 +42130,7 @@
    "google_clicks": 54.0,
    "google_conv": 0.4801,
    "google_value": 20.5898,
-   "google_impr": 4250.0
+   "google_impr": 4247.0
   },
   "2026-12-16": {
    "orders": 3.0,
@@ -42118,22 +42169,40 @@
    "google_impr": 5786.0
   },
   "2026-12-18": {
-   "orders": 3.0,
-   "gross": 200.22,
-   "tax": 29.188,
+   "orders": 4.0,
+   "gross": 335.22,
+   "tax": 52.6178,
    "shipping_charged": 49.32,
-   "discounts": 2.27,
+   "discounts": 17.27,
    "refunds": 0.0,
-   "cogs": 61.8,
+   "cogs": 126.8,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 200.22,
-   "shopify_payments_orders": 3.0,
-   "sp_fees": 8.13,
-   "google_spend": 1.55,
-   "google_clicks": 2.0,
+   "shopify_payments_amount": 335.22,
+   "shopify_payments_orders": 4.0,
+   "sp_fees": 11.27,
+   "google_spend": 37.22,
+   "google_clicks": 70.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 493.0
+   "google_impr": 5332.0
+  },
+  "2026-12-19": {
+   "orders": 2.0,
+   "gross": 187.51,
+   "tax": 34.7013,
+   "shipping_charged": 27.24,
+   "discounts": 7.14,
+   "refunds": 0.0,
+   "cogs": 72.7,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 187.51,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 8.81,
+   "google_spend": 3.41,
+   "google_clicks": 10.0,
+   "google_conv": 2.0,
+   "google_value": 159.8279,
+   "google_impr": 476.0
   }
  },
  "meta_campaigns": [
@@ -59181,8 +59250,8 @@
    "n": "Sales-Shopping-1",
    "sp": 18.89,
    "cl": 57,
-   "cv": 1.02,
-   "val": 79.85
+   "cv": 2.02,
+   "val": 214.85
   },
   {
    "d": "2026-12-11",
@@ -59243,10 +59312,18 @@
   {
    "d": "2026-12-18",
    "n": "Sales-Shopping-1",
-   "sp": 1.55,
-   "cl": 2,
+   "sp": 37.22,
+   "cl": 70,
    "cv": 0.0,
    "val": 0.0
+  },
+  {
+   "d": "2026-12-19",
+   "n": "Sales-Shopping-1",
+   "sp": 3.41,
+   "cl": 10,
+   "cv": 2.0,
+   "val": 159.83
   }
  ],
  "config": {
