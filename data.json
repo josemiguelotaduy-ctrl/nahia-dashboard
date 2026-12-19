@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 10:35",
+ "generated": "2026-12-19 15:38",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21336,6 +21336,52 @@
      43.2
     ]
    ]
+  },
+  {
+   "d": "2026-12-19",
+   "c": "SE",
+   "g": 33.7,
+   "s": 17.34,
+   "k": 7.1,
+   "u": "bfccd5a9",
+   "r": 0,
+   "i": [
+    [
+     "Salero y Pimentero Perloa, C\u00f4t\u00e9 Table",
+     1,
+     16.36,
+     7.1
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ES",
+   "g": 65.9,
+   "s": 5.9,
+   "k": 28.69,
+   "u": "ead71c13",
+   "r": 1,
+   "i": [
+    [
+     "Taza Artesanal, Crema 450 ml",
+     1,
+     15.0,
+     7.5
+    ],
+    [
+     "Puzle LEGO NINJAGO 500 piezas, Chronicle Books",
+     1,
+     25.0,
+     11.49
+    ],
+    [
+     "Ensaladera Perloa 21 cm, C\u00f4t\u00e9 Table",
+     1,
+     20.0,
+     9.7
+    ]
+   ]
   }
  ],
  "days": {
@@ -42187,17 +42233,17 @@
    "google_impr": 5332.0
   },
   "2026-12-19": {
-   "orders": 2.0,
-   "gross": 187.51,
-   "tax": 34.7013,
-   "shipping_charged": 27.24,
+   "orders": 4.0,
+   "gross": 287.11,
+   "tax": 52.8785,
+   "shipping_charged": 50.48,
    "discounts": 7.14,
    "refunds": 0.0,
-   "cogs": 72.7,
-   "repeat_orders": 0.0,
-   "shopify_payments_amount": 187.51,
-   "shopify_payments_orders": 2.0,
-   "sp_fees": 8.81,
+   "cogs": 108.49,
+   "repeat_orders": 1.0,
+   "shopify_payments_amount": 287.11,
+   "shopify_payments_orders": 4.0,
+   "sp_fees": 13.91,
    "google_spend": 3.41,
    "google_clicks": 10.0,
    "google_conv": 2.0,
