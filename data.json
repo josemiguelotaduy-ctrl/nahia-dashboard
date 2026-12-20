@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 15:38",
+ "generated": "2026-12-20 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21382,6 +21382,57 @@
      9.7
     ]
    ]
+  },
+  {
+   "d": "2026-12-19",
+   "c": "BE",
+   "g": 129.9,
+   "s": 9.9,
+   "k": 70.27,
+   "u": "ab260d02",
+   "r": 0,
+   "i": [
+    [
+     "Jazz Kissa \u2014 The Soul of Japanese Listening Culture",
+     1,
+     120.0,
+     70.27
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "c": "GR",
+   "g": 144.9,
+   "s": 16.9,
+   "k": 70.27,
+   "u": "7379b760",
+   "r": 0,
+   "i": [
+    [
+     "Jazz Kissa \u2014 The Soul of Japanese Listening Culture",
+     1,
+     128.0,
+     70.27
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ES",
+   "g": 36.9,
+   "s": 5.9,
+   "k": 12.4,
+   "u": "d90ef967",
+   "r": 0,
+   "i": [
+    [
+     "Hermano peque\u00f1o rat\u00f3n en caja de cerillas, Maileg",
+     1,
+     31.0,
+     12.4
+    ]
+   ]
   }
  ],
  "days": {
@@ -42194,7 +42245,7 @@
    "google_clicks": 97.0,
    "google_conv": 1.0,
    "google_value": 120.0,
-   "google_impr": 7045.0
+   "google_impr": 7044.0
   },
   "2026-12-17": {
    "orders": 4.0,
@@ -42233,22 +42284,43 @@
    "google_impr": 5332.0
   },
   "2026-12-19": {
-   "orders": 4.0,
-   "gross": 287.11,
-   "tax": 52.8785,
-   "shipping_charged": 50.48,
+   "orders": 6.0,
+   "gross": 561.91,
+   "tax": 103.4683,
+   "shipping_charged": 77.28,
    "discounts": 7.14,
    "refunds": 0.0,
-   "cogs": 108.49,
+   "cogs": 249.03,
    "repeat_orders": 1.0,
-   "shopify_payments_amount": 287.11,
-   "shopify_payments_orders": 4.0,
-   "sp_fees": 13.91,
-   "google_spend": 3.41,
-   "google_clicks": 10.0,
-   "google_conv": 2.0,
-   "google_value": 159.8279,
-   "google_impr": 476.0
+   "shopify_payments_amount": 417.01,
+   "shopify_payments_orders": 5.0,
+   "paypal_amount": 144.9,
+   "paypal_orders": 1.0,
+   "sp_fees": 18.37,
+   "paypal_fees": 4.55,
+   "google_spend": 31.55,
+   "google_clicks": 91.0,
+   "google_conv": 5.0,
+   "google_value": 424.165,
+   "google_impr": 11804.0
+  },
+  "2026-12-20": {
+   "orders": 1.0,
+   "gross": 36.9,
+   "tax": 6.4041,
+   "shipping_charged": 5.9,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 12.4,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 36.9,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 0.53,
+   "google_spend": 3.68,
+   "google_clicks": 9.0,
+   "google_conv": 1.0,
+   "google_value": 31.0,
+   "google_impr": 412.0
   }
  },
  "meta_campaigns": [
@@ -59366,10 +59438,18 @@
   {
    "d": "2026-12-19",
    "n": "Sales-Shopping-1",
-   "sp": 3.41,
-   "cl": 10,
-   "cv": 2.0,
-   "val": 159.83
+   "sp": 31.55,
+   "cl": 91,
+   "cv": 5.0,
+   "val": 424.17
+  },
+  {
+   "d": "2026-12-20",
+   "n": "Sales-Shopping-1",
+   "sp": 3.68,
+   "cl": 9,
+   "cv": 1.0,
+   "val": 31.0
   }
  ],
  "config": {
