@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 10:35",
+ "generated": "2026-12-22 17:09",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20432,17 +20432,17 @@
   {
    "d": "2026-12-02",
    "c": "CH",
-   "g": 29.91,
+   "g": 6.42,
    "s": 6.42,
-   "k": 11.0,
+   "k": 0.0,
    "u": "fb9b39c8",
    "r": 0,
    "i": [
     [
      "Inserto Joyero Lux, Mojoo",
-     1,
-     26.1,
-     11.0
+     0,
+     0.0,
+     0.0
     ]
    ]
   },
@@ -21448,6 +21448,23 @@
      1,
      25.0,
      11.49
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "c": "ES",
+   "g": 48.9,
+   "s": 5.9,
+   "k": 18.0,
+   "u": "927e9b7c",
+   "r": 0,
+   "i": [
+    [
+     "Cuchillo de tarta, Panda Bamboo, Sabre Paris",
+     1,
+     43.0,
+     18.0
     ]
    ]
   }
@@ -41936,7 +41953,7 @@
    "refunds": 0.0,
    "cogs": 164.08,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 328.31,
+   "shopify_payments_amount": 304.82,
    "shopify_payments_orders": 5.0,
    "paypal_amount": 25.9,
    "paypal_orders": 1.0,
@@ -42353,17 +42370,17 @@
    "google_impr": 4293.0
   },
   "2026-12-22": {
-   "orders": 1.0,
-   "gross": 28.4,
-   "tax": 4.9289,
-   "shipping_charged": 5.9,
+   "orders": 2.0,
+   "gross": 77.18,
+   "tax": 13.4157,
+   "shipping_charged": 11.8,
    "discounts": 2.5,
-   "refunds": 0.0,
-   "cogs": 11.49,
+   "refunds": 0.12,
+   "cogs": 18.49,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 28.4,
-   "shopify_payments_orders": 1.0,
-   "sp_fees": 0.9,
+   "shopify_payments_amount": 77.3,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 2.76,
    "google_spend": 0.27,
    "google_clicks": 2.0,
    "google_conv": 0.0,
