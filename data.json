@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 10:35",
+ "generated": "2026-12-23 17:00",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21484,6 +21484,41 @@
      11.49
     ]
    ]
+  },
+  {
+   "d": "2026-12-23",
+   "c": "BE",
+   "g": 384.0,
+   "s": 0.0,
+   "k": 167.8,
+   "u": "07553408",
+   "r": 0,
+   "i": [
+    [
+     "Cucharilla peque\u00f1a, Pop Ivoire, Sabre Paris",
+     4,
+     60.0,
+     26.8
+    ],
+    [
+     "Cuchara de sopa Pop Ivoire, Sabre Paris",
+     6,
+     102.0,
+     43.8
+    ],
+    [
+     "Cuchillo de mesa Pop Ivoire, Sabre Paris",
+     6,
+     120.0,
+     53.4
+    ],
+    [
+     "Tenedor de mesa Pop Ivoire, Sabre Paris",
+     6,
+     102.0,
+     43.8
+    ]
+   ]
   }
  ],
  "days": {
@@ -42388,11 +42423,11 @@
   },
   "2026-12-22": {
    "orders": 2.0,
-   "gross": 77.18,
+   "gross": 53.83,
    "tax": 13.4157,
    "shipping_charged": 11.8,
    "discounts": 2.5,
-   "refunds": 0.12,
+   "refunds": 23.47,
    "cogs": 18.49,
    "repeat_orders": 0.0,
    "shopify_payments_amount": 77.3,
@@ -42405,17 +42440,17 @@
    "google_impr": 4139.0
   },
   "2026-12-23": {
-   "orders": 1.0,
-   "gross": 30.61,
-   "tax": 5.3628,
+   "orders": 2.0,
+   "gross": 414.61,
+   "tax": 72.0074,
    "shipping_charged": 5.9,
    "discounts": 0.0,
    "refunds": 0.29,
-   "cogs": -13.51,
+   "cogs": 154.29,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 30.9,
-   "shopify_payments_orders": 1.0,
-   "sp_fees": 0.95,
+   "shopify_payments_amount": 414.9,
+   "shopify_payments_orders": 2.0,
+   "sp_fees": 10.42,
    "google_spend": 1.46,
    "google_clicks": 6.0,
    "google_conv": 0.0,
