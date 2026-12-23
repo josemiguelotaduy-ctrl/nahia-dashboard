@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 17:09",
+ "generated": "2026-12-23 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -20449,17 +20449,17 @@
   {
    "d": "2026-12-02",
    "c": "SE",
-   "g": 61.6,
+   "g": 6.16,
    "s": 6.16,
-   "k": 25.0,
+   "k": 0.0,
    "u": "0b28e05b",
    "r": 0,
    "i": [
     [
      "Taza de caf\u00e9 c/plato Perloa, C\u00f4t\u00e9 Table",
-     10,
-     61.6,
-     25.0
+     0,
+     0.0,
+     0.0
     ]
    ]
   },
@@ -21465,6 +21465,23 @@
      1,
      43.0,
      18.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ES",
+   "g": 30.9,
+   "s": 5.9,
+   "k": 11.49,
+   "u": "cc0685a2",
+   "r": 0,
+   "i": [
+    [
+     "Puzle LEGO NINJAGO 500 piezas, Chronicle Books",
+     1,
+     25.0,
+     11.49
     ]
    ]
   }
@@ -41947,13 +41964,13 @@
   "2026-12-02": {
    "orders": 6.0,
    "gross": 354.21,
-   "tax": 57.807,
+   "tax": 46.719,
    "shipping_charged": 30.28,
    "discounts": 25.77,
    "refunds": 0.0,
    "cogs": 164.08,
    "repeat_orders": 0.0,
-   "shopify_payments_amount": 304.82,
+   "shopify_payments_amount": 249.38,
    "shopify_payments_orders": 5.0,
    "paypal_amount": 25.9,
    "paypal_orders": 1.0,
@@ -42381,11 +42398,29 @@
    "shopify_payments_amount": 77.3,
    "shopify_payments_orders": 2.0,
    "sp_fees": 2.76,
-   "google_spend": 0.27,
-   "google_clicks": 2.0,
+   "google_spend": 15.14,
+   "google_clicks": 52.0,
+   "google_conv": 2.0,
+   "google_value": 65.5,
+   "google_impr": 4139.0
+  },
+  "2026-12-23": {
+   "orders": 1.0,
+   "gross": 30.61,
+   "tax": 5.3628,
+   "shipping_charged": 5.9,
+   "discounts": 0.0,
+   "refunds": 0.29,
+   "cogs": -13.51,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 30.9,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 0.95,
+   "google_spend": 1.46,
+   "google_clicks": 6.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 378.0
+   "google_impr": 388.0
   }
  },
  "meta_campaigns": [
@@ -59527,8 +59562,16 @@
   {
    "d": "2026-12-22",
    "n": "Sales-Shopping-1",
-   "sp": 0.27,
-   "cl": 2,
+   "sp": 15.14,
+   "cl": 52,
+   "cv": 2.0,
+   "val": 65.5
+  },
+  {
+   "d": "2026-12-23",
+   "n": "Sales-Shopping-1",
+   "sp": 1.46,
+   "cl": 6,
    "cv": 0.0,
    "val": 0.0
   }
