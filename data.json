@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 17:00",
+ "generated": "2026-12-24 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -42388,7 +42388,7 @@
    "google_clicks": 91.0,
    "google_conv": 5.0,
    "google_value": 424.165,
-   "google_impr": 11804.0
+   "google_impr": 11803.0
   },
   "2026-12-20": {
    "orders": 1.0,
@@ -42406,7 +42406,7 @@
    "google_clicks": 103.0,
    "google_conv": 1.0,
    "google_value": 31.0,
-   "google_impr": 7485.0
+   "google_impr": 7484.0
   },
   "2026-12-21": {
    "orders": 0.0,
@@ -42417,8 +42417,8 @@
    "cogs": 0.0,
    "google_spend": 31.21,
    "google_clicks": 58.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
+   "google_conv": 1.0,
+   "google_value": 25.0,
    "google_impr": 4293.0
   },
   "2026-12-22": {
@@ -42441,21 +42441,34 @@
   },
   "2026-12-23": {
    "orders": 2.0,
-   "gross": 414.61,
+   "gross": 359.26,
    "tax": 72.0074,
    "shipping_charged": 5.9,
    "discounts": 0.0,
-   "refunds": 0.29,
+   "refunds": 55.64,
    "cogs": 154.29,
    "repeat_orders": 0.0,
    "shopify_payments_amount": 414.9,
    "shopify_payments_orders": 2.0,
    "sp_fees": 10.42,
-   "google_spend": 1.46,
-   "google_clicks": 6.0,
+   "google_spend": 11.49,
+   "google_clicks": 38.0,
+   "google_conv": 1.0,
+   "google_value": 384.0,
+   "google_impr": 3195.0
+  },
+  "2026-12-24": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0,
+   "google_spend": 0.67,
+   "google_clicks": 3.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 388.0
+   "google_impr": 209.0
   }
  },
  "meta_campaigns": [
@@ -59591,8 +59604,8 @@
    "n": "Sales-Shopping-1",
    "sp": 31.21,
    "cl": 58,
-   "cv": 0.0,
-   "val": 0.0
+   "cv": 1.0,
+   "val": 25.0
   },
   {
    "d": "2026-12-22",
@@ -59605,8 +59618,16 @@
   {
    "d": "2026-12-23",
    "n": "Sales-Shopping-1",
-   "sp": 1.46,
-   "cl": 6,
+   "sp": 11.49,
+   "cl": 38,
+   "cv": 1.0,
+   "val": 384.0
+  },
+  {
+   "d": "2026-12-24",
+   "n": "Sales-Shopping-1",
+   "sp": 0.67,
+   "cl": 3,
    "cv": 0.0,
    "val": 0.0
   }
