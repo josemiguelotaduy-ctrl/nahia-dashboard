@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 10:35",
+ "generated": "2026-12-25 16:58",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21519,6 +21519,23 @@
      43.8
     ]
    ]
+  },
+  {
+   "d": "2026-12-25",
+   "c": "NL",
+   "g": 24.9,
+   "s": 9.9,
+   "k": 7.1,
+   "u": "8c820514",
+   "r": 0,
+   "i": [
+    [
+     "Salero y Pimentero Perloa, C\u00f4t\u00e9 Table",
+     1,
+     15.0,
+     7.1
+    ]
+   ]
   }
  ],
  "days": {
@@ -42471,12 +42488,17 @@
    "google_impr": 2371.0
   },
   "2026-12-25": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
+   "orders": 1.0,
+   "gross": 24.9,
+   "tax": 4.3215,
+   "shipping_charged": 9.9,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0,
+   "cogs": 7.1,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 24.9,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 0.85,
    "google_spend": 0.57,
    "google_clicks": 5.0,
    "google_conv": 0.0,
