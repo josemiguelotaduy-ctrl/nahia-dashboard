@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 16:58",
+ "generated": "2026-12-26 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -42499,11 +42499,24 @@
    "shopify_payments_amount": 24.9,
    "shopify_payments_orders": 1.0,
    "sp_fees": 0.85,
-   "google_spend": 0.57,
-   "google_clicks": 5.0,
+   "google_spend": 17.24,
+   "google_clicks": 76.0,
+   "google_conv": 1.0,
+   "google_value": 15.0,
+   "google_impr": 6471.0
+  },
+  "2026-12-26": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0,
+   "google_spend": 2.82,
+   "google_clicks": 15.0,
    "google_conv": 0.0,
    "google_value": 0.0,
-   "google_impr": 459.0
+   "google_impr": 751.0
   }
  },
  "meta_campaigns": [
@@ -59669,8 +59682,16 @@
   {
    "d": "2026-12-25",
    "n": "Sales-Shopping-1",
-   "sp": 0.57,
-   "cl": 5,
+   "sp": 17.24,
+   "cl": 76,
+   "cv": 1.0,
+   "val": 15.0
+  },
+  {
+   "d": "2026-12-26",
+   "n": "Sales-Shopping-1",
+   "sp": 2.82,
+   "cl": 15,
    "cv": 0.0,
    "val": 0.0
   }
