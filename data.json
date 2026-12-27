@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 10:35",
+ "generated": "2026-12-27 16:38",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21536,6 +21536,23 @@
      7.1
     ]
    ]
+  },
+  {
+   "d": "2026-12-27",
+   "c": "NL",
+   "g": 23.4,
+   "s": 9.9,
+   "k": 6.48,
+   "u": "788cba43",
+   "r": 0,
+   "i": [
+    [
+     "Azucarero Pearl, Costa Nova",
+     1,
+     15.0,
+     6.48
+    ]
+   ]
   }
  ],
  "days": {
@@ -42519,12 +42536,17 @@
    "google_impr": 10381.0
   },
   "2026-12-27": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
-   "discounts": 0.0,
+   "orders": 1.0,
+   "gross": 23.4,
+   "tax": 4.0612,
+   "shipping_charged": 9.9,
+   "discounts": 1.5,
    "refunds": 0.0,
-   "cogs": 0.0,
+   "cogs": 6.48,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 23.4,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 1.52,
    "google_spend": 5.69,
    "google_clicks": 15.0,
    "google_conv": 0.0,
