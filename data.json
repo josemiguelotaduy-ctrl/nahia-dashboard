@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 16:38",
+ "generated": "2026-12-28 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21553,6 +21553,63 @@
      6.48
     ]
    ]
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ES",
+   "g": 32.9,
+   "s": 5.9,
+   "k": 12.16,
+   "u": "bcc70fd6",
+   "r": 0,
+   "i": [
+    [
+     "Puzle Dancing Butterflies 750 piezas, John Derian",
+     1,
+     27.0,
+     12.16
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ES",
+   "g": 71.9,
+   "s": 5.9,
+   "k": 25.8,
+   "u": "44c4fb67",
+   "r": 0,
+   "i": [
+    [
+     "Conejito dormido de peluche, empolvado, Maileg",
+     1,
+     33.0,
+     12.9
+    ],
+    [
+     "Conejito dormido de peluche, marr\u00f3n claro, Maileg",
+     1,
+     33.0,
+     12.9
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "c": "GR",
+   "g": 82.9,
+   "s": 16.9,
+   "k": 25.0,
+   "u": "e958d4d7",
+   "r": 0,
+   "i": [
+    [
+     "Caja Lacada Lux, Mojoo",
+     1,
+     66.0,
+     25.0
+    ]
+   ]
   }
  ],
  "days": {
@@ -42453,7 +42510,7 @@
    "google_clicks": 58.0,
    "google_conv": 1.0,
    "google_value": 25.0,
-   "google_impr": 4293.0
+   "google_impr": 4292.0
   },
   "2026-12-22": {
    "orders": 2.0,
@@ -42547,11 +42604,32 @@
    "shopify_payments_amount": 23.4,
    "shopify_payments_orders": 1.0,
    "sp_fees": 1.52,
-   "google_spend": 5.69,
-   "google_clicks": 15.0,
-   "google_conv": 0.0,
-   "google_value": 0.0,
-   "google_impr": 902.0
+   "google_spend": 47.66,
+   "google_clicks": 171.0,
+   "google_conv": 1.0,
+   "google_value": 13.5,
+   "google_impr": 11503.0
+  },
+  "2026-12-28": {
+   "orders": 3.0,
+   "gross": 187.7,
+   "tax": 34.2336,
+   "shipping_charged": 28.7,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 62.96,
+   "repeat_orders": 0.0,
+   "paypal_amount": 104.8,
+   "paypal_orders": 2.0,
+   "shopify_payments_amount": 82.9,
+   "shopify_payments_orders": 1.0,
+   "sp_fees": 2.04,
+   "paypal_fees": 3.74,
+   "google_spend": 4.42,
+   "google_clicks": 18.0,
+   "google_conv": 2.0,
+   "google_value": 93.0,
+   "google_impr": 712.0
   }
  },
  "meta_campaigns": [
@@ -59733,10 +59811,18 @@
   {
    "d": "2026-12-27",
    "n": "Sales-Shopping-1",
-   "sp": 5.69,
-   "cl": 15,
-   "cv": 0.0,
-   "val": 0.0
+   "sp": 47.66,
+   "cl": 171,
+   "cv": 1.0,
+   "val": 13.5
+  },
+  {
+   "d": "2026-12-28",
+   "n": "Sales-Shopping-1",
+   "sp": 4.42,
+   "cl": 18,
+   "cv": 2.0,
+   "val": 93.0
   }
  ],
  "config": {
