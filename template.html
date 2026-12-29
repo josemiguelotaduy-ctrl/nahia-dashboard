@@ -20,7 +20,7 @@
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
   .kpi .l{font-size:12px;color:var(--mute)} .kpi .v{font-size:24px;font-weight:600;margin-top:4px} .kpi .s{font-size:12px;color:var(--mute);margin-top:2px}
   .pos{color:var(--pos)} .neg{color:var(--neg)}
-  .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:14px} @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:14px} .grid>*{min-width:0} @media(max-width:860px){.grid{grid-template-columns:1fr}}
   table{width:100%;border-collapse:collapse;font-size:14px}
   td,th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right} td:first-child,th:first-child{text-align:left}
   th{font-size:11px;color:var(--mute);font-weight:500;text-transform:uppercase;letter-spacing:.5px}
@@ -37,6 +37,52 @@
   .view{display:none}.view.on{display:block}
   table.dt th{cursor:pointer;user-select:none} table.dt td:first-child{max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .bar{display:inline-block;height:6px;background:var(--acc);border-radius:3px;vertical-align:middle;margin-left:6px}
+  .section-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin:24px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+  .section-h:first-child{margin-top:0;padding-top:0;border-top:none}
+  .section-h h2{margin:0;font-size:16px;font-weight:600;letter-spacing:.1px}
+  .section-h .sub{font-size:12px;color:var(--mute)}
+  .pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap}
+  .pill.oos{background:#faeae8;color:#b8473a}
+  .pill.crit{background:#fef1e6;color:#b45309}
+  .pill.soon{background:#fef8e7;color:#9a6700}
+  .pill.ok{background:#e8f3ec;color:#2f7d55}
+  .pill.over{background:#edf2f7;color:#3d5a80}
+  .pill.new{background:#f1eef8;color:#5b4b8a}
+  .pill.idle{background:#f2eeea;color:#6d655e}
+  .pill.buy{background:#e8f3ec;color:#2f7d55}
+  .pill.def{background:#fef8e7;color:#9a6700}
+  .scen-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+  @media(max-width:900px){.scen-grid{grid-template-columns:1fr}}
+  .scen{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;position:relative}
+  .scen.rec{border:2px solid var(--pos);background:#fbfdfb}
+  .scen-tag{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+  .scen.rec .scen-tag{color:var(--pos)}
+  .scen-title{font-size:15px;font-weight:600;color:var(--ink)}
+  .scen-num{font-size:26px;font-weight:700;color:var(--ink)}
+  .scen.rec .scen-num{color:var(--pos)}
+  .scen-sub{font-size:12px;color:var(--mute);line-height:1.45}
+  .scen-list{margin:4px 0 0;padding-left:16px;font-size:12.5px;color:#4a433c;line-height:1.55}
+  .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+  .toolbar select,.toolbar input[type=text],.toolbar input[type=number]{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 10px;border-radius:8px}
+  .toolbar label{font-size:12px;color:var(--mute);display:inline-flex;align-items:center;gap:5px}
+  .fpill{font-size:12px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+  .fpill.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .btn-exp{background:var(--pos);color:#fff;border-color:var(--pos);font-weight:600}
+  .btn-exp:hover{opacity:.92}
+  .table-scroll{overflow-x:auto;max-width:100%}
+  .t-compact{font-size:12.5px}
+  .t-compact td,.t-compact th{padding:6px 7px;white-space:nowrap}
+  .t-compact td:first-child{max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .t-compact th:first-child{white-space:normal}
+  .sum-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 14px}
+  .sum-box{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .sum-box .sl{font-size:11px;color:var(--mute)}
+  .sum-box .sv{font-size:17px;font-weight:700;margin-top:2px}
+  .banner-info{background:#f5f1ea;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:12px;color:#544c45;margin-bottom:14px;line-height:1.45}
+  .warn-b2b{color:#9a6700;font-weight:600}
+  .ok-b2b{color:#2f7d55;font-weight:600}
+  .num-big{font-variant-numeric:tabular-nums}
+  .tabs{flex-wrap:wrap}
 
   #loginOverlay{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:9999}
   .loginBox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:36px;width:100%;max-width:380px;box-shadow:0 12px 32px rgba(0,0,0,0.06);text-align:center}
@@ -143,7 +189,7 @@
       <input type="date" id="from"><span class="sub">→</span><input type="date" id="to">
     </div>
   </header>
-  <div class="tabs"><button class="tab on" data-t="resumen">Resumen</button><button class="tab" data-t="roas">ROAS</button><button class="tab" data-t="paises">Países</button><button class="tab" data-t="productos">Productos</button></div>
+  <div class="tabs"><button class="tab on" data-t="resumen">Resumen</button><button class="tab" data-t="roas">ROAS</button><button class="tab" data-t="paises">Países</button><button class="tab" data-t="productos">Productos</button><button class="tab" data-t="stock">Cobertura de Stock</button></div>
   <div class="view on" id="v-resumen">
   <div class="kpis" id="kpis"></div>
   <div class="kpis" id="kpis2"></div>
@@ -186,6 +232,104 @@
     <div class="note">Ventas netas con el IVA de los parámetros aplicado a todos los países. UPS estimado con el % de los parámetros. La publicidad no se puede repartir por país, así que la contribución es antes de publicidad.</div></div></div>
   <div class="view" id="v-productos"><div class="card"><h3>Por producto</h3><table class="dt" id="tprod"></table>
     <div class="note">Ventas netas = importe tras descuentos sin IVA. Margen = ventas netas − coste de producto. Ordena pulsando en la cabecera.</div></div></div>
+  <div class="view" id="v-stock">
+    <div class="banner-info" id="stockBanner"></div>
+
+    <!-- SECCIÓN 1: RADIOGRAFÍA DE COBERTURA Y PUENTE 30D -->
+    <div class="section-h">
+      <h2>1. Cobertura de Stock Actual y Dónde Reponer YA</h2>
+      <span class="sub" id="stockAsOf"></span>
+    </div>
+    <div class="kpis" id="stKpis1"></div>
+    <div class="kpis" id="stKpis2"></div>
+    <div class="grid">
+      <div class="card"><h3>Puente de Stock a 30 Días y Escenarios Objetivo (€ a coste)</h3><canvas id="chStockBridge" height="220"></canvas></div>
+      <div class="card"><h3>Capital en Stock vs Demanda Mensual COGS por Estado</h3><canvas id="chStockBuckets" height="220"></canvas></div>
+    </div>
+    <div class="card full">
+      <h3>Inventario SKU a SKU — Reposiciones Urgentes y Salud del Catálogo</h3>
+      <div class="toolbar" id="stCovFilters">
+        <button class="fpill on" data-sf="urgent">Urgentes (&lt;60d + agotados c/venta)</button>
+        <button class="fpill" data-sf="oos_demand">Agotados hoy (0 uds)</button>
+        <button class="fpill" data-sf="critical">Críticos (&lt;30d)</button>
+        <button class="fpill" data-sf="soon">Próximos (30–60d)</button>
+        <button class="fpill" data-sf="overstock">Sobrestock (&gt;180d)</button>
+        <button class="fpill" data-sf="new_launch">Nuevos (≤45d)</button>
+        <button class="fpill" data-sf="no_sales">Sin rotación (&gt;45d)</button>
+        <button class="fpill" data-sf="all">Todo el catálogo</button>
+      </div>
+      <div class="toolbar">
+        <select id="stCovVendor"><option value="">Todas las marcas</option></select>
+        <input type="text" id="stCovSearch" placeholder="Buscar producto o SKU..." style="min-width:220px">
+      </div>
+      <div class="table-scroll"><table class="dt t-compact" id="tStockCov"></table></div>
+      <div class="note">Cobertura estimada = unidades disponibles hoy / velocidad diaria actual (combinando ventas 30d, 90d y ritmo real mientras hubo stock). Los artículos agotados hoy se valoran por su ritmo previo en stock para no subestimar la urgencia. Los productos lanzados en los últimos 45 días se separan del stock sin rotación.</div>
+    </div>
+
+    <!-- SECCIÓN 2: VENTAS Y MARGEN PERDIDOS POR ROTURA -->
+    <div class="section-h">
+      <h2>2. Estimación de Ventas y Margen Perdidos por Falta de Stock (Últimos 12 Meses)</h2>
+      <span class="sub" id="stLostSub"></span>
+    </div>
+    <div class="kpis" id="stLostKpis"></div>
+    <div class="grid">
+      <div class="card"><h3>Top 12 Productos con Mayor Venta Neta Perdida (€ s/IVA)</h3><canvas id="chLostTop" height="260"></canvas></div>
+      <div class="card"><h3>Venta Neta y Margen Perdidos por Mes (€)</h3><canvas id="chLostMonth" height="260"></canvas></div>
+    </div>
+    <div class="card full">
+      <h3>Desglose de Roturas de Stock — Últimos 365 Días</h3>
+      <div class="table-scroll"><table class="dt t-compact" id="tStockLost"></table></div>
+      <div class="note">Metodología conservadora: se analizan semanas posteriores al alta/primera existencia de cada SKU. En semanas sin stock se estima pérdida según su ritmo semanal real cuando sí tenía stock. Se aplica un suelo mínimo del 40 % sobre alertas explícitas de Back-in-Stock (Klaviyo) y un techo estadístico (máx. 2,5× unidades vendidas o 1× alertas BIS) para evitar distorsiones por muestras pequeñas.</div>
+    </div>
+
+    <!-- SECCIÓN 3: RECOMENDACIÓN EJECUTIVA -->
+    <div class="section-h">
+      <h2>3. Recomendación Ejecutiva: ¿Mantener 26.000 € o Alcanzar un Stock Superior?</h2>
+      <span class="sub">Comparativa entre el límite financiero actual, la compra antirrotura y el equilibrio autofinanciado</span>
+    </div>
+    <div class="scen-grid" id="stScenarios"></div>
+
+    <!-- SECCIÓN 4: PLANIFICADOR INTERACTIVO DE COMPRAS -->
+    <div class="section-h">
+      <h2>4. Planificador Interactivo de Compras y Pedidos por Proveedor</h2>
+      <span class="sub">Asigna tu presupuesto priorizando roturas, plazo B2B (~25d) y rentabilidad por euro invertido</span>
+    </div>
+    <div class="card">
+      <div class="toolbar">
+        <button class="fpill" data-sp="base26">Ajustar a 26.000 €</button>
+        <button class="fpill on" data-sp="b3000">Presupuesto 3.000 €</button>
+        <button class="fpill" data-sp="optimal" id="btnSpOpt">Recomendado Antirrotura 90d</button>
+        <button class="fpill btn-exp" id="btnExportPO">⬇ Descargar Pedido CSV</button>
+      </div>
+      <div class="toolbar">
+        <label>Stock objetivo fin de mes (€): <input type="number" step="100" min="0" id="stTargetInput" style="width:110px"></label>
+        <label>Horizonte cobertura:
+          <select id="stHorizonSel">
+            <option value="60">60 días</option>
+            <option value="75">75 días</option>
+            <option value="90" selected>90 días (65d + 25d B2B)</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="stPackChk" checked> Redondear a packs B2B (×6 mesa / ×2–4 deco)</label>
+        <select id="stBuyVendor"><option value="">Todas las marcas</option></select>
+      </div>
+      <div class="sum-strip" id="stBuySummary"></div>
+      <div class="card full" style="padding:14px;margin-top:12px">
+        <h3>Resumen de Pedido por Proveedor / Marca</h3>
+        <div class="table-scroll"><table class="dt t-compact" id="tStockVend"></table></div>
+        <div class="note">Se marca en ámbar cuando el pedido de una marca es inferior a 300 € (mínimo B2B habitual en reposición).</div>
+      </div>
+      <div class="card full" style="padding:14px;margin-top:12px">
+        <h3>Orden de Compra Detallada SKU a SKU</h3>
+        <div class="table-scroll"><table class="dt t-compact" id="tStockBuy"></table></div>
+      </div>
+      <div class="card full" style="padding:14px;margin-top:12px">
+        <h3>Top 15 Sobrestock (&gt;180d, excl. nuevos ≤45d) — Autofinanciar Caja</h3>
+        <div class="table-scroll"><table class="dt t-compact" id="tStockOver"></table></div>
+        <div class="note">Artículos con exceso de cobertura ideales para lotes/sets o envío «Final Pieces» en Klaviyo y liberar liquidez sin tensar finanzas.</div>
+      </div>
+    </div>
+  </div>
 </div>
 <script>
 const DATA = __DATA__;
@@ -332,7 +476,7 @@ function renderTables(lo){
 function renderCfg(){
   document.getElementById("exp").innerHTML=`<tr><th>Concepto</th><th>% s/ventas netas</th></tr>`+cfg.expenses.map((e,i)=>
     `<tr><td><input data-i="${i}" data-f="name" value="${e.name}"></td><td><input type="number" step="0.01" data-i="${i}" data-f="pct" value="${e.pct}"></td><td><button data-del="${i}">✕</button></td></tr>`).join("");
-  const L={ups_pct_of_sales:"UPS (% s/ventas netas)"};
+  const L={ups_pct_of_sales:"UPS (% s/ventas netas)",stock_target_eur:"Stock objetivo base (€ coste)",lead_time_days:"Plazo entrega B2B (días)",target_coverage_days:"Cobertura mínima (días)",optimal_coverage_days:"Cobertura óptima (días)"};
   // Show only non-object params (skip vat_by_country table here)
   document.getElementById("params").innerHTML=Object.keys(cfg.params).filter(k=>typeof cfg.params[k]!=="object").map(k=>`<tr><td>${L[k]||k}</td><td><input type="number" step="0.01" data-p="${k}" value="${cfg.params[k]}"></td></tr>`).join("");
   // VAT by country table
@@ -349,8 +493,10 @@ document.addEventListener("input",e=>{
 document.addEventListener("click",e=>{
   const t=e.target;
   if(t.classList&&t.classList.contains("rw")){rw=+t.dataset.w;document.querySelectorAll(".rw").forEach(b=>b.classList.toggle("on",b===t));render()}
-  if(t.classList&&t.classList.contains("tab")){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b===t));document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+t.dataset.t));render()}
-  if(t.tagName==="TH"&&t.dataset.k){const st=sortState[t.dataset.k],c=+t.dataset.c;st.d=st.c===c?-st.d:-1;st.c=c;render()}
+  if(t.classList&&t.classList.contains("tab")){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b===t));document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+t.dataset.t));if(t.dataset.t==="stock"){renderStock()}else{render()}}
+  if(t.tagName==="TH"&&t.dataset.k){const st=sortState[t.dataset.k],c=+t.dataset.c;st.d=st.c===c?-st.d:-1;st.c=c;if(t.dataset.k.startsWith("stock")){renderStockTablesOnly()}else{render()}}
+  if(t.dataset.sf){stFilter=t.dataset.sf;document.querySelectorAll("[data-sf]").forEach(b=>b.classList.toggle("on",b===t));renderStockCovTable()}
+  if(t.dataset.sp){applyStockPreset(t.dataset.sp)}
   if(t.dataset.del){cfg.expenses.splice(t.dataset.del,1);save();renderCfg()}
   if(t.dataset.p&&t.tagName==="BUTTON"&&!t.classList.contains("tab")){preset(t.dataset.p);document.querySelectorAll("button[data-p]").forEach(b=>b.classList.toggle("on",b===t))}
 });
@@ -359,6 +505,447 @@ document.getElementById("reset").onclick=()=>{localStorage.removeItem(LS);cfg=JS
 document.getElementById("dl").onclick=()=>{const a=document.createElement("a");a.href="data:application/json,"+encodeURIComponent(JSON.stringify(cfg,null,2));a.download="config.json";a.click()};
 document.getElementById("from").onchange=e=>setRange(e.target.value,to);
 document.getElementById("to").onchange=e=>setRange(from,e.target.value);
+
+// ------------------------------------------------------------ Stock Coverage Tab
+const ST = DATA.stock || {summary:null, items:[]};
+const ST_SUM = ST.summary;
+const ST_ITEMS = ST.items || [];
+let stFilter = "urgent";
+let stInited = false;
+let stLastBuyRows = [];
+const escH = s => String(s ?? "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const eur0 = n => (n<0?"-":"")+Math.round(Math.abs(n)).toLocaleString("es-ES")+" €";
+const ST_LABELS = {
+  oos_demand: ["Agotado c/demanda", "oos"],
+  oos_idle: ["Agotado s/ventas", "idle"],
+  critical: ["Crítico <30d", "crit"],
+  soon: ["Próximo 30–60d", "soon"],
+  healthy: ["Sano 60–180d", "ok"],
+  overstock: ["Sobrestock >180d", "over"],
+  new_launch: ["Nuevo ≤45d", "new"],
+  no_sales: ["Sin rotación >45d", "idle"]
+};
+const pillOf = st => {const p = ST_LABELS[st] || [st,"idle"]; return `<span class="pill ${p[1]}">${p[0]}</span>`;};
+const fmtCov = (d, q) => q===0 ? `<span class="neg"><b>0 d</b></span>` : (d>=999 ? "∞" : `${Math.round(d)} d`);
+
+function initStockControls(){
+  if(stInited || !ST_SUM) return;
+  stInited = true;
+  const vendors = [...new Set(ST_ITEMS.map(x => x.vn))].sort((a,b)=>a.localeCompare(b));
+  const vOpts = `<option value="">Todas las marcas (${vendors.length})</option>` + vendors.map(v => `<option value="${escH(v)}">${escH(v)}</option>`).join("");
+  document.getElementById("stCovVendor").innerHTML = vOpts;
+  document.getElementById("stBuyVendor").innerHTML = vOpts;
+  const defaultTarget = Math.round(ST_SUM.projected_30d_no_buy + 3000);
+  document.getElementById("stTargetInput").value = defaultTarget;
+  document.getElementById("stHorizonSel").value = String(ST_SUM.optimal_horizon_days || 90);
+  document.getElementById("btnSpOpt").textContent = `Recomendado Antirrotura 90d (${eur0(ST_SUM.recommended_short_term_stock)})`;
+  document.getElementById("stCovVendor").onchange = () => renderStockCovTable();
+  document.getElementById("stCovSearch").oninput = () => renderStockCovTable();
+  document.getElementById("stTargetInput").oninput = () => {
+    document.querySelectorAll("[data-sp]").forEach(b => b.classList.remove("on"));
+    renderStockPlanner();
+  };
+  document.getElementById("stHorizonSel").onchange = () => renderStockPlanner();
+  document.getElementById("stPackChk").onchange = () => renderStockPlanner();
+  document.getElementById("stBuyVendor").onchange = () => renderStockPlanner();
+  document.getElementById("btnExportPO").onclick = exportStockPOCsv;
+}
+
+function applyStockPreset(mode){
+  if(!ST_SUM) return;
+  document.querySelectorAll("[data-sp]").forEach(b => b.classList.toggle("on", b.dataset.sp === mode));
+  const tEl = document.getElementById("stTargetInput");
+  const hEl = document.getElementById("stHorizonSel");
+  const pEl = document.getElementById("stPackChk");
+  if(mode === "base26"){
+    tEl.value = Math.round(ST_SUM.baseline_target_stock);
+    hEl.value = "90";
+    pEl.checked = true;
+  } else if(mode === "b3000"){
+    tEl.value = Math.round(ST_SUM.projected_30d_no_buy + 3000);
+    hEl.value = "90";
+    pEl.checked = true;
+  } else if(mode === "optimal"){
+    tEl.value = Math.round(ST_SUM.recommended_short_term_stock);
+    hEl.value = String(ST_SUM.optimal_horizon_days || 90);
+    pEl.checked = true;
+  }
+  renderStockPlanner();
+}
+
+function stTable(el, cols, rows, key, hideTotal){
+  const st = sortState[key] || (sortState[key] = {c: Math.max(0, cols.findIndex(c => c.def)), d: cols.find(c => c.def)?.asc ? 1 : -1});
+  const sorted = rows.slice().sort((a,b) => {
+    const x = a[st.c], y = b[st.c];
+    if(x == null && y == null) return 0;
+    if(x == null) return 1;
+    if(y == null) return -1;
+    return (typeof x === "string" ? x.localeCompare(y) : x - y) * st.d;
+  });
+  const tot = cols.map((c,i) => c.sum ? sorted.reduce((s,r) => s + (typeof r[i] === "number" ? r[i] : 0), 0) : null);
+  const foot = hideTotal ? "" : `<tr class="sec"><td>Total (${sorted.length})</td>${cols.slice(1).map((c,i) => `<td>${c.sum ? (c.f ? c.f(tot[i+1], null, tot) : Math.round(tot[i+1]).toLocaleString("es-ES")) : ""}</td>`).join("")}</tr>`;
+  document.getElementById(el).innerHTML =
+    "<tr>" + cols.map((c,i) => `<th data-k="${key}" data-c="${i}">${c.n}${st.c===i ? (st.d<0 ? " ↓" : " ↑") : ""}</th>`).join("") + "</tr>" +
+    sorted.map(r => "<tr>" + cols.map((c,i) => `<td${c.titleIdx!=null ? ` title="${escH(r[c.titleIdx])}"` : ""}>${c.f ? c.f(r[i], r, tot) : escH(r[i])}</td>`).join("") + "</tr>").join("") +
+    foot;
+}
+
+function renderStock(){
+  const view = document.getElementById("v-stock");
+  if(!ST_SUM){
+    document.getElementById("stockBanner").innerHTML = "Todavía no hay datos de inventario en <code>data.json</code>. Ejecuta <code>python3 dashboard/build.py</code> para cargar el snapshot de Shopify.";
+    return;
+  }
+  initStockControls();
+  const S = ST_SUM, B = S.buckets || {}, L = S.lost_365 || {};
+  const bk = k => B[k] || {count:0, units:0, cost:0, monthly_cogs_vel:0};
+  const bOos = bk("oos_demand"), bCrit = bk("critical"), bSoon = bk("soon"), bOver = bk("overstock"), bNew = bk("new_launch"), bIdle = bk("no_sales");
+  const slowCost = bOver.cost + bIdle.cost;
+  const slowPct = S.current_stock_cost ? (slowCost / S.current_stock_cost * 100).toFixed(1) : "0";
+  const kpi = (l,v,s,c) => `<div class="card kpi"><div class="l">${l}</div><div class="v num-big ${c||""}">${v}</div><div class="s">${s}</div></div>`;
+
+  document.getElementById("stockBanner").innerHTML =
+    `<strong>Nota de alcance:</strong> esta pestaña utiliza el <strong>inventario en vivo de Shopify</strong> y una ventana móvil de <strong>12 meses (${S.window_start} → ${S.window_end})</strong>, independiente del selector de fechas del P&amp;L superior. No realiza ninguna escritura ni cambio en Shopify (solo lectura).`;
+  document.getElementById("stockAsOf").textContent = `Actualizado ${S.as_of} · ${S.active_products} productos activos · ${S.active_variants} variantes`;
+
+  document.getElementById("stKpis1").innerHTML =
+    kpi("Stock actual (a coste)", eur(S.current_stock_cost), `PVP ${eur0(S.current_stock_retail)} · ${S.total_units.toLocaleString("es-ES")} uds`) +
+    kpi("Proyección fin de mes (s/compras)", eur(S.projected_30d_no_buy), `Inercia 30d COGS: −${eur(S.cogs_30d)}`) +
+    kpi("Compra p/ objetivo 26.000 €", eur(S.baseline_buy_budget), `Con 3.000 € cierras en ${eur0(S.projected_30d_no_buy + 3000)}`) +
+    kpi("Stock recomendado (corto plazo)", eur0(S.recommended_short_term_stock), `Compra 90d óptima: ${eur(S.optimal_buy_cost)}`, "pos");
+
+  document.getElementById("stKpis2").innerHTML =
+    kpi("Agotados hoy con demanda", `${bOos.count} SKUs`, `0 € stock · ${eur0(bOos.monthly_cogs_vel)}/mes COGS frenados`, bOos.count ? "neg" : "pos") +
+    kpi("Críticos (<30 días)", `${bCrit.count} SKUs`, `Bajo plazo B2B (${S.lead_time_days}d) · ${eur0(bCrit.cost)} en stock`, bCrit.count ? "neg" : "pos") +
+    kpi("Reposición próxima (30–60d)", `${bSoon.count} SKUs`, `Entran en pedido este mes · ${eur0(bSoon.cost)} en stock`) +
+    kpi("Sobrestock / Sin rotación (>45d)", eur0(slowCost), `${slowPct}% del stock · excluye ${bNew.count} nuevos ≤45d`);
+
+  // Chart 1: Stock Bridge & Scenarios
+  mkChart("chStockBridge", {
+    type: "bar",
+    data: {
+      labels: ["Stock hoy", "Fin mes s/compra", "Obj. base 26k", "Compra 3.000 €", "Recomend. 90d", "Estruct. sano"],
+      datasets: [{
+        label: "Valor de stock (€ coste)",
+        data: [
+          S.current_stock_cost,
+          S.projected_30d_no_buy,
+          S.baseline_target_stock,
+          Math.round(S.projected_30d_no_buy + 3000),
+          S.recommended_short_term_stock,
+          S.structural_steady_stock
+        ],
+        backgroundColor: ["#8a8178", "#b8473a", "#b08968", "#d9a441", "#2f7d55", "#3d5a80"],
+        borderRadius: 6
+      }]
+    },
+    options: {
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => eur(ctx.parsed.y) } } },
+      scales: { y: { min: 18000, ticks: { callback: v => (v/1000).toFixed(0)+"k €" } } }
+    }
+  });
+
+  // Chart 2: Stock Capital vs Monthly COGS Demand by Bucket
+  const bOrder = [
+    ["oos_demand", "Agotado c/dem."],
+    ["critical", "Crítico <30d"],
+    ["soon", "Próximo 30–60d"],
+    ["healthy", "Sano 60–180d"],
+    ["overstock", "Sobrestock >180d"],
+    ["new_launch", "Nuevos ≤45d"],
+    ["no_sales", "S/rotación >45d"]
+  ];
+  mkChart("chStockBuckets", {
+    type: "bar",
+    data: {
+      labels: bOrder.map(x => x[1]),
+      datasets: [
+        { label: "Capital en stock (€ coste)", data: bOrder.map(x => bk(x[0]).cost), backgroundColor: "#b08968", borderRadius: 4 },
+        { label: "Demanda mensual COGS (€)", data: bOrder.map(x => bk(x[0]).monthly_cogs_vel), backgroundColor: "#2b2622", borderRadius: 4 }
+      ]
+    },
+    options: {
+      plugins: { legend: { position: "bottom" }, tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: ${eur(ctx.parsed.y)}` } } },
+      scales: { y: { ticks: { callback: v => v.toLocaleString("es-ES")+" €" } } }
+    }
+  });
+
+  // Section 2: Stockout Losses
+  document.getElementById("stLostSub").textContent = `${L.impacted_skus || 0} SKUs afectados · ${S.window_start} → ${S.window_end}`;
+  document.getElementById("stLostKpis").innerHTML =
+    kpi("Ventas brutas perdidas (c/IVA)", eur(L.lost_gross_eur || 0), "Ingresos no facturados estimados", "neg") +
+    kpi("Ventas netas perdidas (s/IVA)", eur(L.lost_net_eur || 0), `Ratio neto efectivo: ${(S.eff_net_ratio*100).toFixed(1)}%`, "neg") +
+    kpi("Margen bruto perdido", eur(L.lost_margin_eur || 0), "Beneficio directo antes de envíos", "neg") +
+    kpi("Unidades perdidas / Alertas BIS", `${(L.lost_units || 0).toLocaleString("es-ES")} uds`, `${L.bis_365_total || 0} alertas Back-in-Stock (365d)`);
+
+  const topLost = ST_ITEMS.filter(x => x.ln > 0).sort((a,b) => b.ln - a.ln).slice(0, 12);
+  mkChart("chLostTop", {
+    type: "bar",
+    data: {
+      labels: topLost.map(x => x.t.length > 32 ? x.t.slice(0,30)+"…" : x.t),
+      datasets: [
+        { label: "Venta neta perdida (€)", data: topLost.map(x => x.ln), backgroundColor: "#b8473a", borderRadius: 4 },
+        { label: "Margen bruto perdido (€)", data: topLost.map(x => x.lm), backgroundColor: "#d9c7b3", borderRadius: 4 }
+      ]
+    },
+    options: {
+      indexAxis: "y",
+      plugins: { legend: { position: "bottom" }, tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: ${eur(ctx.parsed.x)}` } } },
+      scales: { x: { ticks: { callback: v => v+" €" } } }
+    }
+  });
+
+  const lmObj = L.by_month || {};
+  const lmKeys = Object.keys(lmObj).sort();
+  mkChart("chLostMonth", {
+    type: "bar",
+    data: {
+      labels: lmKeys.map(m => m.slice(2)),
+      datasets: [
+        { label: "Venta neta perdida (€)", data: lmKeys.map(m => lmObj[m].net), backgroundColor: "#b8473a", borderRadius: 4 },
+        { label: "Margen perdido (€)", data: lmKeys.map(m => lmObj[m].gm), backgroundColor: "#2b2622", borderRadius: 4 }
+      ]
+    },
+    options: {
+      plugins: { legend: { position: "bottom" }, tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: ${eur(ctx.parsed.y)}` } } },
+      scales: { y: { ticks: { callback: v => v+" €" } } }
+    }
+  });
+
+  // Section 3: Executive Recommendation Cards
+  const extraNeeded = Math.max(0, S.optimal_buy_cost - 3000);
+  const optGmPct = S.optimal_rev_unlock ? Math.round(S.optimal_gm_unlock / S.optimal_rev_unlock * 100) : 0;
+  document.getElementById("stScenarios").innerHTML = `
+    <div class="scen">
+      <div class="scen-tag">Escenario Base · Límite Financiero</div>
+      <div class="scen-title">Objetivo ${eur0(S.baseline_target_stock)} (Compra ~3.000 €)</div>
+      <div class="scen-num">${eur0(S.projected_30d_no_buy + 3000)}</div>
+      <div class="scen-sub">Cuadra exactamente con el cálculo de caja: ${eur0(S.current_stock_cost)} hoy − ${eur0(S.cogs_30d)} de inercia 30d = <b>${eur0(S.projected_30d_no_buy)}</b> → reponer <b>${eur0(S.baseline_buy_budget)}</b> (3.000 € redondeado).</div>
+      <ul class="scen-list">
+        <li>Cubre <b>${S.baseline_covered_skus} SKUs prioritarios</b> (los más rentables y agotados).</li>
+        <li>Deja <b>${S.baseline_deferred_skus} SKUs activos diferidos</b> a fase 2 con riesgo de rotura.</li>
+        <li>Desbloquea ~<b>${eur0(S.baseline_rev_unlock)}</b> en venta neta (${eur0(S.baseline_gm_unlock)} margen).</li>
+        <li>Ventaja: cero tensión de tesorería inmediata.</li>
+      </ul>
+    </div>
+    <div class="scen rec">
+      <div class="scen-tag">★ Recomendación Corto Plazo (30–45 Días)</div>
+      <div class="scen-title">Ir más allá y alcanzar ${eur0(S.recommended_short_term_stock)}</div>
+      <div class="scen-num">${eur0(S.recommended_short_term_stock)}</div>
+      <div class="scen-sub">Requiere invertir <b>${eur0(S.optimal_buy_cost)}</b> en reposición (+<b>${eur0(extraNeeded)}</b> sobre los 3.000 €) para cubrir <b>${S.optimal_horizon_days} días</b> (65d venta + ${S.lead_time_days}d tránsito B2B) con packs reales.</div>
+      <ul class="scen-list">
+        <li>Repone los <b>${S.optimal_buy_skus} SKUs con rotación real</b> (${S.optimal_buy_units} uds en packs B2B).</li>
+        <li>Evita repetir las pérdidas del último año (~<b>${eur0(L.lost_net_eur || 0)}</b> netos / ${eur0(L.lost_margin_eur || 0)} margen).</li>
+        <li>Desbloquea ~<b>${eur0(S.optimal_rev_unlock)}</b> en ventas netas (<b>${eur0(S.optimal_gm_unlock)}</b> margen bruto).</li>
+        <li>Retorno rápido: margen bruto esperado del <b>${optGmPct}%</b> sobre venta neta (recupera la compra extra en menos de 2 rotaciones).</li>
+      </ul>
+    </div>
+    <div class="scen">
+      <div class="scen-tag">Equilibrio Estructural Autofinanciado</div>
+      <div class="scen-title">Estabilizar en ~${eur0(S.structural_steady_stock)}</div>
+      <div class="scen-num">${eur0(S.structural_steady_stock)}</div>
+      <div class="scen-sub">No hace falta mantener &gt;28k € permanentemente: hoy hay <b>${eur0(S.excess_overstock_cost)}</b> en exceso (&gt;120d / &gt;45d sin venta, excluyendo nuevos lanzamientos).</div>
+      <ul class="scen-list">
+        <li>Rotando solo el <b>30%</b> vía packs/Klaviyo «Final Pieces» se liberan <b>${eur0(S.liquidatable_30pct_cost)}</b> a coste (~<b>${eur0(S.liquidatable_cash_net)}</b> en caja neta).</li>
+        <li><b>Autofinancia al 100%</b> el empujón de compra antirrotura.</li>
+        <li>Devuelve el stock estable por debajo de ${eur0(S.baseline_target_stock)} con mucho más peso en bestsellers.</li>
+      </ul>
+    </div>`;
+
+  renderStockTablesOnly();
+}
+
+function renderStockTablesOnly(){
+  if(!ST_SUM) return;
+  renderStockCovTable();
+  renderStockLostTable();
+  renderStockPlanner();
+}
+
+function renderStockCovTable(){
+  const ven = document.getElementById("stCovVendor").value;
+  const qtxt = (document.getElementById("stCovSearch").value || "").trim().toLowerCase();
+  const filtered = ST_ITEMS.filter(x => {
+    if(ven && x.vn !== ven) return false;
+    if(qtxt && !x.t.toLowerCase().includes(qtxt) && !x.sku.toLowerCase().includes(qtxt) && !x.vn.toLowerCase().includes(qtxt)) return false;
+    if(stFilter === "urgent") return x.st === "oos_demand" || x.st === "critical" || x.st === "soon";
+    if(stFilter === "all") return true;
+    return x.st === stFilter;
+  });
+  const rows = filtered.map(x => [
+    x.t, x.vn, x.q, x.sc, x.u30, x.u90, x.u365, +(x.iv*30).toFixed(1), x.cd, x.st, x.bis, x.t
+  ]);
+  stTable("tStockCov", [
+    {n:"Producto", titleIdx:11},
+    {n:"Marca"},
+    {n:"Stock (uds)", sum:1},
+    {n:"Valor coste", sum:1, f:eur},
+    {n:"30d", sum:1},
+    {n:"90d", sum:1},
+    {n:"12m", sum:1},
+    {n:"Ritmo/mes", f:v => v.toFixed(1)},
+    {n:"Cobertura", def:1, asc:true, f:(v,r) => r ? fmtCov(v, r[2]) : ""},
+    {n:"Estado", f:v => pillOf(v)},
+    {n:"BIS 365d", sum:1}
+  ], rows, "stockCov");
+}
+
+function renderStockLostTable(){
+  const rows = ST_ITEMS.filter(x => x.lu > 0).map(x => [
+    x.t, x.vn, x.u365, +(x.iv*30).toFixed(1), x.ow, x.bis, x.lu, x.ln, x.lm, x.st, x.t
+  ]);
+  stTable("tStockLost", [
+    {n:"Producto", titleIdx:10},
+    {n:"Marca"},
+    {n:"Vendidas 12m", sum:1},
+    {n:"Ritmo/mes", f:v => v.toFixed(1)},
+    {n:"Sem. OOS", f:v => v.toFixed(1)},
+    {n:"BIS", sum:1},
+    {n:"Uds perd.", sum:1, f:v => v.toFixed(1)},
+    {n:"Venta neta perd.", sum:1, def:1, f:eur},
+    {n:"Margen perd.", sum:1, f:eur},
+    {n:"Estado hoy", f:v => pillOf(v)}
+  ], rows, "stockLost");
+}
+
+function renderStockPlanner(){
+  if(!ST_SUM) return;
+  const S = ST_SUM;
+  const targetStock = Math.max(0, Number(document.getElementById("stTargetInput").value) || 0);
+  const horizon = Number(document.getElementById("stHorizonSel").value) || 90;
+  const usePack = document.getElementById("stPackChk").checked;
+  const venFilter = document.getElementById("stBuyVendor").value;
+  const buyBudget = Math.max(0, targetStock - S.projected_30d_no_buy);
+  const effNet = S.eff_net_ratio || 0.835;
+
+  // Build candidate restock list across all active demand SKUs below horizon
+  const candidates = [];
+  for(const x of ST_ITEMS){
+    if(x.dv <= 0 || x.uc <= 0) continue;
+    const isEligible = horizon === (S.optimal_horizon_days || 90)
+      ? (x.ar === 1)
+      : (x.cd < Math.max(45, horizon - 15) && (x.u90 > 0 || x.u30 > 0 || x.bis >= 2 || x.q === 0));
+    if(!isEligible) continue;
+    const rawNeed = Math.max(0, Math.ceil(x.dv * horizon - x.q));
+    if(rawNeed <= 0) continue;
+    const ps = Math.max(1, x.ps || 1);
+    const buyU = usePack ? Math.ceil(rawNeed / ps) * ps : rawNeed;
+    const buyCost = +(buyU * x.uc).toFixed(2);
+    const netP = x.pr * effNet;
+    const expNetRev = +(buyU * netP).toFixed(2);
+    const expGm = +(buyU * Math.max(0, netP - x.uc)).toFixed(2);
+    candidates.push({x, rawNeed, buyU, buyCost, expNetRev, expGm, ps});
+  }
+  candidates.sort((a,b) => b.x.psc - a.x.psc);
+
+  let spent = 0, coveredCnt = 0, deferredCnt = 0, covRev = 0, covGm = 0;
+  const allocated = candidates.map(c => {
+    const inBudget = (spent + c.buyCost <= buyBudget + 0.01);
+    if(inBudget){
+      spent += c.buyCost;
+      coveredCnt++;
+      covRev += c.expNetRev;
+      covGm += c.expGm;
+    } else {
+      deferredCnt++;
+    }
+    return {...c, status: inBudget ? "buy" : "def"};
+  });
+
+  // Exportable rows honor vendor filter
+  const viewRows = allocated.filter(a => !venFilter || a.x.vn === venFilter);
+  stLastBuyRows = viewRows;
+
+  // Summary strip
+  const projClose = S.projected_30d_no_buy + spent;
+  const sBox = (l,v,c) => `<div class="sum-box"><div class="sl">${l}</div><div class="sv num-big ${c||""}">${v}</div></div>`;
+  document.getElementById("stBuySummary").innerHTML =
+    sBox("Presupuesto disponible 30d", eur(buyBudget)) +
+    sBox("Inversión asignada", eur(spent), spent <= buyBudget + 0.01 ? "pos" : "neg") +
+    sBox("Stock cierre proyectado", eur0(projClose)) +
+    sBox("SKUs cubiertos / Fase 2", `${coveredCnt} / ${deferredCnt}`, deferredCnt ? "" : "pos") +
+    sBox("Ventas netas desbloqueadas", eur0(covRev)) +
+    sBox("Margen bruto esperado", eur0(covGm), "pos");
+
+  // Table 4A: Grouped by vendor (only items marked "buy" + show deferred count)
+  const vMap = {};
+  for(const a of viewRows){
+    const k = a.x.vn;
+    const o = vMap[k] || (vMap[k] = {vn:k, skus:0, units:0, cost:0, defCost:0, defSkus:0});
+    if(a.status === "buy"){ o.skus++; o.units += a.buyU; o.cost += a.buyCost; }
+    else { o.defSkus++; o.defCost += a.buyCost; }
+  }
+  const vRows = Object.values(vMap).map(o => [
+    o.vn, o.skus, o.units, o.cost, o.defSkus, o.defCost, o.cost > 0 ? (o.cost >= 300 ? "OK ≥300€" : "<300€ MOQ") : "Diferido"
+  ]);
+  stTable("tStockVend", [
+    {n:"Marca / Proveedor"},
+    {n:"SKUs hoy", sum:1},
+    {n:"Uds hoy", sum:1},
+    {n:"Pedido hoy", sum:1, def:1, f:eur},
+    {n:"SKUs F2", sum:1},
+    {n:"Coste F2", sum:1, f:eur},
+    {n:"Mín. B2B", f:v => v==="OK ≥300€" ? `<span class="ok-b2b">${v}</span>` : (v==="<300€ MOQ" ? `<span class="warn-b2b">${v}</span>` : `<span class="sub">${v}</span>`)}
+  ], vRows, "stockVend");
+
+  // Table 4B: Detailed SKU buying list
+  const bRows = viewRows.map(a => [
+    a.x.t, a.x.vn, a.x.q, a.x.cd, a.ps, a.buyU, a.x.uc, a.buyCost, a.expGm, a.status, a.x.psc, a.x.t
+  ]);
+  stTable("tStockBuy", [
+    {n:"Producto", titleIdx:11},
+    {n:"Marca"},
+    {n:"Hoy", sum:1},
+    {n:"Cob.", f:(v,r) => r ? fmtCov(v, r[2]) : ""},
+    {n:"Pack"},
+    {n:"Comprar", sum:1, f:v => `<b>+${v}</b>`},
+    {n:"Coste u.", f:eur},
+    {n:"Total coste", sum:1, f:eur},
+    {n:"Margen esp.", sum:1, f:eur},
+    {n:"Prioridad", f:v => v==="buy" ? `<span class="pill buy">✓ Comprar ahora</span>` : `<span class="pill def">⚠ Fase 2</span>`},
+    {n:"Score", def:1, f:v => v.toFixed(1)}
+  ], bRows, "stockBuy");
+
+  // Table 4C: Top 15 Overstock (>180d, excl. new launches <=45d)
+  const overRows = ST_ITEMS
+    .filter(x => x.st === "overstock" || x.st === "no_sales")
+    .filter(x => !venFilter || x.vn === venFilter)
+    .sort((a,b) => b.sc - a.sc)
+    .slice(0, 15)
+    .map(x => [x.t, x.vn, x.q, x.sc, x.u365, x.cd, x.st, x.t]);
+  stTable("tStockOver", [
+    {n:"Producto", titleIdx:7},
+    {n:"Marca"},
+    {n:"Uds", sum:1},
+    {n:"Capital coste", sum:1, def:1, f:eur},
+    {n:"Vend. 12m", sum:1},
+    {n:"Cobertura", f:(v,r) => r ? fmtCov(v, r[2]) : ""},
+    {n:"Tipo", f:v => pillOf(v)}
+  ], overRows, "stockOver");
+}
+
+function exportStockPOCsv(){
+  const headers = ["Proveedor","SKU","Producto","Estado_Presupuesto","Stock_Actual","Cobertura_Dias","Pack_B2B","Unidades_Comprar","Coste_Unitario_EUR","Total_Coste_EUR","Margen_Neto_Esperado_EUR","Prioridad_Score"];
+  const lines = [headers.join(",")];
+  const csvQ = s => `"${String(s ?? "").replace(/"/g, '""')}"`;
+  for(const a of stLastBuyRows){
+    const lbl = a.status === "buy" ? "Comprar ahora" : "Fase 2";
+    lines.push([
+      csvQ(a.x.vn), csvQ(a.x.sku), csvQ(a.x.t), csvQ(lbl),
+      a.x.q, a.x.cd, a.ps, a.buyU, a.x.uc.toFixed(2), a.buyCost.toFixed(2), a.expGm.toFixed(2), a.x.psc.toFixed(2)
+    ].join(","));
+  }
+  const blob = new Blob(["\ufeff" + lines.join("\n")], {type: "text/csv;charset=utf-8;"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `nahia_home_pedido_reposicion_${new Date().toISOString().slice(0,10)}.csv`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+window.addEventListener("resize", () => { Object.values(chs).forEach(c => { try { if(c && c.resize) c.resize(); } catch(_){} }); });
 
 async function sha256(str){
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
