@@ -25,6 +25,7 @@ jobs:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
           GOOGLE_ADS_SHEET_CSV: ${{ secrets.GOOGLE_ADS_SHEET_CSV }}
+          KLAVIYO_API_KEY: ${{ secrets.KLAVIYO_API_KEY }}
       - name: Commit changes
         run: |
           git config user.name "dashboard-bot"
