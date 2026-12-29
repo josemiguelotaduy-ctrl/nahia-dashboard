@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 20:26",
+ "generated": "2026-12-29 10:35",
  "start": "2022-08-01",
  "orders": [
   {
@@ -28240,6 +28240,8 @@
    "paypal_amount": 0.0,
    "paypal_orders": 1.0,
    "sp_fees": 1.02,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
    "meta_impr": 2.0
   },
   "2024-11-02": {
@@ -28251,7 +28253,9 @@
    "cogs": 0.0,
    "meta_spend": 35.31,
    "meta_clicks": 61.0,
-   "meta_impr": 3153.0
+   "meta_impr": 3153.0,
+   "meta_atc": 1.0,
+   "meta_vc": 5.0
   },
   "2024-11-03": {
    "orders": 0.0,
@@ -28262,7 +28266,9 @@
    "cogs": 0.0,
    "meta_spend": 104.16,
    "meta_clicks": 248.0,
-   "meta_impr": 7614.0
+   "meta_impr": 7614.0,
+   "meta_atc": 2.0,
+   "meta_vc": 71.0
   },
   "2024-11-04": {
    "orders": 0.0,
@@ -28273,7 +28279,8 @@
    "cogs": 0.0,
    "meta_spend": 151.7,
    "meta_clicks": 1373.0,
-   "meta_impr": 26896.0
+   "meta_impr": 26896.0,
+   "meta_vc": 62.0
   },
   "2024-11-05": {
    "orders": 1.0,
@@ -28290,6 +28297,10 @@
    "meta_spend": 186.63,
    "meta_clicks": 1444.0,
    "meta_impr": 26602.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 74.0,
    "meta_value": 47.7
   },
   "2024-11-06": {
@@ -28301,7 +28312,8 @@
    "cogs": 0.0,
    "meta_spend": 129.34,
    "meta_clicks": 577.0,
-   "meta_impr": 12951.0
+   "meta_impr": 12951.0,
+   "meta_vc": 49.0
   },
   "2024-11-07": {
    "orders": 0.0,
@@ -28312,7 +28324,8 @@
    "cogs": 0.0,
    "meta_spend": 94.48,
    "meta_clicks": 294.0,
-   "meta_impr": 6406.0
+   "meta_impr": 6406.0,
+   "meta_vc": 11.0
   },
   "2024-11-08": {
    "orders": 0.0,
@@ -28323,7 +28336,8 @@
    "cogs": 0.0,
    "meta_spend": 89.3,
    "meta_clicks": 311.0,
-   "meta_impr": 7486.0
+   "meta_impr": 7486.0,
+   "meta_vc": 3.0
   },
   "2024-11-09": {
    "orders": 0.0,
@@ -28334,7 +28348,10 @@
    "cogs": 0.0,
    "meta_spend": 125.24,
    "meta_clicks": 826.0,
-   "meta_impr": 17167.0
+   "meta_impr": 17167.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 65.0
   },
   "2024-11-10": {
    "orders": 0.0,
@@ -28345,7 +28362,9 @@
    "cogs": 0.0,
    "meta_spend": 104.06,
    "meta_clicks": 452.0,
-   "meta_impr": 8323.0
+   "meta_impr": 8323.0,
+   "meta_atc": 4.0,
+   "meta_vc": 57.0
   },
   "2024-11-11": {
    "orders": 0.0,
@@ -28356,7 +28375,9 @@
    "cogs": 0.0,
    "meta_spend": 104.54,
    "meta_clicks": 288.0,
-   "meta_impr": 7140.0
+   "meta_impr": 7140.0,
+   "meta_atc": 3.0,
+   "meta_vc": 24.0
   },
   "2024-11-12": {
    "orders": 1.0,
@@ -28373,6 +28394,10 @@
    "meta_spend": 101.28,
    "meta_clicks": 315.0,
    "meta_impr": 7010.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 1.0,
+   "meta_vc": 19.0,
    "meta_value": 54.9
   },
   "2024-11-13": {
@@ -28384,7 +28409,10 @@
    "cogs": 0.0,
    "meta_spend": 22.0,
    "meta_clicks": 61.0,
-   "meta_impr": 1438.0
+   "meta_impr": 1438.0,
+   "meta_ic": 3.0,
+   "meta_atc": 4.0,
+   "meta_vc": 6.0
   },
   "2024-11-14": {
    "orders": 1.0,
@@ -28401,6 +28429,10 @@
    "meta_spend": 211.19,
    "meta_clicks": 2030.0,
    "meta_impr": 57862.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 315.0,
    "meta_value": 148.9
   },
   "2024-11-15": {
@@ -28412,7 +28444,9 @@
    "cogs": 0.0,
    "meta_spend": 140.74,
    "meta_clicks": 2280.0,
-   "meta_impr": 51378.0
+   "meta_impr": 51378.0,
+   "meta_atc": 5.0,
+   "meta_vc": 184.0
   },
   "2024-11-16": {
    "orders": 1.0,
@@ -28429,6 +28463,10 @@
    "meta_spend": 205.82,
    "meta_clicks": 3366.0,
    "meta_impr": 84157.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 8.0,
+   "meta_vc": 154.0,
    "meta_value": 42.6
   },
   "2024-11-17": {
@@ -28445,7 +28483,9 @@
    "sp_fees": 1.39,
    "meta_spend": 107.3,
    "meta_clicks": 390.0,
-   "meta_impr": 9012.0
+   "meta_impr": 9012.0,
+   "meta_atc": 2.0,
+   "meta_vc": 86.0
   },
   "2024-11-18": {
    "orders": 0.0,
@@ -28456,7 +28496,9 @@
    "cogs": 0.0,
    "meta_spend": 105.97,
    "meta_clicks": 362.0,
-   "meta_impr": 9215.0
+   "meta_impr": 9215.0,
+   "meta_atc": 1.0,
+   "meta_vc": 18.0
   },
   "2024-11-19": {
    "orders": 0.0,
@@ -28467,7 +28509,9 @@
    "cogs": 0.0,
    "meta_spend": 110.91,
    "meta_clicks": 1030.0,
-   "meta_impr": 28921.0
+   "meta_impr": 28921.0,
+   "meta_atc": 1.0,
+   "meta_vc": 12.0
   },
   "2024-11-20": {
    "orders": 0.0,
@@ -28478,7 +28522,8 @@
    "cogs": 0.0,
    "meta_spend": 99.08,
    "meta_clicks": 311.0,
-   "meta_impr": 25411.0
+   "meta_impr": 25411.0,
+   "meta_vc": 60.0
   },
   "2024-11-21": {
    "orders": 0.0,
@@ -28489,7 +28534,9 @@
    "cogs": 0.0,
    "meta_spend": 0.92,
    "meta_clicks": 8.0,
-   "meta_impr": 490.0
+   "meta_impr": 490.0,
+   "meta_atc": 2.0,
+   "meta_vc": 29.0
   },
   "2024-11-22": {
    "orders": 0.0,
@@ -28500,7 +28547,8 @@
    "cogs": 0.0,
    "meta_spend": 60.51,
    "meta_clicks": 1908.0,
-   "meta_impr": 31405.0
+   "meta_impr": 31405.0,
+   "meta_vc": 8.0
   },
   "2024-11-23": {
    "orders": 0.0,
@@ -28511,7 +28559,9 @@
    "cogs": 0.0,
    "meta_spend": 66.02,
    "meta_clicks": 1856.0,
-   "meta_impr": 29980.0
+   "meta_impr": 29980.0,
+   "meta_atc": 2.0,
+   "meta_vc": 39.0
   },
   "2024-11-24": {
    "orders": 3.0,
@@ -28528,6 +28578,10 @@
    "meta_spend": 102.01,
    "meta_clicks": 1250.0,
    "meta_impr": 38639.0,
+   "meta_conv": 2.0,
+   "meta_ic": 10.0,
+   "meta_atc": 39.0,
+   "meta_vc": 385.0,
    "meta_value": 134.8
   },
   "2024-11-25": {
@@ -28539,7 +28593,9 @@
    "cogs": 0.0,
    "meta_spend": 102.12,
    "meta_clicks": 781.0,
-   "meta_impr": 23794.0
+   "meta_impr": 23794.0,
+   "meta_atc": 8.0,
+   "meta_vc": 495.0
   },
   "2024-11-26": {
    "orders": 1.0,
@@ -28555,7 +28611,10 @@
    "sp_fees": 2.31,
    "meta_spend": 136.83,
    "meta_clicks": 822.0,
-   "meta_impr": 23863.0
+   "meta_impr": 23863.0,
+   "meta_ic": 1.0,
+   "meta_atc": 47.0,
+   "meta_vc": 606.0
   },
   "2024-11-27": {
    "orders": 1.0,
@@ -28572,6 +28631,10 @@
    "meta_spend": 133.97,
    "meta_clicks": 717.0,
    "meta_impr": 24981.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 34.0,
+   "meta_vc": 444.0,
    "meta_value": 83.4
   },
   "2024-11-28": {
@@ -28583,7 +28646,10 @@
    "cogs": 0.0,
    "meta_spend": 93.91,
    "meta_clicks": 458.0,
-   "meta_impr": 16762.0
+   "meta_impr": 16762.0,
+   "meta_ic": 5.0,
+   "meta_atc": 16.0,
+   "meta_vc": 338.0
   },
   "2024-11-29": {
    "orders": 1.0,
@@ -28600,6 +28666,10 @@
    "meta_spend": 84.73,
    "meta_clicks": 407.0,
    "meta_impr": 15111.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 14.0,
+   "meta_vc": 269.0,
    "meta_value": 38.9
   },
   "2024-11-30": {
@@ -28617,6 +28687,10 @@
    "meta_spend": 95.3,
    "meta_clicks": 440.0,
    "meta_impr": 14312.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 25.0,
+   "meta_vc": 281.0,
    "meta_value": 68.1
   },
   "2024-12-01": {
@@ -28628,7 +28702,10 @@
    "cogs": 0.0,
    "meta_spend": 116.89,
    "meta_clicks": 590.0,
-   "meta_impr": 20340.0
+   "meta_impr": 20340.0,
+   "meta_ic": 2.0,
+   "meta_atc": 42.0,
+   "meta_vc": 430.0
   },
   "2024-12-02": {
    "orders": 0.0,
@@ -28639,7 +28716,10 @@
    "cogs": 0.0,
    "meta_spend": 49.84,
    "meta_clicks": 162.0,
-   "meta_impr": 4750.0
+   "meta_impr": 4750.0,
+   "meta_ic": 2.0,
+   "meta_atc": 13.0,
+   "meta_vc": 118.0
   },
   "2024-12-03": {
    "orders": 0.0,
@@ -28650,7 +28730,9 @@
    "cogs": 0.0,
    "meta_spend": 171.85,
    "meta_clicks": 617.0,
-   "meta_impr": 12552.0
+   "meta_impr": 12552.0,
+   "meta_atc": 4.0,
+   "meta_vc": 50.0
   },
   "2024-12-04": {
    "orders": 0.0,
@@ -28661,7 +28743,9 @@
    "cogs": 0.0,
    "meta_spend": 167.68,
    "meta_clicks": 558.0,
-   "meta_impr": 13900.0
+   "meta_impr": 13900.0,
+   "meta_atc": 7.0,
+   "meta_vc": 34.0
   },
   "2024-12-05": {
    "orders": 0.0,
@@ -28672,7 +28756,9 @@
    "cogs": 0.0,
    "meta_spend": 124.66,
    "meta_clicks": 495.0,
-   "meta_impr": 13165.0
+   "meta_impr": 13165.0,
+   "meta_atc": 3.0,
+   "meta_vc": 23.0
   },
   "2024-12-06": {
    "orders": 0.0,
@@ -28683,7 +28769,9 @@
    "cogs": 0.0,
    "meta_spend": 107.37,
    "meta_clicks": 393.0,
-   "meta_impr": 11294.0
+   "meta_impr": 11294.0,
+   "meta_atc": 4.0,
+   "meta_vc": 37.0
   },
   "2024-12-07": {
    "orders": 0.0,
@@ -28694,7 +28782,9 @@
    "cogs": 0.0,
    "meta_spend": 113.45,
    "meta_clicks": 418.0,
-   "meta_impr": 11296.0
+   "meta_impr": 11296.0,
+   "meta_atc": 3.0,
+   "meta_vc": 52.0
   },
   "2024-12-08": {
    "orders": 0.0,
@@ -28705,7 +28795,10 @@
    "cogs": 0.0,
    "meta_spend": 209.39,
    "meta_clicks": 989.0,
-   "meta_impr": 30022.0
+   "meta_impr": 30022.0,
+   "meta_ic": 11.0,
+   "meta_atc": 37.0,
+   "meta_vc": 622.0
   },
   "2024-12-09": {
    "orders": 0.0,
@@ -28716,7 +28809,10 @@
    "cogs": 0.0,
    "meta_spend": 23.45,
    "meta_clicks": 142.0,
-   "meta_impr": 3438.0
+   "meta_impr": 3438.0,
+   "meta_ic": 3.0,
+   "meta_atc": 12.0,
+   "meta_vc": 198.0
   },
   "2024-12-10": {
    "orders": 0.0,
@@ -28727,7 +28823,10 @@
    "cogs": 0.0,
    "meta_spend": 100.0,
    "meta_clicks": 568.0,
-   "meta_impr": 14741.0
+   "meta_impr": 14741.0,
+   "meta_ic": 3.0,
+   "meta_atc": 73.0,
+   "meta_vc": 537.0
   },
   "2024-12-11": {
    "orders": 0.0,
@@ -28738,7 +28837,10 @@
    "cogs": 0.0,
    "meta_spend": 74.14,
    "meta_clicks": 366.0,
-   "meta_impr": 9737.0
+   "meta_impr": 9737.0,
+   "meta_ic": 5.0,
+   "meta_atc": 12.0,
+   "meta_vc": 294.0
   },
   "2024-12-12": {
    "orders": 3.0,
@@ -28755,6 +28857,10 @@
    "meta_spend": 124.4,
    "meta_clicks": 624.0,
    "meta_impr": 12945.0,
+   "meta_conv": 2.0,
+   "meta_ic": 7.0,
+   "meta_atc": 52.0,
+   "meta_vc": 539.0,
    "meta_value": 335.95
   },
   "2024-12-13": {
@@ -28766,7 +28872,9 @@
    "cogs": 0.0,
    "meta_spend": 0.46,
    "meta_clicks": 3.0,
-   "meta_impr": 62.0
+   "meta_impr": 62.0,
+   "meta_ic": 2.0,
+   "meta_vc": 21.0
   },
   "2024-12-14": {
    "orders": 0.0,
@@ -28777,7 +28885,10 @@
    "cogs": 0.0,
    "meta_spend": 150.98,
    "meta_clicks": 907.0,
-   "meta_impr": 21321.0
+   "meta_impr": 21321.0,
+   "meta_ic": 2.0,
+   "meta_atc": 68.0,
+   "meta_vc": 797.0
   },
   "2024-12-15": {
    "orders": 0.0,
@@ -28785,7 +28896,12 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_atc": 4.0,
+   "meta_vc": 18.0
   },
   "2024-12-16": {
    "orders": 0.0,
@@ -28793,7 +28909,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2024-12-17": {
    "orders": 1.0,
@@ -28806,7 +28926,12 @@
    "repeat_orders": 0.0,
    "shopify_payments_amount": 40.05,
    "shopify_payments_orders": 1.0,
-   "sp_fees": 1.14
+   "sp_fees": 1.14,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_atc": 1.0,
+   "meta_vc": 5.0
   },
   "2024-12-18": {
    "orders": 0.0,
@@ -28850,6 +28975,10 @@
    "meta_spend": 203.31,
    "meta_clicks": 1037.0,
    "meta_impr": 38416.0,
+   "meta_conv": 3.0,
+   "meta_ic": 8.0,
+   "meta_atc": 99.0,
+   "meta_vc": 643.0,
    "meta_value": 211.3
   },
   "2024-12-22": {
@@ -28861,7 +28990,10 @@
    "cogs": 0.0,
    "meta_spend": 279.4,
    "meta_clicks": 1296.0,
-   "meta_impr": 34639.0
+   "meta_impr": 34639.0,
+   "meta_ic": 17.0,
+   "meta_atc": 63.0,
+   "meta_vc": 915.0
   },
   "2024-12-23": {
    "orders": 0.0,
@@ -28872,7 +29004,10 @@
    "cogs": 0.0,
    "meta_spend": 146.35,
    "meta_clicks": 578.0,
-   "meta_impr": 16373.0
+   "meta_impr": 16373.0,
+   "meta_ic": 3.0,
+   "meta_atc": 29.0,
+   "meta_vc": 506.0
   },
   "2024-12-24": {
    "orders": 1.0,
@@ -28886,6 +29021,12 @@
    "shopify_payments_amount": 54.5,
    "shopify_payments_orders": 1.0,
    "sp_fees": 1.44,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_vc": 8.0,
    "meta_value": 54.5
   },
   "2024-12-25": {
@@ -28894,7 +29035,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 6.0
   },
   "2024-12-26": {
    "orders": 0.0,
@@ -28902,7 +29047,12 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_ic": 1.0,
+   "meta_vc": 2.0
   },
   "2024-12-27": {
    "orders": 1.0,
@@ -28916,6 +29066,13 @@
    "shopify_payments_amount": 85.1,
    "shopify_payments_orders": 1.0,
    "sp_fees": 2.09,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 3.0,
    "meta_value": 85.1
   },
   "2024-12-28": {
@@ -28924,7 +29081,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2024-12-29": {
    "orders": 0.0,
@@ -28959,7 +29120,10 @@
    "cogs": 0.0,
    "meta_spend": 79.37,
    "meta_clicks": 853.0,
-   "meta_impr": 23881.0
+   "meta_impr": 23881.0,
+   "meta_ic": 3.0,
+   "meta_atc": 30.0,
+   "meta_vc": 621.0
   },
   "2025-01-02": {
    "orders": 0.0,
@@ -28970,7 +29134,10 @@
    "cogs": 0.0,
    "meta_spend": 38.54,
    "meta_clicks": 351.0,
-   "meta_impr": 9151.0
+   "meta_impr": 9151.0,
+   "meta_ic": 6.0,
+   "meta_atc": 39.0,
+   "meta_vc": 290.0
   },
   "2025-01-03": {
    "orders": 1.0,
@@ -28987,6 +29154,10 @@
    "meta_spend": 33.14,
    "meta_clicks": 239.0,
    "meta_impr": 6311.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 27.0,
+   "meta_vc": 198.0,
    "meta_value": 38.9
   },
   "2025-01-04": {
@@ -29004,6 +29175,10 @@
    "meta_spend": 33.81,
    "meta_clicks": 255.0,
    "meta_impr": 6318.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 36.0,
+   "meta_vc": 236.0,
    "meta_value": 83.4
   },
   "2025-01-05": {
@@ -29021,6 +29196,10 @@
    "meta_spend": 35.21,
    "meta_clicks": 277.0,
    "meta_impr": 6577.0,
+   "meta_conv": 1.0,
+   "meta_ic": 8.0,
+   "meta_atc": 17.0,
+   "meta_vc": 210.0,
    "meta_value": 102.1
   },
   "2025-01-06": {
@@ -29041,6 +29220,10 @@
    "meta_spend": 42.5,
    "meta_clicks": 388.0,
    "meta_impr": 8924.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 30.0,
+   "meta_vc": 292.0,
    "meta_value": 110.4
   },
   "2025-01-07": {
@@ -29058,6 +29241,9 @@
    "meta_spend": 34.04,
    "meta_clicks": 280.0,
    "meta_impr": 6152.0,
+   "meta_conv": 1.0,
+   "meta_atc": 14.0,
+   "meta_vc": 189.0,
    "meta_value": 42.6
   },
   "2025-01-08": {
@@ -29069,7 +29255,10 @@
    "cogs": 0.0,
    "meta_spend": 33.58,
    "meta_clicks": 242.0,
-   "meta_impr": 6478.0
+   "meta_impr": 6478.0,
+   "meta_ic": 5.0,
+   "meta_atc": 16.0,
+   "meta_vc": 208.0
   },
   "2025-01-09": {
    "orders": 2.0,
@@ -29086,6 +29275,10 @@
    "meta_spend": 32.75,
    "meta_clicks": 281.0,
    "meta_impr": 7390.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 18.0,
+   "meta_vc": 206.0,
    "meta_value": 104.9
   },
   "2025-01-10": {
@@ -29103,6 +29296,10 @@
    "meta_spend": 31.86,
    "meta_clicks": 225.0,
    "meta_impr": 7197.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 16.0,
+   "meta_vc": 172.0,
    "meta_value": 34.1
   },
   "2025-01-11": {
@@ -29114,7 +29311,10 @@
    "cogs": 0.0,
    "meta_spend": 34.45,
    "meta_clicks": 257.0,
-   "meta_impr": 5552.0
+   "meta_impr": 5552.0,
+   "meta_ic": 3.0,
+   "meta_atc": 16.0,
+   "meta_vc": 201.0
   },
   "2025-01-12": {
    "orders": 1.0,
@@ -29131,6 +29331,10 @@
    "meta_spend": 37.08,
    "meta_clicks": 267.0,
    "meta_impr": 7017.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 23.0,
+   "meta_vc": 191.0,
    "meta_value": 78.3
   },
   "2025-01-13": {
@@ -29142,7 +29346,10 @@
    "cogs": 0.0,
    "meta_spend": 35.07,
    "meta_clicks": 245.0,
-   "meta_impr": 6907.0
+   "meta_impr": 6907.0,
+   "meta_ic": 1.0,
+   "meta_atc": 14.0,
+   "meta_vc": 162.0
   },
   "2025-01-14": {
    "orders": 0.0,
@@ -29153,7 +29360,9 @@
    "cogs": 0.0,
    "meta_spend": 31.3,
    "meta_clicks": 194.0,
-   "meta_impr": 5468.0
+   "meta_impr": 5468.0,
+   "meta_atc": 10.0,
+   "meta_vc": 167.0
   },
   "2025-01-15": {
    "orders": 1.0,
@@ -29169,7 +29378,9 @@
    "paypal_fees": 1.94,
    "meta_spend": 49.77,
    "meta_clicks": 387.0,
-   "meta_impr": 9320.0
+   "meta_impr": 9320.0,
+   "meta_atc": 5.0,
+   "meta_vc": 313.0
   },
   "2025-01-16": {
    "orders": 0.0,
@@ -29180,7 +29391,10 @@
    "cogs": 0.0,
    "meta_spend": 39.79,
    "meta_clicks": 253.0,
-   "meta_impr": 6665.0
+   "meta_impr": 6665.0,
+   "meta_ic": 2.0,
+   "meta_atc": 12.0,
+   "meta_vc": 198.0
   },
   "2025-01-17": {
    "orders": 0.0,
@@ -29191,7 +29405,9 @@
    "cogs": 0.0,
    "meta_spend": 38.73,
    "meta_clicks": 251.0,
-   "meta_impr": 6751.0
+   "meta_impr": 6751.0,
+   "meta_atc": 6.0,
+   "meta_vc": 179.0
   },
   "2025-01-18": {
    "orders": 1.0,
@@ -29208,6 +29424,10 @@
    "meta_spend": 35.77,
    "meta_clicks": 229.0,
    "meta_impr": 6260.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 4.0,
+   "meta_vc": 173.0,
    "meta_value": 88.5
   },
   "2025-01-19": {
@@ -29219,7 +29439,10 @@
    "cogs": 0.0,
    "meta_spend": 37.79,
    "meta_clicks": 299.0,
-   "meta_impr": 8370.0
+   "meta_impr": 8370.0,
+   "meta_ic": 2.0,
+   "meta_atc": 40.0,
+   "meta_vc": 238.0
   },
   "2025-01-20": {
    "orders": 0.0,
@@ -29230,7 +29453,9 @@
    "cogs": 0.0,
    "meta_spend": 34.32,
    "meta_clicks": 247.0,
-   "meta_impr": 7448.0
+   "meta_impr": 7448.0,
+   "meta_atc": 6.0,
+   "meta_vc": 178.0
   },
   "2025-01-21": {
    "orders": 1.0,
@@ -29246,7 +29471,10 @@
    "sp_fees": 3.35,
    "meta_spend": 37.02,
    "meta_clicks": 274.0,
-   "meta_impr": 6611.0
+   "meta_impr": 6611.0,
+   "meta_ic": 4.0,
+   "meta_atc": 24.0,
+   "meta_vc": 210.0
   },
   "2025-01-22": {
    "orders": 0.0,
@@ -29257,7 +29485,10 @@
    "cogs": 0.0,
    "meta_spend": 33.72,
    "meta_clicks": 184.0,
-   "meta_impr": 5165.0
+   "meta_impr": 5165.0,
+   "meta_ic": 5.0,
+   "meta_atc": 31.0,
+   "meta_vc": 164.0
   },
   "2025-01-23": {
    "orders": 0.0,
@@ -29268,7 +29499,9 @@
    "cogs": 0.0,
    "meta_spend": 35.25,
    "meta_clicks": 198.0,
-   "meta_impr": 5805.0
+   "meta_impr": 5805.0,
+   "meta_atc": 3.0,
+   "meta_vc": 162.0
   },
   "2025-01-24": {
    "orders": 0.0,
@@ -29279,7 +29512,10 @@
    "cogs": 0.0,
    "meta_spend": 32.72,
    "meta_clicks": 144.0,
-   "meta_impr": 4624.0
+   "meta_impr": 4624.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 116.0
   },
   "2025-01-25": {
    "orders": 0.0,
@@ -29290,7 +29526,10 @@
    "cogs": 0.0,
    "meta_spend": 33.06,
    "meta_clicks": 196.0,
-   "meta_impr": 4872.0
+   "meta_impr": 4872.0,
+   "meta_ic": 3.0,
+   "meta_atc": 21.0,
+   "meta_vc": 180.0
   },
   "2025-01-26": {
    "orders": 3.0,
@@ -29310,6 +29549,10 @@
    "meta_spend": 41.77,
    "meta_clicks": 284.0,
    "meta_impr": 7076.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 26.0,
+   "meta_vc": 225.0,
    "meta_value": 91.2
   },
   "2025-01-27": {
@@ -29321,7 +29564,10 @@
    "cogs": 0.0,
    "meta_spend": 34.84,
    "meta_clicks": 314.0,
-   "meta_impr": 7504.0
+   "meta_impr": 7504.0,
+   "meta_ic": 5.0,
+   "meta_atc": 10.0,
+   "meta_vc": 286.0
   },
   "2025-01-28": {
    "orders": 2.0,
@@ -29338,6 +29584,10 @@
    "meta_spend": 32.14,
    "meta_clicks": 237.0,
    "meta_impr": 7106.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 11.0,
+   "meta_vc": 197.0,
    "meta_value": 30.7
   },
   "2025-01-29": {
@@ -29349,7 +29599,9 @@
    "cogs": 0.0,
    "meta_spend": 33.45,
    "meta_clicks": 242.0,
-   "meta_impr": 6509.0
+   "meta_impr": 6509.0,
+   "meta_atc": 7.0,
+   "meta_vc": 205.0
   },
   "2025-01-30": {
    "orders": 0.0,
@@ -29360,7 +29612,10 @@
    "cogs": 0.0,
    "meta_spend": 33.76,
    "meta_clicks": 236.0,
-   "meta_impr": 5910.0
+   "meta_impr": 5910.0,
+   "meta_ic": 1.0,
+   "meta_atc": 17.0,
+   "meta_vc": 205.0
   },
   "2025-01-31": {
    "orders": 0.0,
@@ -29371,7 +29626,10 @@
    "cogs": 0.0,
    "meta_spend": 33.26,
    "meta_clicks": 184.0,
-   "meta_impr": 5559.0
+   "meta_impr": 5559.0,
+   "meta_ic": 3.0,
+   "meta_atc": 9.0,
+   "meta_vc": 159.0
   },
   "2025-02-01": {
    "orders": 0.0,
@@ -29382,7 +29640,10 @@
    "cogs": 0.0,
    "meta_spend": 36.5,
    "meta_clicks": 219.0,
-   "meta_impr": 5475.0
+   "meta_impr": 5475.0,
+   "meta_ic": 4.0,
+   "meta_atc": 12.0,
+   "meta_vc": 175.0
   },
   "2025-02-02": {
    "orders": 1.0,
@@ -29398,7 +29659,10 @@
    "sp_fees": 1.02,
    "meta_spend": 40.82,
    "meta_clicks": 250.0,
-   "meta_impr": 7107.0
+   "meta_impr": 7107.0,
+   "meta_ic": 3.0,
+   "meta_atc": 27.0,
+   "meta_vc": 219.0
   },
   "2025-02-03": {
    "orders": 1.0,
@@ -29415,6 +29679,10 @@
    "meta_spend": 41.09,
    "meta_clicks": 281.0,
    "meta_impr": 7090.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 16.0,
+   "meta_vc": 260.0,
    "meta_value": 20.9
   },
   "2025-02-04": {
@@ -29432,6 +29700,10 @@
    "meta_spend": 41.69,
    "meta_clicks": 201.0,
    "meta_impr": 5444.0,
+   "meta_conv": 2.0,
+   "meta_ic": 9.0,
+   "meta_atc": 21.0,
+   "meta_vc": 200.0,
    "meta_value": 133.5
   },
   "2025-02-05": {
@@ -29443,7 +29715,10 @@
    "cogs": 0.0,
    "meta_spend": 40.63,
    "meta_clicks": 204.0,
-   "meta_impr": 5516.0
+   "meta_impr": 5516.0,
+   "meta_ic": 3.0,
+   "meta_atc": 18.0,
+   "meta_vc": 194.0
   },
   "2025-02-06": {
    "orders": 0.0,
@@ -29454,7 +29729,10 @@
    "cogs": 0.0,
    "meta_spend": 35.22,
    "meta_clicks": 174.0,
-   "meta_impr": 5147.0
+   "meta_impr": 5147.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 142.0
   },
   "2025-02-07": {
    "orders": 0.0,
@@ -29465,7 +29743,10 @@
    "cogs": 0.0,
    "meta_spend": 39.71,
    "meta_clicks": 244.0,
-   "meta_impr": 6865.0
+   "meta_impr": 6865.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 232.0
   },
   "2025-02-08": {
    "orders": 0.0,
@@ -29476,7 +29757,10 @@
    "cogs": 0.0,
    "meta_spend": 40.5,
    "meta_clicks": 239.0,
-   "meta_impr": 6064.0
+   "meta_impr": 6064.0,
+   "meta_ic": 2.0,
+   "meta_atc": 16.0,
+   "meta_vc": 186.0
   },
   "2025-02-09": {
    "orders": 0.0,
@@ -29487,7 +29771,10 @@
    "cogs": 0.0,
    "meta_spend": 45.47,
    "meta_clicks": 302.0,
-   "meta_impr": 7725.0
+   "meta_impr": 7725.0,
+   "meta_ic": 1.0,
+   "meta_atc": 16.0,
+   "meta_vc": 225.0
   },
   "2025-02-10": {
    "orders": 1.0,
@@ -29503,7 +29790,9 @@
    "sp_fees": 1.81,
    "meta_spend": 30.79,
    "meta_clicks": 141.0,
-   "meta_impr": 4369.0
+   "meta_impr": 4369.0,
+   "meta_atc": 15.0,
+   "meta_vc": 136.0
   },
   "2025-02-11": {
    "orders": 0.0,
@@ -29514,7 +29803,9 @@
    "cogs": 0.0,
    "meta_spend": 30.82,
    "meta_clicks": 149.0,
-   "meta_impr": 5583.0
+   "meta_impr": 5583.0,
+   "meta_atc": 3.0,
+   "meta_vc": 142.0
   },
   "2025-02-12": {
    "orders": 0.0,
@@ -29525,7 +29816,10 @@
    "cogs": 0.0,
    "meta_spend": 79.28,
    "meta_clicks": 392.0,
-   "meta_impr": 11622.0
+   "meta_impr": 11622.0,
+   "meta_ic": 4.0,
+   "meta_atc": 14.0,
+   "meta_vc": 307.0
   },
   "2025-02-13": {
    "orders": 1.0,
@@ -29542,6 +29836,10 @@
    "meta_spend": 60.95,
    "meta_clicks": 288.0,
    "meta_impr": 6383.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 13.0,
+   "meta_vc": 268.0,
    "meta_value": 85.9
   },
   "2025-02-14": {
@@ -29553,7 +29851,10 @@
    "cogs": 0.0,
    "meta_spend": 76.53,
    "meta_clicks": 390.0,
-   "meta_impr": 10057.0
+   "meta_impr": 10057.0,
+   "meta_ic": 3.0,
+   "meta_atc": 22.0,
+   "meta_vc": 359.0
   },
   "2025-02-15": {
    "orders": 2.0,
@@ -29570,6 +29871,10 @@
    "meta_spend": 78.91,
    "meta_clicks": 396.0,
    "meta_impr": 9516.0,
+   "meta_conv": 2.0,
+   "meta_ic": 7.0,
+   "meta_atc": 24.0,
+   "meta_vc": 390.0,
    "meta_value": 330.35
   },
   "2025-02-16": {
@@ -29587,6 +29892,10 @@
    "meta_spend": 53.74,
    "meta_clicks": 221.0,
    "meta_impr": 5259.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 9.0,
+   "meta_vc": 198.0,
    "meta_value": 231.8
   },
   "2025-02-17": {
@@ -29598,7 +29907,10 @@
    "cogs": 0.0,
    "meta_spend": 40.61,
    "meta_clicks": 203.0,
-   "meta_impr": 4560.0
+   "meta_impr": 4560.0,
+   "meta_ic": 3.0,
+   "meta_atc": 11.0,
+   "meta_vc": 156.0
   },
   "2025-02-18": {
    "orders": 1.0,
@@ -29615,6 +29927,10 @@
    "meta_spend": 36.52,
    "meta_clicks": 153.0,
    "meta_impr": 4012.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 20.0,
+   "meta_vc": 127.0,
    "meta_value": 96.15
   },
   "2025-02-19": {
@@ -29635,6 +29951,10 @@
    "meta_spend": 41.45,
    "meta_clicks": 244.0,
    "meta_impr": 5183.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 19.0,
+   "meta_vc": 178.0,
    "meta_value": 62.15
   },
   "2025-02-20": {
@@ -29646,7 +29966,10 @@
    "cogs": 0.0,
    "meta_spend": 38.49,
    "meta_clicks": 164.0,
-   "meta_impr": 4646.0
+   "meta_impr": 4646.0,
+   "meta_ic": 2.0,
+   "meta_atc": 3.0,
+   "meta_vc": 119.0
   },
   "2025-02-21": {
    "orders": 1.0,
@@ -29663,6 +29986,10 @@
    "meta_spend": 36.43,
    "meta_clicks": 146.0,
    "meta_impr": 3648.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 6.0,
+   "meta_vc": 153.0,
    "meta_value": 34.9
   },
   "2025-02-22": {
@@ -29680,6 +30007,10 @@
    "meta_spend": 36.71,
    "meta_clicks": 161.0,
    "meta_impr": 3684.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 10.0,
+   "meta_vc": 107.0,
    "meta_value": 91.0
   },
   "2025-02-23": {
@@ -29691,7 +30022,10 @@
    "cogs": 0.0,
    "meta_spend": 43.49,
    "meta_clicks": 219.0,
-   "meta_impr": 5593.0
+   "meta_impr": 5593.0,
+   "meta_ic": 7.0,
+   "meta_atc": 40.0,
+   "meta_vc": 223.0
   },
   "2025-02-24": {
    "orders": 0.0,
@@ -29702,7 +30036,10 @@
    "cogs": 0.0,
    "meta_spend": 40.6,
    "meta_clicks": 156.0,
-   "meta_impr": 4613.0
+   "meta_impr": 4613.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 93.0
   },
   "2025-02-25": {
    "orders": 0.0,
@@ -29713,7 +30050,9 @@
    "cogs": 0.0,
    "meta_spend": 39.18,
    "meta_clicks": 174.0,
-   "meta_impr": 3581.0
+   "meta_impr": 3581.0,
+   "meta_atc": 9.0,
+   "meta_vc": 120.0
   },
   "2025-02-26": {
    "orders": 0.0,
@@ -29724,7 +30063,10 @@
    "cogs": 0.0,
    "meta_spend": 39.43,
    "meta_clicks": 194.0,
-   "meta_impr": 4020.0
+   "meta_impr": 4020.0,
+   "meta_ic": 2.0,
+   "meta_atc": 24.0,
+   "meta_vc": 123.0
   },
   "2025-02-27": {
    "orders": 0.0,
@@ -29735,7 +30077,9 @@
    "cogs": 0.0,
    "meta_spend": 37.28,
    "meta_clicks": 161.0,
-   "meta_impr": 4618.0
+   "meta_impr": 4618.0,
+   "meta_atc": 9.0,
+   "meta_vc": 117.0
   },
   "2025-02-28": {
    "orders": 0.0,
@@ -29746,7 +30090,9 @@
    "cogs": 0.0,
    "meta_spend": 9.76,
    "meta_clicks": 39.0,
-   "meta_impr": 1043.0
+   "meta_impr": 1043.0,
+   "meta_atc": 5.0,
+   "meta_vc": 34.0
   },
   "2025-03-01": {
    "orders": 1.0,
@@ -29763,6 +30109,10 @@
    "meta_spend": 67.96,
    "meta_clicks": 389.0,
    "meta_impr": 10181.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 20.0,
+   "meta_vc": 239.0,
    "meta_value": 76.9
   },
   "2025-03-02": {
@@ -29779,7 +30129,10 @@
    "sp_fees": 1.62,
    "meta_spend": 45.13,
    "meta_clicks": 242.0,
-   "meta_impr": 6391.0
+   "meta_impr": 6391.0,
+   "meta_ic": 1.0,
+   "meta_atc": 19.0,
+   "meta_vc": 199.0
   },
   "2025-03-03": {
    "orders": 0.0,
@@ -29790,7 +30143,10 @@
    "cogs": 0.0,
    "meta_spend": 38.77,
    "meta_clicks": 196.0,
-   "meta_impr": 5895.0
+   "meta_impr": 5895.0,
+   "meta_ic": 1.0,
+   "meta_atc": 26.0,
+   "meta_vc": 155.0
   },
   "2025-03-04": {
    "orders": 0.0,
@@ -29801,7 +30157,9 @@
    "cogs": 0.0,
    "meta_spend": 38.39,
    "meta_clicks": 161.0,
-   "meta_impr": 5449.0
+   "meta_impr": 5449.0,
+   "meta_atc": 2.0,
+   "meta_vc": 125.0
   },
   "2025-03-05": {
    "orders": 0.0,
@@ -29812,7 +30170,10 @@
    "cogs": 0.0,
    "meta_spend": 40.01,
    "meta_clicks": 163.0,
-   "meta_impr": 4877.0
+   "meta_impr": 4877.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 138.0
   },
   "2025-03-06": {
    "orders": 0.0,
@@ -29823,7 +30184,10 @@
    "cogs": 0.0,
    "meta_spend": 37.46,
    "meta_clicks": 198.0,
-   "meta_impr": 5326.0
+   "meta_impr": 5326.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 117.0
   },
   "2025-03-07": {
    "orders": 0.0,
@@ -29834,7 +30198,10 @@
    "cogs": 0.0,
    "meta_spend": 38.94,
    "meta_clicks": 153.0,
-   "meta_impr": 4588.0
+   "meta_impr": 4588.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 119.0
   },
   "2025-03-08": {
    "orders": 2.0,
@@ -29851,6 +30218,10 @@
    "meta_spend": 39.18,
    "meta_clicks": 156.0,
    "meta_impr": 4083.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 7.0,
+   "meta_vc": 90.0,
    "meta_value": 67.35
   },
   "2025-03-09": {
@@ -29862,7 +30233,10 @@
    "cogs": 0.0,
    "meta_spend": 44.44,
    "meta_clicks": 202.0,
-   "meta_impr": 5967.0
+   "meta_impr": 5967.0,
+   "meta_ic": 2.0,
+   "meta_atc": 24.0,
+   "meta_vc": 146.0
   },
   "2025-03-10": {
    "orders": 0.0,
@@ -29873,7 +30247,10 @@
    "cogs": 0.0,
    "meta_spend": 43.35,
    "meta_clicks": 198.0,
-   "meta_impr": 6204.0
+   "meta_impr": 6204.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 133.0
   },
   "2025-03-11": {
    "orders": 0.0,
@@ -29884,7 +30261,10 @@
    "cogs": 0.0,
    "meta_spend": 38.11,
    "meta_clicks": 177.0,
-   "meta_impr": 5095.0
+   "meta_impr": 5095.0,
+   "meta_ic": 1.0,
+   "meta_atc": 9.0,
+   "meta_vc": 158.0
   },
   "2025-03-12": {
    "orders": 0.0,
@@ -29895,7 +30275,9 @@
    "cogs": 0.0,
    "meta_spend": 38.69,
    "meta_clicks": 209.0,
-   "meta_impr": 5004.0
+   "meta_impr": 5004.0,
+   "meta_atc": 8.0,
+   "meta_vc": 183.0
   },
   "2025-03-13": {
    "orders": 0.0,
@@ -29906,7 +30288,10 @@
    "cogs": 0.0,
    "meta_spend": 36.25,
    "meta_clicks": 157.0,
-   "meta_impr": 5529.0
+   "meta_impr": 5529.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 130.0
   },
   "2025-03-14": {
    "orders": 0.0,
@@ -29917,7 +30302,10 @@
    "cogs": 0.0,
    "meta_spend": 35.78,
    "meta_clicks": 140.0,
-   "meta_impr": 4064.0
+   "meta_impr": 4064.0,
+   "meta_ic": 4.0,
+   "meta_atc": 19.0,
+   "meta_vc": 129.0
   },
   "2025-03-15": {
    "orders": 2.0,
@@ -29934,6 +30322,10 @@
    "meta_spend": 59.62,
    "meta_clicks": 308.0,
    "meta_impr": 8757.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 20.0,
+   "meta_vc": 258.0,
    "meta_value": 119.0
   },
   "2025-03-16": {
@@ -29945,7 +30337,10 @@
    "cogs": 0.0,
    "meta_spend": 39.67,
    "meta_clicks": 205.0,
-   "meta_impr": 5649.0
+   "meta_impr": 5649.0,
+   "meta_ic": 1.0,
+   "meta_atc": 12.0,
+   "meta_vc": 171.0
   },
   "2025-03-17": {
    "orders": 0.0,
@@ -29956,7 +30351,10 @@
    "cogs": 0.0,
    "meta_spend": 34.97,
    "meta_clicks": 186.0,
-   "meta_impr": 5270.0
+   "meta_impr": 5270.0,
+   "meta_ic": 1.0,
+   "meta_atc": 21.0,
+   "meta_vc": 126.0
   },
   "2025-03-18": {
    "orders": 2.0,
@@ -29976,6 +30374,10 @@
    "meta_spend": 32.96,
    "meta_clicks": 170.0,
    "meta_impr": 5229.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 19.0,
+   "meta_vc": 162.0,
    "meta_value": 35.0
   },
   "2025-03-19": {
@@ -29993,6 +30395,10 @@
    "meta_spend": 34.1,
    "meta_clicks": 173.0,
    "meta_impr": 5881.0,
+   "meta_conv": 6.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 187.0,
    "meta_value": 129.0
   },
   "2025-03-20": {
@@ -30004,7 +30410,9 @@
    "cogs": 0.0,
    "meta_spend": 33.3,
    "meta_clicks": 187.0,
-   "meta_impr": 5659.0
+   "meta_impr": 5659.0,
+   "meta_atc": 7.0,
+   "meta_vc": 132.0
   },
   "2025-03-21": {
    "orders": 1.0,
@@ -30021,6 +30429,10 @@
    "meta_spend": 34.31,
    "meta_clicks": 212.0,
    "meta_impr": 6584.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 154.0,
    "meta_value": 80.0
   },
   "2025-03-22": {
@@ -30032,7 +30444,9 @@
    "cogs": 0.0,
    "meta_spend": 34.78,
    "meta_clicks": 183.0,
-   "meta_impr": 5903.0
+   "meta_impr": 5903.0,
+   "meta_atc": 5.0,
+   "meta_vc": 128.0
   },
   "2025-03-23": {
    "orders": 0.0,
@@ -30043,7 +30457,10 @@
    "cogs": 0.0,
    "meta_spend": 37.07,
    "meta_clicks": 208.0,
-   "meta_impr": 6420.0
+   "meta_impr": 6420.0,
+   "meta_ic": 2.0,
+   "meta_atc": 17.0,
+   "meta_vc": 149.0
   },
   "2025-03-24": {
    "orders": 0.0,
@@ -30054,7 +30471,10 @@
    "cogs": 0.0,
    "meta_spend": 34.83,
    "meta_clicks": 190.0,
-   "meta_impr": 5887.0
+   "meta_impr": 5887.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 136.0
   },
   "2025-03-25": {
    "orders": 1.0,
@@ -30071,6 +30491,10 @@
    "meta_spend": 33.7,
    "meta_clicks": 169.0,
    "meta_impr": 5979.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 15.0,
+   "meta_vc": 131.0,
    "meta_value": 103.0
   },
   "2025-03-26": {
@@ -30082,7 +30506,9 @@
    "cogs": 0.0,
    "meta_spend": 35.61,
    "meta_clicks": 182.0,
-   "meta_impr": 5820.0
+   "meta_impr": 5820.0,
+   "meta_atc": 12.0,
+   "meta_vc": 135.0
   },
   "2025-03-27": {
    "orders": 0.0,
@@ -30093,7 +30519,9 @@
    "cogs": 0.0,
    "meta_spend": 34.23,
    "meta_clicks": 148.0,
-   "meta_impr": 5281.0
+   "meta_impr": 5281.0,
+   "meta_atc": 18.0,
+   "meta_vc": 98.0
   },
   "2025-03-28": {
    "orders": 0.0,
@@ -30104,7 +30532,9 @@
    "cogs": 0.0,
    "meta_spend": 33.95,
    "meta_clicks": 128.0,
-   "meta_impr": 4451.0
+   "meta_impr": 4451.0,
+   "meta_atc": 2.0,
+   "meta_vc": 77.0
   },
   "2025-03-29": {
    "orders": 0.0,
@@ -30115,7 +30545,9 @@
    "cogs": 0.0,
    "meta_spend": 32.99,
    "meta_clicks": 139.0,
-   "meta_impr": 4567.0
+   "meta_impr": 4567.0,
+   "meta_atc": 4.0,
+   "meta_vc": 100.0
   },
   "2025-03-30": {
    "orders": 0.0,
@@ -30126,7 +30558,10 @@
    "cogs": 0.0,
    "meta_spend": 60.78,
    "meta_clicks": 240.0,
-   "meta_impr": 7938.0
+   "meta_impr": 7938.0,
+   "meta_ic": 1.0,
+   "meta_atc": 14.0,
+   "meta_vc": 155.0
   },
   "2025-03-31": {
    "orders": 0.0,
@@ -30137,7 +30572,9 @@
    "cogs": 0.0,
    "meta_spend": 40.31,
    "meta_clicks": 190.0,
-   "meta_impr": 5381.0
+   "meta_impr": 5381.0,
+   "meta_atc": 2.0,
+   "meta_vc": 90.0
   },
   "2025-04-01": {
    "orders": 1.0,
@@ -30154,6 +30591,10 @@
    "meta_spend": 43.44,
    "meta_clicks": 234.0,
    "meta_impr": 4730.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 8.0,
+   "meta_vc": 158.0,
    "meta_value": 30.0
   },
   "2025-04-02": {
@@ -30170,7 +30611,10 @@
    "sp_fees": 0.64,
    "meta_spend": 26.92,
    "meta_clicks": 132.0,
-   "meta_impr": 3290.0
+   "meta_impr": 3290.0,
+   "meta_ic": 1.0,
+   "meta_atc": 3.0,
+   "meta_vc": 85.0
   },
   "2025-04-03": {
    "orders": 1.0,
@@ -30187,6 +30631,10 @@
    "meta_spend": 14.22,
    "meta_clicks": 69.0,
    "meta_impr": 1865.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 49.0,
    "meta_value": 84.0
   },
   "2025-04-04": {
@@ -30203,7 +30651,10 @@
    "paypal_fees": 1.29,
    "meta_spend": 57.15,
    "meta_clicks": 278.0,
-   "meta_impr": 6983.0
+   "meta_impr": 6983.0,
+   "meta_ic": 2.0,
+   "meta_atc": 21.0,
+   "meta_vc": 191.0
   },
   "2025-04-05": {
    "orders": 0.0,
@@ -30214,7 +30665,10 @@
    "cogs": 0.0,
    "meta_spend": 55.84,
    "meta_clicks": 234.0,
-   "meta_impr": 7862.0
+   "meta_impr": 7862.0,
+   "meta_ic": 4.0,
+   "meta_atc": 18.0,
+   "meta_vc": 209.0
   },
   "2025-04-06": {
    "orders": 0.0,
@@ -30225,7 +30679,10 @@
    "cogs": 0.0,
    "meta_spend": 45.99,
    "meta_clicks": 219.0,
-   "meta_impr": 6401.0
+   "meta_impr": 6401.0,
+   "meta_ic": 1.0,
+   "meta_atc": 9.0,
+   "meta_vc": 193.0
   },
   "2025-04-07": {
    "orders": 1.0,
@@ -30241,7 +30698,10 @@
    "sp_fees": 2.9,
    "meta_spend": 38.21,
    "meta_clicks": 137.0,
-   "meta_impr": 4085.0
+   "meta_impr": 4085.0,
+   "meta_ic": 1.0,
+   "meta_atc": 12.0,
+   "meta_vc": 124.0
   },
   "2025-04-08": {
    "orders": 0.0,
@@ -30252,7 +30712,9 @@
    "cogs": 0.0,
    "meta_spend": 38.21,
    "meta_clicks": 182.0,
-   "meta_impr": 5891.0
+   "meta_impr": 5891.0,
+   "meta_atc": 19.0,
+   "meta_vc": 164.0
   },
   "2025-04-09": {
    "orders": 0.0,
@@ -30263,7 +30725,10 @@
    "cogs": 0.0,
    "meta_spend": 39.61,
    "meta_clicks": 151.0,
-   "meta_impr": 5374.0
+   "meta_impr": 5374.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 115.0
   },
   "2025-04-10": {
    "orders": 0.0,
@@ -30274,7 +30739,10 @@
    "cogs": 0.0,
    "meta_spend": 38.34,
    "meta_clicks": 149.0,
-   "meta_impr": 4795.0
+   "meta_impr": 4795.0,
+   "meta_ic": 1.0,
+   "meta_atc": 1.0,
+   "meta_vc": 96.0
   },
   "2025-04-11": {
    "orders": 0.0,
@@ -30285,7 +30753,9 @@
    "cogs": 0.0,
    "meta_spend": 36.96,
    "meta_clicks": 161.0,
-   "meta_impr": 5034.0
+   "meta_impr": 5034.0,
+   "meta_atc": 10.0,
+   "meta_vc": 125.0
   },
   "2025-04-12": {
    "orders": 1.0,
@@ -30302,6 +30772,10 @@
    "meta_spend": 42.03,
    "meta_clicks": 178.0,
    "meta_impr": 4685.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 34.0,
+   "meta_vc": 184.0,
    "meta_value": 123.25
   },
   "2025-04-13": {
@@ -30313,7 +30787,10 @@
    "cogs": 0.0,
    "meta_spend": 42.5,
    "meta_clicks": 196.0,
-   "meta_impr": 5752.0
+   "meta_impr": 5752.0,
+   "meta_ic": 3.0,
+   "meta_atc": 29.0,
+   "meta_vc": 192.0
   },
   "2025-04-14": {
    "orders": 0.0,
@@ -30324,7 +30801,10 @@
    "cogs": 0.0,
    "meta_spend": 38.01,
    "meta_clicks": 175.0,
-   "meta_impr": 5073.0
+   "meta_impr": 5073.0,
+   "meta_ic": 4.0,
+   "meta_atc": 25.0,
+   "meta_vc": 162.0
   },
   "2025-04-15": {
    "orders": 0.0,
@@ -30335,7 +30815,10 @@
    "cogs": 0.0,
    "meta_spend": 41.29,
    "meta_clicks": 181.0,
-   "meta_impr": 5176.0
+   "meta_impr": 5176.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 117.0
   },
   "2025-04-16": {
    "orders": 0.0,
@@ -30346,7 +30829,10 @@
    "cogs": 0.0,
    "meta_spend": 38.2,
    "meta_clicks": 174.0,
-   "meta_impr": 4404.0
+   "meta_impr": 4404.0,
+   "meta_ic": 1.0,
+   "meta_atc": 10.0,
+   "meta_vc": 111.0
   },
   "2025-04-17": {
    "orders": 0.0,
@@ -30357,7 +30843,10 @@
    "cogs": 0.0,
    "meta_spend": 36.79,
    "meta_clicks": 139.0,
-   "meta_impr": 4758.0
+   "meta_impr": 4758.0,
+   "meta_ic": 2.0,
+   "meta_atc": 6.0,
+   "meta_vc": 88.0
   },
   "2025-04-18": {
    "orders": 2.0,
@@ -30374,6 +30863,10 @@
    "meta_spend": 39.79,
    "meta_clicks": 202.0,
    "meta_impr": 5728.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 16.0,
+   "meta_vc": 154.0,
    "meta_value": 150.0
   },
   "2025-04-19": {
@@ -30390,7 +30883,10 @@
    "sp_fees": 1.18,
    "meta_spend": 42.17,
    "meta_clicks": 203.0,
-   "meta_impr": 5808.0
+   "meta_impr": 5808.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 166.0
   },
   "2025-04-20": {
    "orders": 2.0,
@@ -30407,6 +30903,10 @@
    "meta_spend": 44.01,
    "meta_clicks": 228.0,
    "meta_impr": 6469.0,
+   "meta_conv": 2.0,
+   "meta_ic": 7.0,
+   "meta_atc": 33.0,
+   "meta_vc": 234.0,
    "meta_value": 40.35
   },
   "2025-04-21": {
@@ -30418,7 +30918,10 @@
    "cogs": 0.0,
    "meta_spend": 39.06,
    "meta_clicks": 231.0,
-   "meta_impr": 6301.0
+   "meta_impr": 6301.0,
+   "meta_ic": 3.0,
+   "meta_atc": 13.0,
+   "meta_vc": 190.0
   },
   "2025-04-22": {
    "orders": 0.0,
@@ -30429,7 +30932,9 @@
    "cogs": 0.0,
    "meta_spend": 39.03,
    "meta_clicks": 243.0,
-   "meta_impr": 6724.0
+   "meta_impr": 6724.0,
+   "meta_atc": 15.0,
+   "meta_vc": 189.0
   },
   "2025-04-23": {
    "orders": 0.0,
@@ -30440,7 +30945,10 @@
    "cogs": 0.0,
    "meta_spend": 39.13,
    "meta_clicks": 228.0,
-   "meta_impr": 6243.0
+   "meta_impr": 6243.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 160.0
   },
   "2025-04-24": {
    "orders": 0.0,
@@ -30451,7 +30959,10 @@
    "cogs": 0.0,
    "meta_spend": 40.23,
    "meta_clicks": 178.0,
-   "meta_impr": 6972.0
+   "meta_impr": 6972.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 133.0
   },
   "2025-04-25": {
    "orders": 0.0,
@@ -30462,7 +30973,9 @@
    "cogs": 0.0,
    "meta_spend": 36.58,
    "meta_clicks": 151.0,
-   "meta_impr": 4711.0
+   "meta_impr": 4711.0,
+   "meta_atc": 11.0,
+   "meta_vc": 116.0
   },
   "2025-04-26": {
    "orders": 0.0,
@@ -30473,7 +30986,10 @@
    "cogs": 0.0,
    "meta_spend": 37.87,
    "meta_clicks": 179.0,
-   "meta_impr": 4948.0
+   "meta_impr": 4948.0,
+   "meta_ic": 2.0,
+   "meta_atc": 9.0,
+   "meta_vc": 136.0
   },
   "2025-04-27": {
    "orders": 0.0,
@@ -30484,7 +31000,9 @@
    "cogs": 0.0,
    "meta_spend": 42.04,
    "meta_clicks": 237.0,
-   "meta_impr": 5977.0
+   "meta_impr": 5977.0,
+   "meta_atc": 24.0,
+   "meta_vc": 212.0
   },
   "2025-04-28": {
    "orders": 0.0,
@@ -30495,7 +31013,9 @@
    "cogs": 0.0,
    "meta_spend": 32.09,
    "meta_clicks": 111.0,
-   "meta_impr": 3571.0
+   "meta_impr": 3571.0,
+   "meta_atc": 9.0,
+   "meta_vc": 86.0
   },
   "2025-04-29": {
    "orders": 0.0,
@@ -30506,7 +31026,10 @@
    "cogs": 0.0,
    "meta_spend": 46.17,
    "meta_clicks": 177.0,
-   "meta_impr": 5400.0
+   "meta_impr": 5400.0,
+   "meta_ic": 2.0,
+   "meta_atc": 4.0,
+   "meta_vc": 130.0
   },
   "2025-04-30": {
    "orders": 0.0,
@@ -30517,7 +31040,10 @@
    "cogs": 0.0,
    "meta_spend": 40.35,
    "meta_clicks": 158.0,
-   "meta_impr": 5232.0
+   "meta_impr": 5232.0,
+   "meta_ic": 1.0,
+   "meta_atc": 18.0,
+   "meta_vc": 114.0
   },
   "2025-05-01": {
    "orders": 0.0,
@@ -30528,7 +31054,10 @@
    "cogs": 0.0,
    "meta_spend": 39.58,
    "meta_clicks": 194.0,
-   "meta_impr": 5008.0
+   "meta_impr": 5008.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 191.0
   },
   "2025-05-02": {
    "orders": 0.0,
@@ -30539,7 +31068,9 @@
    "cogs": 0.0,
    "meta_spend": 36.75,
    "meta_clicks": 161.0,
-   "meta_impr": 5760.0
+   "meta_impr": 5760.0,
+   "meta_atc": 27.0,
+   "meta_vc": 115.0
   },
   "2025-05-03": {
    "orders": 1.0,
@@ -30556,6 +31087,10 @@
    "meta_spend": 32.84,
    "meta_clicks": 108.0,
    "meta_impr": 3095.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 34.0,
+   "meta_vc": 84.0,
    "meta_value": 248.94
   },
   "2025-05-04": {
@@ -30573,6 +31108,10 @@
    "meta_spend": 36.16,
    "meta_clicks": 92.0,
    "meta_impr": 3735.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 7.0,
+   "meta_vc": 71.0,
    "meta_value": 51.0
   },
   "2025-05-05": {
@@ -30584,7 +31123,8 @@
    "cogs": 0.0,
    "meta_spend": 34.01,
    "meta_clicks": 92.0,
-   "meta_impr": 4392.0
+   "meta_impr": 4392.0,
+   "meta_vc": 62.0
   },
   "2025-05-06": {
    "orders": 1.0,
@@ -30601,6 +31141,10 @@
    "meta_spend": 31.94,
    "meta_clicks": 74.0,
    "meta_impr": 4498.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 3.0,
+   "meta_vc": 76.0,
    "meta_value": 46.75
   },
   "2025-05-07": {
@@ -30621,6 +31165,10 @@
    "meta_spend": 35.73,
    "meta_clicks": 80.0,
    "meta_impr": 3827.0,
+   "meta_conv": 3.0,
+   "meta_ic": 3.0,
+   "meta_atc": 14.0,
+   "meta_vc": 78.0,
    "meta_value": 300.6
   },
   "2025-05-08": {
@@ -30632,7 +31180,8 @@
    "cogs": 0.0,
    "meta_spend": 36.31,
    "meta_clicks": 74.0,
-   "meta_impr": 3553.0
+   "meta_impr": 3553.0,
+   "meta_vc": 70.0
   },
   "2025-05-09": {
    "orders": 0.0,
@@ -30643,7 +31192,10 @@
    "cogs": 0.0,
    "meta_spend": 29.49,
    "meta_clicks": 59.0,
-   "meta_impr": 2684.0
+   "meta_impr": 2684.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 62.0
   },
   "2025-05-10": {
    "orders": 2.0,
@@ -30663,6 +31215,10 @@
    "meta_spend": 34.04,
    "meta_clicks": 65.0,
    "meta_impr": 2547.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 8.0,
+   "meta_vc": 69.0,
    "meta_value": 24.65
   },
   "2025-05-11": {
@@ -30679,7 +31235,8 @@
    "sp_fees": 1.56,
    "meta_spend": 37.75,
    "meta_clicks": 54.0,
-   "meta_impr": 3191.0
+   "meta_impr": 3191.0,
+   "meta_vc": 38.0
   },
   "2025-05-12": {
    "orders": 0.0,
@@ -30690,7 +31247,10 @@
    "cogs": 0.0,
    "meta_spend": 33.21,
    "meta_clicks": 54.0,
-   "meta_impr": 2635.0
+   "meta_impr": 2635.0,
+   "meta_ic": 1.0,
+   "meta_atc": 3.0,
+   "meta_vc": 47.0
   },
   "2025-05-13": {
    "orders": 0.0,
@@ -30701,7 +31261,9 @@
    "cogs": 0.0,
    "meta_spend": 37.12,
    "meta_clicks": 58.0,
-   "meta_impr": 2646.0
+   "meta_impr": 2646.0,
+   "meta_atc": 3.0,
+   "meta_vc": 39.0
   },
   "2025-05-14": {
    "orders": 1.0,
@@ -30718,6 +31280,10 @@
    "meta_spend": 37.98,
    "meta_clicks": 90.0,
    "meta_impr": 3801.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 12.0,
+   "meta_vc": 78.0,
    "meta_value": 68.0
   },
   "2025-05-15": {
@@ -30729,7 +31295,9 @@
    "cogs": 0.0,
    "meta_spend": 33.63,
    "meta_clicks": 49.0,
-   "meta_impr": 2145.0
+   "meta_impr": 2145.0,
+   "meta_atc": 12.0,
+   "meta_vc": 40.0
   },
   "2025-05-16": {
    "orders": 1.0,
@@ -30746,6 +31314,10 @@
    "meta_spend": 29.83,
    "meta_clicks": 46.0,
    "meta_impr": 2042.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 38.0,
    "meta_value": 15.0
   },
   "2025-05-17": {
@@ -30762,7 +31334,8 @@
    "paypal_fees": 3.11,
    "meta_spend": 35.48,
    "meta_clicks": 49.0,
-   "meta_impr": 2276.0
+   "meta_impr": 2276.0,
+   "meta_vc": 22.0
   },
   "2025-05-18": {
    "orders": 1.0,
@@ -30779,6 +31352,10 @@
    "meta_spend": 40.7,
    "meta_clicks": 55.0,
    "meta_impr": 3100.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 7.0,
+   "meta_vc": 54.0,
    "meta_value": 152.0
   },
   "2025-05-19": {
@@ -30790,7 +31367,9 @@
    "cogs": 0.0,
    "meta_spend": 32.39,
    "meta_clicks": 37.0,
-   "meta_impr": 2491.0
+   "meta_impr": 2491.0,
+   "meta_atc": 3.0,
+   "meta_vc": 25.0
   },
   "2025-05-20": {
    "orders": 0.0,
@@ -30801,7 +31380,9 @@
    "cogs": 0.0,
    "meta_spend": 38.83,
    "meta_clicks": 38.0,
-   "meta_impr": 2705.0
+   "meta_impr": 2705.0,
+   "meta_atc": 2.0,
+   "meta_vc": 28.0
   },
   "2025-05-21": {
    "orders": 0.0,
@@ -30812,7 +31393,9 @@
    "cogs": 0.0,
    "meta_spend": 32.75,
    "meta_clicks": 33.0,
-   "meta_impr": 2272.0
+   "meta_impr": 2272.0,
+   "meta_atc": 2.0,
+   "meta_vc": 27.0
   },
   "2025-05-22": {
    "orders": 0.0,
@@ -30823,7 +31406,8 @@
    "cogs": 0.0,
    "meta_spend": 34.46,
    "meta_clicks": 19.0,
-   "meta_impr": 1954.0
+   "meta_impr": 1954.0,
+   "meta_vc": 13.0
   },
   "2025-05-23": {
    "orders": 0.0,
@@ -30834,7 +31418,8 @@
    "cogs": 0.0,
    "meta_spend": 36.03,
    "meta_clicks": 21.0,
-   "meta_impr": 1422.0
+   "meta_impr": 1422.0,
+   "meta_vc": 12.0
   },
   "2025-05-24": {
    "orders": 0.0,
@@ -30845,7 +31430,8 @@
    "cogs": 0.0,
    "meta_spend": 29.76,
    "meta_clicks": 20.0,
-   "meta_impr": 1402.0
+   "meta_impr": 1402.0,
+   "meta_vc": 13.0
   },
   "2025-05-25": {
    "orders": 0.0,
@@ -30856,7 +31442,9 @@
    "cogs": 0.0,
    "meta_spend": 38.57,
    "meta_clicks": 50.0,
-   "meta_impr": 2204.0
+   "meta_impr": 2204.0,
+   "meta_atc": 3.0,
+   "meta_vc": 30.0
   },
   "2025-05-26": {
    "orders": 0.0,
@@ -30867,7 +31455,9 @@
    "cogs": 0.0,
    "meta_spend": 35.98,
    "meta_clicks": 53.0,
-   "meta_impr": 2558.0
+   "meta_impr": 2558.0,
+   "meta_atc": 2.0,
+   "meta_vc": 52.0
   },
   "2025-05-27": {
    "orders": 0.0,
@@ -30878,7 +31468,9 @@
    "cogs": 0.0,
    "meta_spend": 36.12,
    "meta_clicks": 60.0,
-   "meta_impr": 2560.0
+   "meta_impr": 2560.0,
+   "meta_atc": 1.0,
+   "meta_vc": 54.0
   },
   "2025-05-28": {
    "orders": 1.0,
@@ -30895,6 +31487,10 @@
    "meta_spend": 34.79,
    "meta_clicks": 32.0,
    "meta_impr": 2283.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 6.0,
+   "meta_vc": 41.0,
    "meta_value": 142.8
   },
   "2025-05-29": {
@@ -30906,7 +31502,10 @@
    "cogs": 0.0,
    "meta_spend": 34.49,
    "meta_clicks": 41.0,
-   "meta_impr": 2215.0
+   "meta_impr": 2215.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 56.0
   },
   "2025-05-30": {
    "orders": 0.0,
@@ -30917,7 +31516,10 @@
    "cogs": 0.0,
    "meta_spend": 34.24,
    "meta_clicks": 43.0,
-   "meta_impr": 1908.0
+   "meta_impr": 1908.0,
+   "meta_ic": 1.0,
+   "meta_atc": 3.0,
+   "meta_vc": 29.0
   },
   "2025-05-31": {
    "orders": 2.0,
@@ -30934,6 +31536,10 @@
    "meta_spend": 30.14,
    "meta_clicks": 42.0,
    "meta_impr": 2081.0,
+   "meta_conv": 3.0,
+   "meta_ic": 5.0,
+   "meta_atc": 14.0,
+   "meta_vc": 39.0,
    "meta_value": 147.2
   },
   "2025-06-01": {
@@ -30951,6 +31557,10 @@
    "meta_spend": 40.83,
    "meta_clicks": 91.0,
    "meta_impr": 3202.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 18.0,
+   "meta_vc": 84.0,
    "meta_value": 12.75
   },
   "2025-06-02": {
@@ -30968,6 +31578,10 @@
    "meta_spend": 44.52,
    "meta_clicks": 55.0,
    "meta_impr": 2300.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 36.0,
    "meta_value": 27.2
   },
   "2025-06-03": {
@@ -30985,6 +31599,10 @@
    "meta_spend": 28.72,
    "meta_clicks": 59.0,
    "meta_impr": 2046.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 46.0,
    "meta_value": 18.7
   },
   "2025-06-04": {
@@ -30996,7 +31614,9 @@
    "cogs": 0.0,
    "meta_spend": 30.84,
    "meta_clicks": 45.0,
-   "meta_impr": 2102.0
+   "meta_impr": 2102.0,
+   "meta_atc": 4.0,
+   "meta_vc": 45.0
   },
   "2025-06-05": {
    "orders": 0.0,
@@ -31007,7 +31627,9 @@
    "cogs": 0.0,
    "meta_spend": 31.93,
    "meta_clicks": 55.0,
-   "meta_impr": 2613.0
+   "meta_impr": 2613.0,
+   "meta_atc": 7.0,
+   "meta_vc": 45.0
   },
   "2025-06-06": {
    "orders": 2.0,
@@ -31027,6 +31649,10 @@
    "meta_spend": 31.42,
    "meta_clicks": 58.0,
    "meta_impr": 2367.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 5.0,
+   "meta_vc": 45.0,
    "meta_value": 396.1
   },
   "2025-06-07": {
@@ -31038,7 +31664,9 @@
    "cogs": 0.0,
    "meta_spend": 36.31,
    "meta_clicks": 77.0,
-   "meta_impr": 2794.0
+   "meta_impr": 2794.0,
+   "meta_atc": 5.0,
+   "meta_vc": 62.0
   },
   "2025-06-08": {
    "orders": 4.0,
@@ -31058,6 +31686,10 @@
    "meta_spend": 45.75,
    "meta_clicks": 107.0,
    "meta_impr": 3327.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 10.0,
+   "meta_vc": 111.0,
    "meta_value": 70.0
   },
   "2025-06-09": {
@@ -31078,6 +31710,10 @@
    "meta_spend": 33.12,
    "meta_clicks": 72.0,
    "meta_impr": 2954.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 12.0,
+   "meta_vc": 55.0,
    "meta_value": 144.0
   },
   "2025-06-10": {
@@ -31095,6 +31731,10 @@
    "meta_spend": 30.67,
    "meta_clicks": 65.0,
    "meta_impr": 2587.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 1.0,
+   "meta_vc": 46.0,
    "meta_value": 13.6
   },
   "2025-06-11": {
@@ -31112,6 +31752,10 @@
    "meta_spend": 33.31,
    "meta_clicks": 60.0,
    "meta_impr": 2642.0,
+   "meta_conv": 2.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 44.0,
    "meta_value": 77.94
   },
   "2025-06-12": {
@@ -31128,7 +31772,9 @@
    "sp_fees": 3.92,
    "meta_spend": 33.48,
    "meta_clicks": 74.0,
-   "meta_impr": 2762.0
+   "meta_impr": 2762.0,
+   "meta_atc": 1.0,
+   "meta_vc": 52.0
   },
   "2025-06-13": {
    "orders": 0.0,
@@ -31139,7 +31785,9 @@
    "cogs": 0.0,
    "meta_spend": 32.02,
    "meta_clicks": 57.0,
-   "meta_impr": 2866.0
+   "meta_impr": 2866.0,
+   "meta_atc": 2.0,
+   "meta_vc": 54.0
   },
   "2025-06-14": {
    "orders": 0.0,
@@ -31150,7 +31798,9 @@
    "cogs": 0.0,
    "meta_spend": 35.43,
    "meta_clicks": 100.0,
-   "meta_impr": 3439.0
+   "meta_impr": 3439.0,
+   "meta_atc": 8.0,
+   "meta_vc": 81.0
   },
   "2025-06-15": {
    "orders": 1.0,
@@ -31167,6 +31817,10 @@
    "meta_spend": 37.78,
    "meta_clicks": 91.0,
    "meta_impr": 3307.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 10.0,
+   "meta_vc": 57.0,
    "meta_value": 16.0
   },
   "2025-06-16": {
@@ -31187,6 +31841,10 @@
    "meta_spend": 34.17,
    "meta_clicks": 70.0,
    "meta_impr": 3033.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 4.0,
+   "meta_vc": 46.0,
    "meta_value": 128.35
   },
   "2025-06-17": {
@@ -31203,7 +31861,8 @@
    "paypal_fees": 0.79,
    "meta_spend": 34.28,
    "meta_clicks": 69.0,
-   "meta_impr": 3104.0
+   "meta_impr": 3104.0,
+   "meta_vc": 61.0
   },
   "2025-06-18": {
    "orders": 0.0,
@@ -31214,7 +31873,9 @@
    "cogs": 0.0,
    "meta_spend": 35.65,
    "meta_clicks": 76.0,
-   "meta_impr": 3164.0
+   "meta_impr": 3164.0,
+   "meta_atc": 3.0,
+   "meta_vc": 52.0
   },
   "2025-06-19": {
    "orders": 1.0,
@@ -31230,7 +31891,9 @@
    "sp_fees": 0.87,
    "meta_spend": 32.92,
    "meta_clicks": 79.0,
-   "meta_impr": 2672.0
+   "meta_impr": 2672.0,
+   "meta_atc": 7.0,
+   "meta_vc": 65.0
   },
   "2025-06-20": {
    "orders": 1.0,
@@ -31247,6 +31910,10 @@
    "meta_spend": 34.05,
    "meta_clicks": 66.0,
    "meta_impr": 2698.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 61.0,
    "meta_value": 40.8
   },
   "2025-06-21": {
@@ -31263,7 +31930,9 @@
    "paypal_fees": 1.33,
    "meta_spend": 34.2,
    "meta_clicks": 69.0,
-   "meta_impr": 2589.0
+   "meta_impr": 2589.0,
+   "meta_atc": 2.0,
+   "meta_vc": 54.0
   },
   "2025-06-22": {
    "orders": 0.0,
@@ -31274,7 +31943,10 @@
    "cogs": 0.0,
    "meta_spend": 38.97,
    "meta_clicks": 102.0,
-   "meta_impr": 2986.0
+   "meta_impr": 2986.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 100.0
   },
   "2025-06-23": {
    "orders": 0.0,
@@ -31285,7 +31957,10 @@
    "cogs": 0.0,
    "meta_spend": 31.92,
    "meta_clicks": 70.0,
-   "meta_impr": 2618.0
+   "meta_impr": 2618.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 49.0
   },
   "2025-06-24": {
    "orders": 0.0,
@@ -31296,7 +31971,9 @@
    "cogs": 0.0,
    "meta_spend": 33.81,
    "meta_clicks": 88.0,
-   "meta_impr": 3362.0
+   "meta_impr": 3362.0,
+   "meta_atc": 7.0,
+   "meta_vc": 90.0
   },
   "2025-06-25": {
    "orders": 0.0,
@@ -31307,7 +31984,9 @@
    "cogs": 0.0,
    "meta_spend": 38.38,
    "meta_clicks": 92.0,
-   "meta_impr": 3473.0
+   "meta_impr": 3473.0,
+   "meta_atc": 2.0,
+   "meta_vc": 63.0
   },
   "2025-06-26": {
    "orders": 0.0,
@@ -31318,7 +31997,9 @@
    "cogs": 0.0,
    "meta_spend": 33.76,
    "meta_clicks": 104.0,
-   "meta_impr": 3236.0
+   "meta_impr": 3236.0,
+   "meta_atc": 3.0,
+   "meta_vc": 23.0
   },
   "2025-06-27": {
    "orders": 1.0,
@@ -31334,7 +32015,8 @@
    "sp_fees": 1.05,
    "meta_spend": 31.23,
    "meta_clicks": 118.0,
-   "meta_impr": 3350.0
+   "meta_impr": 3350.0,
+   "meta_vc": 26.0
   },
   "2025-06-28": {
    "orders": 0.0,
@@ -31345,7 +32027,9 @@
    "cogs": 0.0,
    "meta_spend": 36.13,
    "meta_clicks": 107.0,
-   "meta_impr": 3018.0
+   "meta_impr": 3018.0,
+   "meta_atc": 5.0,
+   "meta_vc": 67.0
   },
   "2025-06-29": {
    "orders": 1.0,
@@ -31361,7 +32045,9 @@
    "sp_fees": 0.59,
    "meta_spend": 36.11,
    "meta_clicks": 115.0,
-   "meta_impr": 3088.0
+   "meta_impr": 3088.0,
+   "meta_atc": 2.0,
+   "meta_vc": 57.0
   },
   "2025-06-30": {
    "orders": 1.0,
@@ -31378,6 +32064,10 @@
    "meta_spend": 35.35,
    "meta_clicks": 98.0,
    "meta_impr": 2902.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 3.0,
+   "meta_vc": 43.0,
    "meta_value": 68.0
   },
   "2025-07-01": {
@@ -31389,7 +32079,8 @@
    "cogs": 0.0,
    "meta_spend": 33.94,
    "meta_clicks": 61.0,
-   "meta_impr": 3228.0
+   "meta_impr": 3228.0,
+   "meta_vc": 55.0
   },
   "2025-07-02": {
    "orders": 1.0,
@@ -31405,7 +32096,10 @@
    "sp_fees": 1.16,
    "meta_spend": 37.61,
    "meta_clicks": 98.0,
-   "meta_impr": 3229.0
+   "meta_impr": 3229.0,
+   "meta_ic": 1.0,
+   "meta_atc": 11.0,
+   "meta_vc": 93.0
   },
   "2025-07-03": {
    "orders": 0.0,
@@ -31420,7 +32114,8 @@
    "shopify_payments_orders": 1.0,
    "meta_spend": 32.0,
    "meta_clicks": 71.0,
-   "meta_impr": 2728.0
+   "meta_impr": 2728.0,
+   "meta_vc": 56.0
   },
   "2025-07-04": {
    "orders": 0.0,
@@ -31431,7 +32126,10 @@
    "cogs": 0.0,
    "meta_spend": 35.86,
    "meta_clicks": 92.0,
-   "meta_impr": 3885.0
+   "meta_impr": 3885.0,
+   "meta_ic": 1.0,
+   "meta_atc": 15.0,
+   "meta_vc": 96.0
   },
   "2025-07-05": {
    "orders": 5.0,
@@ -31448,6 +32146,10 @@
    "meta_spend": 32.92,
    "meta_clicks": 66.0,
    "meta_impr": 3226.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 4.0,
+   "meta_vc": 49.0,
    "meta_value": 33.15
   },
   "2025-07-06": {
@@ -31465,6 +32167,10 @@
    "meta_spend": 38.15,
    "meta_clicks": 93.0,
    "meta_impr": 3450.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 14.0,
+   "meta_vc": 82.0,
    "meta_value": 278.24
   },
   "2025-07-07": {
@@ -31482,6 +32188,10 @@
    "meta_spend": 34.91,
    "meta_clicks": 88.0,
    "meta_impr": 3499.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 16.0,
+   "meta_vc": 88.0,
    "meta_value": 60.35
   },
   "2025-07-08": {
@@ -31493,7 +32203,10 @@
    "cogs": 0.0,
    "meta_spend": 34.17,
    "meta_clicks": 69.0,
-   "meta_impr": 3836.0
+   "meta_impr": 3836.0,
+   "meta_ic": 1.0,
+   "meta_atc": 15.0,
+   "meta_vc": 70.0
   },
   "2025-07-09": {
    "orders": 2.0,
@@ -31513,6 +32226,10 @@
    "meta_spend": 35.49,
    "meta_clicks": 83.0,
    "meta_impr": 3149.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 1.0,
+   "meta_vc": 48.0,
    "meta_value": 68.0
   },
   "2025-07-10": {
@@ -31524,7 +32241,9 @@
    "cogs": 0.0,
    "meta_spend": 34.82,
    "meta_clicks": 66.0,
-   "meta_impr": 3261.0
+   "meta_impr": 3261.0,
+   "meta_atc": 3.0,
+   "meta_vc": 54.0
   },
   "2025-07-11": {
    "orders": 3.0,
@@ -31541,6 +32260,10 @@
    "meta_spend": 32.68,
    "meta_clicks": 65.0,
    "meta_impr": 2998.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 17.0,
+   "meta_vc": 58.0,
    "meta_value": 131.75
   },
   "2025-07-12": {
@@ -31557,7 +32280,10 @@
    "sp_fees": 3.18,
    "meta_spend": 33.55,
    "meta_clicks": 75.0,
-   "meta_impr": 3338.0
+   "meta_impr": 3338.0,
+   "meta_ic": 9.0,
+   "meta_atc": 11.0,
+   "meta_vc": 81.0
   },
   "2025-07-13": {
    "orders": 0.0,
@@ -31568,7 +32294,10 @@
    "cogs": 0.0,
    "meta_spend": 55.06,
    "meta_clicks": 159.0,
-   "meta_impr": 4160.0
+   "meta_impr": 4160.0,
+   "meta_ic": 2.0,
+   "meta_atc": 19.0,
+   "meta_vc": 158.0
   },
   "2025-07-14": {
    "orders": 0.0,
@@ -31579,7 +32308,9 @@
    "cogs": 0.0,
    "meta_spend": 34.4,
    "meta_clicks": 106.0,
-   "meta_impr": 1971.0
+   "meta_impr": 1971.0,
+   "meta_atc": 8.0,
+   "meta_vc": 68.0
   },
   "2025-07-15": {
    "orders": 1.0,
@@ -31596,6 +32327,10 @@
    "meta_spend": 30.86,
    "meta_clicks": 71.0,
    "meta_impr": 2060.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 46.0,
    "meta_value": 76.5
   },
   "2025-07-16": {
@@ -31616,6 +32351,10 @@
    "meta_spend": 33.78,
    "meta_clicks": 116.0,
    "meta_impr": 2808.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 92.0,
    "meta_value": 23.0
   },
   "2025-07-17": {
@@ -31636,6 +32375,10 @@
    "meta_spend": 39.87,
    "meta_clicks": 96.0,
    "meta_impr": 3139.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 17.0,
+   "meta_vc": 81.0,
    "meta_value": 120.53
   },
   "2025-07-18": {
@@ -31652,7 +32395,10 @@
    "sp_fees": 0.71,
    "meta_spend": 30.56,
    "meta_clicks": 49.0,
-   "meta_impr": 2046.0
+   "meta_impr": 2046.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 42.0
   },
   "2025-07-19": {
    "orders": 5.0,
@@ -31672,6 +32418,10 @@
    "meta_spend": 33.9,
    "meta_clicks": 69.0,
    "meta_impr": 2178.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 43.0,
    "meta_value": 30.0
   },
   "2025-07-20": {
@@ -31689,6 +32439,10 @@
    "meta_spend": 38.72,
    "meta_clicks": 109.0,
    "meta_impr": 3180.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 9.0,
+   "meta_vc": 77.0,
    "meta_value": 33.15
   },
   "2025-07-21": {
@@ -31706,6 +32460,10 @@
    "meta_spend": 36.3,
    "meta_clicks": 84.0,
    "meta_impr": 2990.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 11.0,
+   "meta_vc": 60.0,
    "meta_value": 187.0
   },
   "2025-07-22": {
@@ -31726,6 +32484,10 @@
    "meta_spend": 34.67,
    "meta_clicks": 75.0,
    "meta_impr": 2578.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 13.0,
+   "meta_vc": 62.0,
    "meta_value": 799.0
   },
   "2025-07-23": {
@@ -31742,7 +32504,9 @@
    "sp_fees": 7.84,
    "meta_spend": 33.21,
    "meta_clicks": 85.0,
-   "meta_impr": 2502.0
+   "meta_impr": 2502.0,
+   "meta_atc": 2.0,
+   "meta_vc": 63.0
   },
   "2025-07-24": {
    "orders": 0.0,
@@ -31753,7 +32517,9 @@
    "cogs": 0.0,
    "meta_spend": 33.71,
    "meta_clicks": 75.0,
-   "meta_impr": 2715.0
+   "meta_impr": 2715.0,
+   "meta_atc": 6.0,
+   "meta_vc": 81.0
   },
   "2025-07-25": {
    "orders": 2.0,
@@ -31773,6 +32539,10 @@
    "meta_spend": 31.73,
    "meta_clicks": 64.0,
    "meta_impr": 2182.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 9.0,
+   "meta_vc": 72.0,
    "meta_value": 87.25
   },
   "2025-07-26": {
@@ -31784,7 +32554,8 @@
    "cogs": 0.0,
    "meta_spend": 34.94,
    "meta_clicks": 75.0,
-   "meta_impr": 3033.0
+   "meta_impr": 3033.0,
+   "meta_vc": 68.0
   },
   "2025-07-27": {
    "orders": 1.0,
@@ -31801,6 +32572,10 @@
    "meta_spend": 36.32,
    "meta_clicks": 94.0,
    "meta_impr": 2831.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 37.0,
+   "meta_vc": 130.0,
    "meta_value": 16.02
   },
   "2025-07-28": {
@@ -31817,7 +32592,9 @@
    "sp_fees": 0.97,
    "meta_spend": 41.46,
    "meta_clicks": 122.0,
-   "meta_impr": 4140.0
+   "meta_impr": 4140.0,
+   "meta_atc": 20.0,
+   "meta_vc": 111.0
   },
   "2025-07-29": {
    "orders": 1.0,
@@ -31834,6 +32611,10 @@
    "meta_spend": 32.78,
    "meta_clicks": 101.0,
    "meta_impr": 2668.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 41.0,
+   "meta_vc": 114.0,
    "meta_value": 42.68
   },
   "2025-07-30": {
@@ -31845,7 +32626,10 @@
    "cogs": 0.0,
    "meta_spend": 33.47,
    "meta_clicks": 103.0,
-   "meta_impr": 3144.0
+   "meta_impr": 3144.0,
+   "meta_ic": 1.0,
+   "meta_atc": 18.0,
+   "meta_vc": 83.0
   },
   "2025-07-31": {
    "orders": 1.0,
@@ -31862,6 +32646,10 @@
    "meta_spend": 33.36,
    "meta_clicks": 102.0,
    "meta_impr": 2696.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 2.0,
+   "meta_vc": 86.0,
    "meta_value": 25.5
   },
   "2025-08-01": {
@@ -31879,6 +32667,10 @@
    "meta_spend": 32.04,
    "meta_clicks": 71.0,
    "meta_impr": 3310.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 88.0,
    "meta_value": 110.89
   },
   "2025-08-02": {
@@ -31896,6 +32688,10 @@
    "meta_spend": 34.48,
    "meta_clicks": 100.0,
    "meta_impr": 3408.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 21.0,
+   "meta_vc": 85.0,
    "meta_value": 320.0
   },
   "2025-08-03": {
@@ -31913,6 +32709,10 @@
    "meta_spend": 37.13,
    "meta_clicks": 112.0,
    "meta_impr": 3606.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 9.0,
+   "meta_vc": 77.0,
    "meta_value": 10.25
   },
   "2025-08-04": {
@@ -31930,6 +32730,10 @@
    "meta_spend": 36.88,
    "meta_clicks": 118.0,
    "meta_impr": 4186.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 10.0,
+   "meta_vc": 97.0,
    "meta_value": 40.8
   },
   "2025-08-05": {
@@ -31941,7 +32745,9 @@
    "cogs": 0.0,
    "meta_spend": 35.2,
    "meta_clicks": 69.0,
-   "meta_impr": 2366.0
+   "meta_impr": 2366.0,
+   "meta_atc": 4.0,
+   "meta_vc": 57.0
   },
   "2025-08-06": {
    "orders": 0.0,
@@ -31952,7 +32758,10 @@
    "cogs": 0.0,
    "meta_spend": 38.61,
    "meta_clicks": 114.0,
-   "meta_impr": 3731.0
+   "meta_impr": 3731.0,
+   "meta_ic": 1.0,
+   "meta_atc": 8.0,
+   "meta_vc": 99.0
   },
   "2025-08-07": {
    "orders": 1.0,
@@ -31969,6 +32778,10 @@
    "meta_spend": 28.94,
    "meta_clicks": 86.0,
    "meta_impr": 2553.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 13.0,
+   "meta_vc": 87.0,
    "meta_value": 83.7
   },
   "2025-08-08": {
@@ -31986,6 +32799,10 @@
    "meta_spend": 34.5,
    "meta_clicks": 82.0,
    "meta_impr": 3179.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 17.0,
+   "meta_vc": 76.0,
    "meta_value": 122.7
   },
   "2025-08-09": {
@@ -31997,7 +32814,9 @@
    "cogs": 0.0,
    "meta_spend": 31.88,
    "meta_clicks": 67.0,
-   "meta_impr": 2810.0
+   "meta_impr": 2810.0,
+   "meta_atc": 6.0,
+   "meta_vc": 50.0
   },
   "2025-08-10": {
    "orders": 0.0,
@@ -32008,7 +32827,10 @@
    "cogs": 0.0,
    "meta_spend": 37.47,
    "meta_clicks": 95.0,
-   "meta_impr": 3454.0
+   "meta_impr": 3454.0,
+   "meta_ic": 2.0,
+   "meta_atc": 12.0,
+   "meta_vc": 78.0
   },
   "2025-08-11": {
    "orders": 0.0,
@@ -32019,7 +32841,9 @@
    "cogs": 0.0,
    "meta_spend": 36.75,
    "meta_clicks": 77.0,
-   "meta_impr": 4064.0
+   "meta_impr": 4064.0,
+   "meta_atc": 12.0,
+   "meta_vc": 79.0
   },
   "2025-08-12": {
    "orders": 0.0,
@@ -32030,7 +32854,10 @@
    "cogs": 0.0,
    "meta_spend": 32.21,
    "meta_clicks": 71.0,
-   "meta_impr": 3051.0
+   "meta_impr": 3051.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 73.0
   },
   "2025-08-13": {
    "orders": 0.0,
@@ -32041,7 +32868,9 @@
    "cogs": 0.0,
    "meta_spend": 34.41,
    "meta_clicks": 86.0,
-   "meta_impr": 3352.0
+   "meta_impr": 3352.0,
+   "meta_atc": 5.0,
+   "meta_vc": 73.0
   },
   "2025-08-14": {
    "orders": 2.0,
@@ -32061,6 +32890,10 @@
    "meta_spend": 36.42,
    "meta_clicks": 121.0,
    "meta_impr": 3176.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 127.0,
    "meta_value": 165.75
   },
   "2025-08-15": {
@@ -32072,7 +32905,10 @@
    "cogs": 0.0,
    "meta_spend": 32.97,
    "meta_clicks": 79.0,
-   "meta_impr": 2643.0
+   "meta_impr": 2643.0,
+   "meta_ic": 3.0,
+   "meta_atc": 17.0,
+   "meta_vc": 78.0
   },
   "2025-08-16": {
    "orders": 1.0,
@@ -32089,6 +32925,10 @@
    "meta_spend": 34.02,
    "meta_clicks": 81.0,
    "meta_impr": 3004.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 75.0,
    "meta_value": 35.7
   },
   "2025-08-17": {
@@ -32106,6 +32946,10 @@
    "meta_spend": 42.4,
    "meta_clicks": 131.0,
    "meta_impr": 3582.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 28.0,
+   "meta_vc": 119.0,
    "meta_value": 51.0
   },
   "2025-08-18": {
@@ -32126,6 +32970,10 @@
    "meta_spend": 300.38,
    "meta_clicks": 849.0,
    "meta_impr": 45653.0,
+   "meta_conv": 6.0,
+   "meta_ic": 12.0,
+   "meta_atc": 91.0,
+   "meta_vc": 703.0,
    "meta_value": 439.7
   },
   "2025-08-19": {
@@ -32146,6 +32994,10 @@
    "meta_spend": 73.23,
    "meta_clicks": 228.0,
    "meta_impr": 8092.0,
+   "meta_conv": 4.0,
+   "meta_ic": 5.0,
+   "meta_atc": 37.0,
+   "meta_vc": 257.0,
    "meta_value": 144.3
   },
   "2025-08-20": {
@@ -32163,6 +33015,10 @@
    "meta_spend": 42.63,
    "meta_clicks": 117.0,
    "meta_impr": 4492.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 9.0,
+   "meta_vc": 87.0,
    "meta_value": 84.0
   },
   "2025-08-21": {
@@ -32180,6 +33036,10 @@
    "meta_spend": 36.37,
    "meta_clicks": 126.0,
    "meta_impr": 5236.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 27.0,
+   "meta_vc": 154.0,
    "meta_value": 47.6
   },
   "2025-08-22": {
@@ -32196,7 +33056,10 @@
    "sp_fees": 9.9,
    "meta_spend": 36.66,
    "meta_clicks": 123.0,
-   "meta_impr": 5954.0
+   "meta_impr": 5954.0,
+   "meta_ic": 1.0,
+   "meta_atc": 18.0,
+   "meta_vc": 102.0
   },
   "2025-08-23": {
    "orders": 1.0,
@@ -32213,6 +33076,10 @@
    "meta_spend": 33.09,
    "meta_clicks": 102.0,
    "meta_impr": 4602.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 9.0,
+   "meta_vc": 94.0,
    "meta_value": 153.0
   },
   "2025-08-24": {
@@ -32230,6 +33097,10 @@
    "meta_spend": 39.52,
    "meta_clicks": 167.0,
    "meta_impr": 6035.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 35.0,
+   "meta_vc": 156.0,
    "meta_value": 153.0
   },
   "2025-08-25": {
@@ -32247,6 +33118,10 @@
    "meta_spend": 33.6,
    "meta_clicks": 141.0,
    "meta_impr": 6097.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 13.0,
+   "meta_vc": 110.0,
    "meta_value": 23.8
   },
   "2025-08-26": {
@@ -32264,6 +33139,10 @@
    "meta_spend": 33.49,
    "meta_clicks": 124.0,
    "meta_impr": 5113.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 12.0,
+   "meta_vc": 115.0,
    "meta_value": 309.0
   },
   "2025-08-27": {
@@ -32281,6 +33160,10 @@
    "meta_spend": 34.48,
    "meta_clicks": 126.0,
    "meta_impr": 5883.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 11.0,
+   "meta_vc": 112.0,
    "meta_value": 40.8
   },
   "2025-08-28": {
@@ -32292,7 +33175,9 @@
    "cogs": 0.0,
    "meta_spend": 35.98,
    "meta_clicks": 132.0,
-   "meta_impr": 5085.0
+   "meta_impr": 5085.0,
+   "meta_atc": 9.0,
+   "meta_vc": 119.0
   },
   "2025-08-29": {
    "orders": 1.0,
@@ -32308,7 +33193,10 @@
    "sp_fees": 1.75,
    "meta_spend": 73.77,
    "meta_clicks": 183.0,
-   "meta_impr": 8347.0
+   "meta_impr": 8347.0,
+   "meta_ic": 1.0,
+   "meta_atc": 7.0,
+   "meta_vc": 124.0
   },
   "2025-08-30": {
    "orders": 3.0,
@@ -32328,6 +33216,10 @@
    "meta_spend": 47.8,
    "meta_clicks": 99.0,
    "meta_impr": 3927.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 6.0,
+   "meta_vc": 102.0,
    "meta_value": 18.31
   },
   "2025-08-31": {
@@ -32339,7 +33231,9 @@
    "cogs": 0.0,
    "meta_spend": 34.65,
    "meta_clicks": 108.0,
-   "meta_impr": 7490.0
+   "meta_impr": 7490.0,
+   "meta_atc": 8.0,
+   "meta_vc": 84.0
   },
   "2025-09-01": {
    "orders": 1.0,
@@ -32356,6 +33250,10 @@
    "meta_spend": 35.5,
    "meta_clicks": 136.0,
    "meta_impr": 7196.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 15.0,
+   "meta_vc": 111.0,
    "meta_value": 160.0
   },
   "2025-09-02": {
@@ -32373,6 +33271,10 @@
    "meta_spend": 37.42,
    "meta_clicks": 96.0,
    "meta_impr": 4474.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 13.0,
+   "meta_vc": 73.0,
    "meta_value": 20.0
   },
   "2025-09-03": {
@@ -32384,7 +33286,10 @@
    "cogs": 0.0,
    "meta_spend": 34.62,
    "meta_clicks": 78.0,
-   "meta_impr": 3027.0
+   "meta_impr": 3027.0,
+   "meta_ic": 2.0,
+   "meta_atc": 35.0,
+   "meta_vc": 56.0
   },
   "2025-09-04": {
    "orders": 0.0,
@@ -32406,7 +33311,9 @@
    "cogs": 0.0,
    "meta_spend": 53.46,
    "meta_clicks": 110.0,
-   "meta_impr": 5457.0
+   "meta_impr": 5457.0,
+   "meta_atc": 7.0,
+   "meta_vc": 82.0
   },
   "2025-09-06": {
    "orders": 4.0,
@@ -32426,6 +33333,10 @@
    "meta_spend": 47.93,
    "meta_clicks": 141.0,
    "meta_impr": 4352.0,
+   "meta_conv": 4.0,
+   "meta_ic": 5.0,
+   "meta_atc": 25.0,
+   "meta_vc": 121.0,
    "meta_value": 184.6
   },
   "2025-09-07": {
@@ -32443,6 +33354,10 @@
    "meta_spend": 40.61,
    "meta_clicks": 106.0,
    "meta_impr": 3993.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 6.0,
+   "meta_vc": 94.0,
    "meta_value": 35.7
   },
   "2025-09-08": {
@@ -32454,7 +33369,10 @@
    "cogs": 0.0,
    "meta_spend": 34.02,
    "meta_clicks": 78.0,
-   "meta_impr": 3887.0
+   "meta_impr": 3887.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 56.0
   },
   "2025-09-09": {
    "orders": 0.0,
@@ -32465,7 +33383,9 @@
    "cogs": 0.0,
    "meta_spend": 34.58,
    "meta_clicks": 87.0,
-   "meta_impr": 3769.0
+   "meta_impr": 3769.0,
+   "meta_atc": 6.0,
+   "meta_vc": 66.0
   },
   "2025-09-10": {
    "orders": 6.0,
@@ -32482,6 +33402,10 @@
    "meta_spend": 341.58,
    "meta_clicks": 968.0,
    "meta_impr": 35561.0,
+   "meta_conv": 6.0,
+   "meta_ic": 10.0,
+   "meta_atc": 92.0,
+   "meta_vc": 836.0,
    "meta_value": 328.4
   },
   "2025-09-11": {
@@ -32499,6 +33423,10 @@
    "meta_spend": 64.56,
    "meta_clicks": 168.0,
    "meta_impr": 5587.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 27.0,
+   "meta_vc": 165.0,
    "meta_value": 31.45
   },
   "2025-09-12": {
@@ -32516,6 +33444,10 @@
    "meta_spend": 62.16,
    "meta_clicks": 130.0,
    "meta_impr": 4498.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 24.0,
+   "meta_vc": 131.0,
    "meta_value": 39.0
   },
   "2025-09-13": {
@@ -32536,6 +33468,10 @@
    "meta_spend": 84.96,
    "meta_clicks": 268.0,
    "meta_impr": 10406.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 26.0,
+   "meta_vc": 206.0,
    "meta_value": 137.7
   },
   "2025-09-14": {
@@ -32553,6 +33489,10 @@
    "meta_spend": 73.14,
    "meta_clicks": 212.0,
    "meta_impr": 7293.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 18.0,
+   "meta_vc": 176.0,
    "meta_value": 102.65
   },
   "2025-09-15": {
@@ -32564,7 +33504,10 @@
    "cogs": 0.0,
    "meta_spend": 70.45,
    "meta_clicks": 235.0,
-   "meta_impr": 10622.0
+   "meta_impr": 10622.0,
+   "meta_ic": 8.0,
+   "meta_atc": 29.0,
+   "meta_vc": 206.0
   },
   "2025-09-16": {
    "orders": 0.0,
@@ -32575,7 +33518,9 @@
    "cogs": 0.0,
    "meta_spend": 57.99,
    "meta_clicks": 162.0,
-   "meta_impr": 7665.0
+   "meta_impr": 7665.0,
+   "meta_atc": 7.0,
+   "meta_vc": 135.0
   },
   "2025-09-17": {
    "orders": 2.0,
@@ -32592,6 +33537,10 @@
    "meta_spend": 86.98,
    "meta_clicks": 286.0,
    "meta_impr": 28922.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 18.0,
+   "meta_vc": 155.0,
    "meta_value": 35.0
   },
   "2025-09-18": {
@@ -32603,7 +33552,10 @@
    "cogs": 0.0,
    "meta_spend": 61.25,
    "meta_clicks": 305.0,
-   "meta_impr": 24030.0
+   "meta_impr": 24030.0,
+   "meta_ic": 2.0,
+   "meta_atc": 16.0,
+   "meta_vc": 238.0
   },
   "2025-09-19": {
    "orders": 1.0,
@@ -32620,6 +33572,10 @@
    "meta_spend": 81.85,
    "meta_clicks": 734.0,
    "meta_impr": 51856.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 35.0,
+   "meta_vc": 409.0,
    "meta_value": 32.3
   },
   "2025-09-20": {
@@ -32636,7 +33592,8 @@
    "paypal_fees": 4.09,
    "meta_spend": 34.52,
    "meta_clicks": 118.0,
-   "meta_impr": 5099.0
+   "meta_impr": 5099.0,
+   "meta_vc": 119.0
   },
   "2025-09-21": {
    "orders": 2.0,
@@ -32653,6 +33610,10 @@
    "meta_spend": 55.26,
    "meta_clicks": 198.0,
    "meta_impr": 5787.0,
+   "meta_conv": 7.0,
+   "meta_ic": 7.0,
+   "meta_atc": 17.0,
+   "meta_vc": 164.0,
    "meta_value": 694.75
   },
   "2025-09-22": {
@@ -32670,6 +33631,10 @@
    "meta_spend": 37.71,
    "meta_clicks": 103.0,
    "meta_impr": 3570.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 11.0,
+   "meta_vc": 91.0,
    "meta_value": 17.85
   },
   "2025-09-23": {
@@ -32681,7 +33646,8 @@
    "cogs": 0.0,
    "meta_spend": 32.63,
    "meta_clicks": 101.0,
-   "meta_impr": 3251.0
+   "meta_impr": 3251.0,
+   "meta_vc": 73.0
   },
   "2025-09-24": {
    "orders": 1.0,
@@ -32698,6 +33664,10 @@
    "meta_spend": 32.37,
    "meta_clicks": 102.0,
    "meta_impr": 3360.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 6.0,
+   "meta_vc": 82.0,
    "meta_value": 10.0
   },
   "2025-09-25": {
@@ -32709,7 +33679,9 @@
    "cogs": 0.0,
    "meta_spend": 7.51,
    "meta_clicks": 20.0,
-   "meta_impr": 631.0
+   "meta_impr": 631.0,
+   "meta_atc": 1.0,
+   "meta_vc": 19.0
   },
   "2025-09-26": {
    "orders": 0.0,
@@ -32717,7 +33689,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2025-09-27": {
    "orders": 0.0,
@@ -32733,7 +33709,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2025-09-29": {
    "orders": 0.0,
@@ -32741,7 +33721,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2025-09-30": {
    "orders": 0.0,
@@ -32769,6 +33753,10 @@
    "meta_spend": 502.18,
    "meta_clicks": 1443.0,
    "meta_impr": 44246.0,
+   "meta_conv": 9.0,
+   "meta_ic": 26.0,
+   "meta_atc": 157.0,
+   "meta_vc": 1281.0,
    "meta_value": 418.15
   },
   "2025-10-02": {
@@ -32786,6 +33774,10 @@
    "meta_spend": 54.61,
    "meta_clicks": 240.0,
    "meta_impr": 7059.0,
+   "meta_conv": 1.0,
+   "meta_ic": 7.0,
+   "meta_atc": 37.0,
+   "meta_vc": 194.0,
    "meta_value": 54.4
   },
   "2025-10-03": {
@@ -32802,7 +33794,10 @@
    "sp_fees": 9.08,
    "meta_spend": 50.59,
    "meta_clicks": 213.0,
-   "meta_impr": 6780.0
+   "meta_impr": 6780.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 184.0
   },
   "2025-10-04": {
    "orders": 0.0,
@@ -32813,7 +33808,10 @@
    "cogs": 0.0,
    "meta_spend": 45.84,
    "meta_clicks": 193.0,
-   "meta_impr": 7321.0
+   "meta_impr": 7321.0,
+   "meta_ic": 1.0,
+   "meta_atc": 8.0,
+   "meta_vc": 122.0
   },
   "2025-10-05": {
    "orders": 0.0,
@@ -32824,7 +33822,10 @@
    "cogs": 0.0,
    "meta_spend": 55.06,
    "meta_clicks": 185.0,
-   "meta_impr": 5208.0
+   "meta_impr": 5208.0,
+   "meta_ic": 2.0,
+   "meta_atc": 19.0,
+   "meta_vc": 170.0
   },
   "2025-10-06": {
    "orders": 0.0,
@@ -32835,7 +33836,8 @@
    "cogs": 0.0,
    "meta_spend": 49.24,
    "meta_clicks": 122.0,
-   "meta_impr": 5054.0
+   "meta_impr": 5054.0,
+   "meta_vc": 100.0
   },
   "2025-10-07": {
    "orders": 1.0,
@@ -32851,7 +33853,10 @@
    "sp_fees": 1.59,
    "meta_spend": 77.12,
    "meta_clicks": 207.0,
-   "meta_impr": 7281.0
+   "meta_impr": 7281.0,
+   "meta_ic": 1.0,
+   "meta_atc": 11.0,
+   "meta_vc": 148.0
   },
   "2025-10-08": {
    "orders": 2.0,
@@ -32871,6 +33876,10 @@
    "meta_spend": 59.93,
    "meta_clicks": 161.0,
    "meta_impr": 4423.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 17.0,
+   "meta_vc": 159.0,
    "meta_value": 51.0
   },
   "2025-10-09": {
@@ -32888,6 +33897,10 @@
    "meta_spend": 52.94,
    "meta_clicks": 94.0,
    "meta_impr": 3919.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 84.0,
    "meta_value": 46.75
   },
   "2025-10-10": {
@@ -32905,6 +33918,10 @@
    "meta_spend": 53.86,
    "meta_clicks": 164.0,
    "meta_impr": 3836.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 9.0,
+   "meta_vc": 172.0,
    "meta_value": 43.2
   },
   "2025-10-11": {
@@ -32922,6 +33939,10 @@
    "meta_spend": 41.91,
    "meta_clicks": 79.0,
    "meta_impr": 2732.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 22.0,
+   "meta_vc": 88.0,
    "meta_value": 102.0
   },
   "2025-10-12": {
@@ -32939,6 +33960,10 @@
    "meta_spend": 39.65,
    "meta_clicks": 93.0,
    "meta_impr": 3116.0,
+   "meta_conv": 2.0,
+   "meta_ic": 10.0,
+   "meta_atc": 16.0,
+   "meta_vc": 100.0,
    "meta_value": 45.0
   },
   "2025-10-13": {
@@ -32956,6 +33981,10 @@
    "meta_spend": 35.95,
    "meta_clicks": 74.0,
    "meta_impr": 3094.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 2.0,
+   "meta_vc": 69.0,
    "meta_value": 40.0
   },
   "2025-10-14": {
@@ -32968,7 +33997,10 @@
    "paypal_fees": 4.44,
    "meta_spend": 74.39,
    "meta_clicks": 197.0,
-   "meta_impr": 6217.0
+   "meta_impr": 6217.0,
+   "meta_ic": 2.0,
+   "meta_atc": 13.0,
+   "meta_vc": 155.0
   },
   "2025-10-15": {
    "orders": 1.0,
@@ -32985,6 +34017,10 @@
    "meta_spend": 59.63,
    "meta_clicks": 167.0,
    "meta_impr": 3788.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 14.0,
+   "meta_vc": 147.0,
    "meta_value": 70.0
   },
   "2025-10-16": {
@@ -33005,6 +34041,10 @@
    "meta_spend": 47.96,
    "meta_clicks": 122.0,
    "meta_impr": 4015.0,
+   "meta_conv": 2.0,
+   "meta_ic": 9.0,
+   "meta_atc": 17.0,
+   "meta_vc": 107.0,
    "meta_value": 307.5
   },
   "2025-10-17": {
@@ -33016,7 +34056,10 @@
    "cogs": 0.0,
    "meta_spend": 49.64,
    "meta_clicks": 157.0,
-   "meta_impr": 3567.0
+   "meta_impr": 3567.0,
+   "meta_ic": 9.0,
+   "meta_atc": 26.0,
+   "meta_vc": 154.0
   },
   "2025-10-18": {
    "orders": 1.0,
@@ -33032,7 +34075,10 @@
    "sp_fees": 1.44,
    "meta_spend": 35.65,
    "meta_clicks": 73.0,
-   "meta_impr": 1928.0
+   "meta_impr": 1928.0,
+   "meta_ic": 5.0,
+   "meta_atc": 35.0,
+   "meta_vc": 73.0
   },
   "2025-10-19": {
    "orders": 0.0,
@@ -33189,7 +34235,8 @@
    "cogs": 0.0,
    "meta_spend": 12.48,
    "meta_clicks": 17.0,
-   "meta_impr": 702.0
+   "meta_impr": 702.0,
+   "meta_vc": 10.0
   },
   "2025-11-04": {
    "orders": 2.0,
@@ -33206,6 +34253,10 @@
    "meta_spend": 53.2,
    "meta_clicks": 175.0,
    "meta_impr": 3507.0,
+   "meta_conv": 2.0,
+   "meta_ic": 8.0,
+   "meta_atc": 25.0,
+   "meta_vc": 152.0,
    "meta_value": 83.5
   },
   "2025-11-05": {
@@ -33223,6 +34274,10 @@
    "meta_spend": 48.4,
    "meta_clicks": 147.0,
    "meta_impr": 3850.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 15.0,
+   "meta_vc": 128.0,
    "meta_value": 20.4
   },
   "2025-11-06": {
@@ -33234,7 +34289,10 @@
    "cogs": 0.0,
    "meta_spend": 48.29,
    "meta_clicks": 121.0,
-   "meta_impr": 3445.0
+   "meta_impr": 3445.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 126.0
   },
   "2025-11-07": {
    "orders": 3.0,
@@ -33254,6 +34312,10 @@
    "meta_spend": 48.05,
    "meta_clicks": 123.0,
    "meta_impr": 3449.0,
+   "meta_conv": 4.0,
+   "meta_ic": 5.0,
+   "meta_atc": 24.0,
+   "meta_vc": 128.0,
    "meta_value": 251.7
   },
   "2025-11-08": {
@@ -33270,7 +34332,10 @@
    "sp_fees": 5.23,
    "meta_spend": 46.76,
    "meta_clicks": 79.0,
-   "meta_impr": 2991.0
+   "meta_impr": 2991.0,
+   "meta_ic": 2.0,
+   "meta_atc": 12.0,
+   "meta_vc": 58.0
   },
   "2025-11-09": {
    "orders": 0.0,
@@ -33281,7 +34346,9 @@
    "cogs": 0.0,
    "meta_spend": 51.23,
    "meta_clicks": 115.0,
-   "meta_impr": 4909.0
+   "meta_impr": 4909.0,
+   "meta_atc": 14.0,
+   "meta_vc": 103.0
   },
   "2025-11-10": {
    "orders": 2.0,
@@ -33301,6 +34368,10 @@
    "meta_spend": 50.6,
    "meta_clicks": 131.0,
    "meta_impr": 4266.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 9.0,
+   "meta_vc": 94.0,
    "meta_value": 144.75
   },
   "2025-11-11": {
@@ -33321,6 +34392,10 @@
    "meta_spend": 52.11,
    "meta_clicks": 139.0,
    "meta_impr": 4821.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 9.0,
+   "meta_vc": 100.0,
    "meta_value": 47.6
   },
   "2025-11-12": {
@@ -33341,6 +34416,10 @@
    "meta_spend": 53.11,
    "meta_clicks": 118.0,
    "meta_impr": 4396.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 20.0,
+   "meta_vc": 110.0,
    "meta_value": 75.15
   },
   "2025-11-13": {
@@ -33358,6 +34437,10 @@
    "meta_spend": 47.87,
    "meta_clicks": 131.0,
    "meta_impr": 4697.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 109.0,
    "meta_value": 64.0
   },
   "2025-11-14": {
@@ -33369,7 +34452,8 @@
    "cogs": 0.0,
    "meta_spend": 45.88,
    "meta_clicks": 71.0,
-   "meta_impr": 3949.0
+   "meta_impr": 3949.0,
+   "meta_vc": 48.0
   },
   "2025-11-15": {
    "orders": 0.0,
@@ -33380,7 +34464,9 @@
    "cogs": 0.0,
    "meta_spend": 48.18,
    "meta_clicks": 127.0,
-   "meta_impr": 3559.0
+   "meta_impr": 3559.0,
+   "meta_atc": 7.0,
+   "meta_vc": 117.0
   },
   "2025-11-16": {
    "orders": 1.0,
@@ -33397,6 +34483,10 @@
    "meta_spend": 59.4,
    "meta_clicks": 130.0,
    "meta_impr": 4174.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 19.0,
+   "meta_vc": 129.0,
    "meta_value": 64.0
   },
   "2025-11-17": {
@@ -33414,6 +34504,10 @@
    "meta_spend": 48.49,
    "meta_clicks": 105.0,
    "meta_impr": 4233.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 17.0,
+   "meta_vc": 100.0,
    "meta_value": 42.0
   },
   "2025-11-18": {
@@ -33434,6 +34528,10 @@
    "meta_spend": 52.99,
    "meta_clicks": 135.0,
    "meta_impr": 4302.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 25.0,
+   "meta_vc": 118.0,
    "meta_value": 180.8
   },
   "2025-11-19": {
@@ -33451,6 +34549,10 @@
    "meta_spend": 45.46,
    "meta_clicks": 81.0,
    "meta_impr": 3582.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 76.0,
    "meta_value": 119.0
   },
   "2025-11-20": {
@@ -33468,6 +34570,10 @@
    "meta_spend": 48.64,
    "meta_clicks": 108.0,
    "meta_impr": 4861.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 80.0,
    "meta_value": 153.0
   },
   "2025-11-21": {
@@ -33485,6 +34591,10 @@
    "meta_spend": 45.85,
    "meta_clicks": 98.0,
    "meta_impr": 3414.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 28.0,
+   "meta_vc": 93.0,
    "meta_value": 35.7
   },
   "2025-11-22": {
@@ -33502,6 +34612,10 @@
    "meta_spend": 48.12,
    "meta_clicks": 88.0,
    "meta_impr": 3848.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 90.0,
    "meta_value": 56.0
   },
   "2025-11-23": {
@@ -33522,6 +34636,10 @@
    "meta_spend": 60.03,
    "meta_clicks": 121.0,
    "meta_impr": 5112.0,
+   "meta_conv": 4.0,
+   "meta_ic": 6.0,
+   "meta_atc": 17.0,
+   "meta_vc": 121.0,
    "meta_value": 667.52
   },
   "2025-11-24": {
@@ -33539,6 +34657,10 @@
    "meta_spend": 50.24,
    "meta_clicks": 147.0,
    "meta_impr": 5918.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 12.0,
+   "meta_vc": 123.0,
    "meta_value": 68.0
   },
   "2025-11-25": {
@@ -33550,7 +34672,9 @@
    "cogs": 0.0,
    "meta_spend": 50.44,
    "meta_clicks": 119.0,
-   "meta_impr": 4917.0
+   "meta_impr": 4917.0,
+   "meta_atc": 8.0,
+   "meta_vc": 85.0
   },
   "2025-11-26": {
    "orders": 2.0,
@@ -33570,6 +34694,10 @@
    "meta_spend": 46.57,
    "meta_clicks": 115.0,
    "meta_impr": 4761.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 75.0,
    "meta_value": 21.25
   },
   "2025-11-27": {
@@ -33587,6 +34715,10 @@
    "meta_spend": 48.03,
    "meta_clicks": 72.0,
    "meta_impr": 4377.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 4.0,
+   "meta_vc": 46.0,
    "meta_value": 35.7
   },
   "2025-11-28": {
@@ -33604,6 +34736,10 @@
    "meta_spend": 49.54,
    "meta_clicks": 115.0,
    "meta_impr": 4236.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 13.0,
+   "meta_vc": 92.0,
    "meta_value": 96.0
   },
   "2025-11-29": {
@@ -33624,6 +34760,10 @@
    "meta_spend": 44.99,
    "meta_clicks": 107.0,
    "meta_impr": 4467.0,
+   "meta_conv": 4.0,
+   "meta_ic": 5.0,
+   "meta_atc": 12.0,
+   "meta_vc": 80.0,
    "meta_value": 109.7
   },
   "2025-11-30": {
@@ -33635,7 +34775,9 @@
    "cogs": 0.0,
    "meta_spend": 56.65,
    "meta_clicks": 116.0,
-   "meta_impr": 5595.0
+   "meta_impr": 5595.0,
+   "meta_atc": 5.0,
+   "meta_vc": 69.0
   },
   "2025-12-01": {
    "orders": 2.0,
@@ -33655,6 +34797,10 @@
    "meta_spend": 51.7,
    "meta_clicks": 112.0,
    "meta_impr": 5375.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 15.0,
+   "meta_vc": 83.0,
    "meta_value": 102.0
   },
   "2025-12-02": {
@@ -33672,6 +34818,10 @@
    "meta_spend": 49.65,
    "meta_clicks": 137.0,
    "meta_impr": 5565.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 38.0,
+   "meta_vc": 137.0,
    "meta_value": 123.25
   },
   "2025-12-03": {
@@ -33692,6 +34842,10 @@
    "meta_spend": 47.23,
    "meta_clicks": 163.0,
    "meta_impr": 6920.0,
+   "meta_conv": 2.0,
+   "meta_ic": 1.0,
+   "meta_atc": 10.0,
+   "meta_vc": 119.0,
    "meta_value": 274.87
   },
   "2025-12-04": {
@@ -33708,7 +34862,9 @@
    "paypal_fees": 3.03,
    "meta_spend": 49.31,
    "meta_clicks": 154.0,
-   "meta_impr": 7168.0
+   "meta_impr": 7168.0,
+   "meta_atc": 7.0,
+   "meta_vc": 90.0
   },
   "2025-12-05": {
    "orders": 4.0,
@@ -33728,6 +34884,10 @@
    "meta_spend": 45.72,
    "meta_clicks": 133.0,
    "meta_impr": 6038.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 104.0,
    "meta_value": 40.8
   },
   "2025-12-06": {
@@ -33745,6 +34905,10 @@
    "meta_spend": 49.44,
    "meta_clicks": 121.0,
    "meta_impr": 5366.0,
+   "meta_conv": 3.0,
+   "meta_ic": 3.0,
+   "meta_atc": 16.0,
+   "meta_vc": 91.0,
    "meta_value": 134.3
   },
   "2025-12-07": {
@@ -33762,6 +34926,10 @@
    "meta_spend": 59.37,
    "meta_clicks": 196.0,
    "meta_impr": 8023.0,
+   "meta_conv": 2.0,
+   "meta_ic": 6.0,
+   "meta_atc": 29.0,
+   "meta_vc": 134.0,
    "meta_value": 105.4
   },
   "2025-12-08": {
@@ -33779,6 +34947,10 @@
    "meta_spend": 49.55,
    "meta_clicks": 188.0,
    "meta_impr": 8595.0,
+   "meta_conv": 2.0,
+   "meta_ic": 8.0,
+   "meta_atc": 40.0,
+   "meta_vc": 147.0,
    "meta_value": 127.6
   },
   "2025-12-09": {
@@ -33790,7 +34962,10 @@
    "cogs": 0.0,
    "meta_spend": 47.44,
    "meta_clicks": 169.0,
-   "meta_impr": 7662.0
+   "meta_impr": 7662.0,
+   "meta_ic": 2.0,
+   "meta_atc": 19.0,
+   "meta_vc": 110.0
   },
   "2025-12-10": {
    "orders": 0.0,
@@ -33801,7 +34976,10 @@
    "cogs": 0.0,
    "meta_spend": 48.91,
    "meta_clicks": 140.0,
-   "meta_impr": 7008.0
+   "meta_impr": 7008.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 84.0
   },
   "2025-12-11": {
    "orders": 1.0,
@@ -33817,7 +34995,10 @@
    "sp_fees": 1.01,
    "meta_spend": 48.08,
    "meta_clicks": 145.0,
-   "meta_impr": 6673.0
+   "meta_impr": 6673.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 93.0
   },
   "2025-12-12": {
    "orders": 1.0,
@@ -33833,7 +35014,10 @@
    "sp_fees": 1.44,
    "meta_spend": 48.0,
    "meta_clicks": 171.0,
-   "meta_impr": 6175.0
+   "meta_impr": 6175.0,
+   "meta_ic": 1.0,
+   "meta_atc": 12.0,
+   "meta_vc": 137.0
   },
   "2025-12-13": {
    "orders": 2.0,
@@ -33853,6 +35037,10 @@
    "meta_spend": 47.58,
    "meta_clicks": 152.0,
    "meta_impr": 5707.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 18.0,
+   "meta_vc": 128.0,
    "meta_value": 32.0
   },
   "2025-12-14": {
@@ -33869,7 +35057,10 @@
    "sp_fees": 1.1,
    "meta_spend": 56.76,
    "meta_clicks": 185.0,
-   "meta_impr": 8687.0
+   "meta_impr": 8687.0,
+   "meta_ic": 2.0,
+   "meta_atc": 20.0,
+   "meta_vc": 129.0
   },
   "2025-12-15": {
    "orders": 1.0,
@@ -33886,6 +35077,10 @@
    "meta_spend": 52.51,
    "meta_clicks": 194.0,
    "meta_impr": 9103.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 14.0,
+   "meta_vc": 102.0,
    "meta_value": 28.0
   },
   "2025-12-16": {
@@ -33906,6 +35101,10 @@
    "meta_spend": 49.65,
    "meta_clicks": 190.0,
    "meta_impr": 8368.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 9.0,
+   "meta_vc": 113.0,
    "meta_value": 53.75
   },
   "2025-12-17": {
@@ -33917,7 +35116,10 @@
    "cogs": 0.0,
    "meta_spend": 46.35,
    "meta_clicks": 173.0,
-   "meta_impr": 6606.0
+   "meta_impr": 6606.0,
+   "meta_ic": 1.0,
+   "meta_atc": 22.0,
+   "meta_vc": 117.0
   },
   "2025-12-18": {
    "orders": 0.0,
@@ -33928,7 +35130,10 @@
    "cogs": 0.0,
    "meta_spend": 48.13,
    "meta_clicks": 159.0,
-   "meta_impr": 7139.0
+   "meta_impr": 7139.0,
+   "meta_ic": 1.0,
+   "meta_atc": 19.0,
+   "meta_vc": 147.0
   },
   "2025-12-19": {
    "orders": 1.0,
@@ -33944,7 +35149,9 @@
    "paypal_fees": 1.51,
    "meta_spend": 35.6,
    "meta_clicks": 114.0,
-   "meta_impr": 5059.0
+   "meta_impr": 5059.0,
+   "meta_atc": 2.0,
+   "meta_vc": 83.0
   },
   "2025-12-20": {
    "orders": 0.0,
@@ -33952,7 +35159,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2025-12-21": {
    "orders": 0.0,
@@ -33992,7 +35203,10 @@
    "sp_fees": 0.89,
    "meta_spend": 87.4,
    "meta_clicks": 326.0,
-   "meta_impr": 18247.0
+   "meta_impr": 18247.0,
+   "meta_ic": 2.0,
+   "meta_atc": 23.0,
+   "meta_vc": 234.0
   },
   "2025-12-25": {
    "orders": 0.0,
@@ -34003,7 +35217,10 @@
    "cogs": 0.0,
    "meta_spend": 85.92,
    "meta_clicks": 406.0,
-   "meta_impr": 17711.0
+   "meta_impr": 17711.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 362.0
   },
   "2025-12-26": {
    "orders": 2.0,
@@ -34020,6 +35237,10 @@
    "meta_spend": 84.74,
    "meta_clicks": 394.0,
    "meta_impr": 19655.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 45.0,
+   "meta_vc": 323.0,
    "meta_value": 63.0
   },
   "2025-12-27": {
@@ -34040,6 +35261,10 @@
    "meta_spend": 85.23,
    "meta_clicks": 360.0,
    "meta_impr": 14449.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 63.0,
+   "meta_vc": 321.0,
    "meta_value": 16.0
   },
   "2025-12-28": {
@@ -34060,6 +35285,10 @@
    "meta_spend": 55.89,
    "meta_clicks": 258.0,
    "meta_impr": 10684.0,
+   "meta_conv": 2.0,
+   "meta_ic": 7.0,
+   "meta_atc": 29.0,
+   "meta_vc": 194.0,
    "meta_value": 154.8
   },
   "2025-12-29": {
@@ -34077,6 +35306,10 @@
    "meta_spend": 49.86,
    "meta_clicks": 281.0,
    "meta_impr": 12245.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 37.0,
+   "meta_vc": 177.0,
    "meta_value": 81.6
   },
   "2025-12-30": {
@@ -34097,6 +35330,10 @@
    "meta_spend": 238.29,
    "meta_clicks": 1253.0,
    "meta_impr": 32070.0,
+   "meta_conv": 4.0,
+   "meta_ic": 18.0,
+   "meta_atc": 119.0,
+   "meta_vc": 1034.0,
    "meta_value": 282.6
   },
   "2025-12-31": {
@@ -34108,7 +35345,10 @@
    "cogs": 0.0,
    "meta_spend": 48.19,
    "meta_clicks": 268.0,
-   "meta_impr": 8012.0
+   "meta_impr": 8012.0,
+   "meta_ic": 7.0,
+   "meta_atc": 25.0,
+   "meta_vc": 247.0
   },
   "2026-01-01": {
    "orders": 3.0,
@@ -34125,6 +35365,10 @@
    "meta_spend": 43.21,
    "meta_clicks": 275.0,
    "meta_impr": 10999.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 23.0,
+   "meta_vc": 248.0,
    "meta_value": 221.0
   },
   "2026-01-02": {
@@ -34142,6 +35386,10 @@
    "meta_spend": 54.44,
    "meta_clicks": 365.0,
    "meta_impr": 10653.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 41.0,
+   "meta_vc": 319.0,
    "meta_value": 32.3
   },
   "2026-01-03": {
@@ -34159,6 +35407,10 @@
    "meta_spend": 52.86,
    "meta_clicks": 231.0,
    "meta_impr": 8301.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 16.0,
+   "meta_vc": 209.0,
    "meta_value": 111.0
   },
   "2026-01-04": {
@@ -34179,6 +35431,10 @@
    "meta_spend": 53.64,
    "meta_clicks": 336.0,
    "meta_impr": 10542.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 22.0,
+   "meta_vc": 308.0,
    "meta_value": 278.8
   },
   "2026-01-05": {
@@ -34199,6 +35455,10 @@
    "meta_spend": 52.63,
    "meta_clicks": 246.0,
    "meta_impr": 8157.0,
+   "meta_conv": 4.0,
+   "meta_ic": 6.0,
+   "meta_atc": 24.0,
+   "meta_vc": 211.0,
    "meta_value": 167.86
   },
   "2026-01-06": {
@@ -34214,7 +35474,10 @@
    "shopify_payments_orders": 1.0,
    "meta_spend": 52.55,
    "meta_clicks": 195.0,
-   "meta_impr": 7574.0
+   "meta_impr": 7574.0,
+   "meta_ic": 1.0,
+   "meta_atc": 15.0,
+   "meta_vc": 177.0
   },
   "2026-01-07": {
    "orders": 1.0,
@@ -34231,6 +35494,10 @@
    "meta_spend": 50.08,
    "meta_clicks": 222.0,
    "meta_impr": 7592.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 16.0,
+   "meta_vc": 189.0,
    "meta_value": 224.4
   },
   "2026-01-08": {
@@ -34251,6 +35518,10 @@
    "meta_spend": 46.6,
    "meta_clicks": 197.0,
    "meta_impr": 7490.0,
+   "meta_conv": 3.0,
+   "meta_ic": 5.0,
+   "meta_atc": 20.0,
+   "meta_vc": 181.0,
    "meta_value": 178.8
   },
   "2026-01-09": {
@@ -34267,7 +35538,9 @@
    "sp_fees": 1.62,
    "meta_spend": 46.62,
    "meta_clicks": 198.0,
-   "meta_impr": 7422.0
+   "meta_impr": 7422.0,
+   "meta_atc": 9.0,
+   "meta_vc": 194.0
   },
   "2026-01-10": {
    "orders": 2.0,
@@ -34287,6 +35560,10 @@
    "meta_spend": 47.75,
    "meta_clicks": 238.0,
    "meta_impr": 6419.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 19.0,
+   "meta_vc": 198.0,
    "meta_value": 33.15
   },
   "2026-01-11": {
@@ -34307,6 +35584,10 @@
    "meta_spend": 57.14,
    "meta_clicks": 230.0,
    "meta_impr": 8357.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 16.0,
+   "meta_vc": 198.0,
    "meta_value": 283.67
   },
   "2026-01-12": {
@@ -34318,7 +35599,10 @@
    "cogs": 0.0,
    "meta_spend": 52.9,
    "meta_clicks": 205.0,
-   "meta_impr": 7200.0
+   "meta_impr": 7200.0,
+   "meta_ic": 1.0,
+   "meta_atc": 9.0,
+   "meta_vc": 216.0
   },
   "2026-01-13": {
    "orders": 0.0,
@@ -34329,7 +35613,10 @@
    "cogs": 0.0,
    "meta_spend": 47.83,
    "meta_clicks": 227.0,
-   "meta_impr": 6998.0
+   "meta_impr": 6998.0,
+   "meta_ic": 1.0,
+   "meta_atc": 12.0,
+   "meta_vc": 223.0
   },
   "2026-01-14": {
    "orders": 2.0,
@@ -34349,6 +35636,10 @@
    "meta_spend": 50.22,
    "meta_clicks": 166.0,
    "meta_impr": 5898.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 148.0,
    "meta_value": 306.0
   },
   "2026-01-15": {
@@ -34360,7 +35651,10 @@
    "cogs": 0.0,
    "meta_spend": 47.4,
    "meta_clicks": 144.0,
-   "meta_impr": 6496.0
+   "meta_impr": 6496.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 129.0
   },
   "2026-01-16": {
    "orders": 0.0,
@@ -34371,7 +35665,10 @@
    "cogs": 0.0,
    "meta_spend": 44.02,
    "meta_clicks": 138.0,
-   "meta_impr": 6582.0
+   "meta_impr": 6582.0,
+   "meta_ic": 2.0,
+   "meta_atc": 2.0,
+   "meta_vc": 104.0
   },
   "2026-01-17": {
    "orders": 2.0,
@@ -34391,6 +35688,10 @@
    "meta_spend": 50.17,
    "meta_clicks": 194.0,
    "meta_impr": 7010.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 197.0,
    "meta_value": 12.75
   },
   "2026-01-18": {
@@ -34408,6 +35709,10 @@
    "meta_spend": 57.29,
    "meta_clicks": 268.0,
    "meta_impr": 8212.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 23.0,
+   "meta_vc": 232.0,
    "meta_value": 18.0
   },
   "2026-01-19": {
@@ -34428,6 +35733,10 @@
    "meta_spend": 50.6,
    "meta_clicks": 166.0,
    "meta_impr": 7161.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 156.0,
    "meta_value": 42.4
   },
   "2026-01-20": {
@@ -34445,6 +35754,10 @@
    "meta_spend": 52.67,
    "meta_clicks": 178.0,
    "meta_impr": 7497.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 16.0,
+   "meta_vc": 170.0,
    "meta_value": 28.9
   },
   "2026-01-21": {
@@ -34461,7 +35774,10 @@
    "sp_fees": 1.77,
    "meta_spend": 48.32,
    "meta_clicks": 166.0,
-   "meta_impr": 6776.0
+   "meta_impr": 6776.0,
+   "meta_ic": 1.0,
+   "meta_atc": 17.0,
+   "meta_vc": 143.0
   },
   "2026-01-22": {
    "orders": 1.0,
@@ -34478,6 +35794,10 @@
    "meta_spend": 53.99,
    "meta_clicks": 190.0,
    "meta_impr": 7629.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 22.0,
+   "meta_vc": 162.0,
    "meta_value": 42.5
   },
   "2026-01-23": {
@@ -34489,7 +35809,10 @@
    "cogs": 0.0,
    "meta_spend": 44.91,
    "meta_clicks": 152.0,
-   "meta_impr": 5812.0
+   "meta_impr": 5812.0,
+   "meta_ic": 2.0,
+   "meta_atc": 4.0,
+   "meta_vc": 131.0
   },
   "2026-01-24": {
    "orders": 1.0,
@@ -34505,7 +35828,10 @@
    "sp_fees": 3.81,
    "meta_spend": 41.64,
    "meta_clicks": 187.0,
-   "meta_impr": 5957.0
+   "meta_impr": 5957.0,
+   "meta_ic": 2.0,
+   "meta_atc": 20.0,
+   "meta_vc": 173.0
   },
   "2026-01-25": {
    "orders": 0.0,
@@ -34516,7 +35842,10 @@
    "cogs": 0.0,
    "meta_spend": 56.39,
    "meta_clicks": 234.0,
-   "meta_impr": 9484.0
+   "meta_impr": 9484.0,
+   "meta_ic": 3.0,
+   "meta_atc": 10.0,
+   "meta_vc": 206.0
   },
   "2026-01-26": {
    "orders": 4.0,
@@ -34536,6 +35865,10 @@
    "meta_spend": 53.66,
    "meta_clicks": 188.0,
    "meta_impr": 7736.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 19.0,
+   "meta_vc": 153.0,
    "meta_value": 88.4
   },
   "2026-01-27": {
@@ -34547,7 +35880,10 @@
    "cogs": 0.0,
    "meta_spend": 51.6,
    "meta_clicks": 150.0,
-   "meta_impr": 7549.0
+   "meta_impr": 7549.0,
+   "meta_ic": 4.0,
+   "meta_atc": 14.0,
+   "meta_vc": 124.0
   },
   "2026-01-28": {
    "orders": 0.0,
@@ -34558,7 +35894,10 @@
    "cogs": 0.0,
    "meta_spend": 47.29,
    "meta_clicks": 163.0,
-   "meta_impr": 7152.0
+   "meta_impr": 7152.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 131.0
   },
   "2026-01-29": {
    "orders": 1.0,
@@ -34575,6 +35914,10 @@
    "meta_spend": 47.77,
    "meta_clicks": 151.0,
    "meta_impr": 6105.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 119.0,
    "meta_value": 59.5
   },
   "2026-01-30": {
@@ -34592,6 +35935,9 @@
    "meta_spend": 45.36,
    "meta_clicks": 153.0,
    "meta_impr": 6828.0,
+   "meta_conv": 2.0,
+   "meta_atc": 2.0,
+   "meta_vc": 111.0,
    "meta_value": 135.7
   },
   "2026-01-31": {
@@ -34603,7 +35949,10 @@
    "cogs": 0.0,
    "meta_spend": 47.36,
    "meta_clicks": 175.0,
-   "meta_impr": 6213.0
+   "meta_impr": 6213.0,
+   "meta_ic": 2.0,
+   "meta_atc": 13.0,
+   "meta_vc": 131.0
   },
   "2026-02-01": {
    "orders": 2.0,
@@ -34619,7 +35968,10 @@
    "sp_fees": 1.87,
    "meta_spend": 72.23,
    "meta_clicks": 278.0,
-   "meta_impr": 10372.0
+   "meta_impr": 10372.0,
+   "meta_ic": 3.0,
+   "meta_atc": 25.0,
+   "meta_vc": 241.0
   },
   "2026-02-02": {
    "orders": 1.0,
@@ -34636,6 +35988,10 @@
    "meta_spend": 45.48,
    "meta_clicks": 175.0,
    "meta_impr": 8633.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 12.0,
+   "meta_vc": 119.0,
    "meta_value": 123.25
   },
   "2026-02-03": {
@@ -34653,6 +36009,10 @@
    "meta_spend": 45.12,
    "meta_clicks": 192.0,
    "meta_impr": 8052.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 8.0,
+   "meta_vc": 131.0,
    "meta_value": 55.7
   },
   "2026-02-04": {
@@ -34664,7 +36024,8 @@
    "cogs": 0.0,
    "meta_spend": 3.51,
    "meta_clicks": 11.0,
-   "meta_impr": 622.0
+   "meta_impr": 622.0,
+   "meta_vc": 21.0
   },
   "2026-02-05": {
    "orders": 0.0,
@@ -34672,7 +36033,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2026-02-06": {
    "orders": 0.0,
@@ -34705,6 +36070,10 @@
    "meta_spend": 59.27,
    "meta_clicks": 251.0,
    "meta_impr": 10963.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 12.0,
+   "meta_vc": 268.0,
    "meta_value": 20.0
   },
   "2026-02-09": {
@@ -34722,6 +36091,10 @@
    "meta_spend": 53.25,
    "meta_clicks": 224.0,
    "meta_impr": 7837.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 8.0,
+   "meta_vc": 179.0,
    "meta_value": 28.9
   },
   "2026-02-10": {
@@ -34742,6 +36115,10 @@
    "meta_spend": 234.51,
    "meta_clicks": 784.0,
    "meta_impr": 22482.0,
+   "meta_conv": 3.0,
+   "meta_ic": 7.0,
+   "meta_atc": 51.0,
+   "meta_vc": 650.0,
    "meta_value": 130.8
   },
   "2026-02-11": {
@@ -34762,6 +36139,10 @@
    "meta_spend": 55.04,
    "meta_clicks": 211.0,
    "meta_impr": 4999.0,
+   "meta_conv": 2.0,
+   "meta_ic": 6.0,
+   "meta_atc": 28.0,
+   "meta_vc": 168.0,
    "meta_value": 66.2
   },
   "2026-02-12": {
@@ -34779,6 +36160,10 @@
    "meta_spend": 53.75,
    "meta_clicks": 186.0,
    "meta_impr": 4742.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 146.0,
    "meta_value": 20.4
   },
   "2026-02-13": {
@@ -34790,7 +36175,10 @@
    "cogs": 0.0,
    "meta_spend": 50.18,
    "meta_clicks": 157.0,
-   "meta_impr": 5837.0
+   "meta_impr": 5837.0,
+   "meta_ic": 2.0,
+   "meta_atc": 18.0,
+   "meta_vc": 104.0
   },
   "2026-02-14": {
    "orders": 2.0,
@@ -34810,6 +36198,10 @@
    "meta_spend": 39.99,
    "meta_clicks": 172.0,
    "meta_impr": 4858.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 15.0,
+   "meta_vc": 130.0,
    "meta_value": 40.8
   },
   "2026-02-15": {
@@ -34830,6 +36222,10 @@
    "meta_spend": 63.24,
    "meta_clicks": 234.0,
    "meta_impr": 7685.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 13.0,
+   "meta_vc": 207.0,
    "meta_value": 182.8
   },
   "2026-02-16": {
@@ -34847,6 +36243,10 @@
    "meta_spend": 44.8,
    "meta_clicks": 160.0,
    "meta_impr": 6291.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 18.0,
+   "meta_vc": 104.0,
    "meta_value": 123.25
   },
   "2026-02-17": {
@@ -34864,6 +36264,10 @@
    "meta_spend": 44.37,
    "meta_clicks": 194.0,
    "meta_impr": 6045.0,
+   "meta_conv": 2.0,
+   "meta_ic": 7.0,
+   "meta_atc": 29.0,
+   "meta_vc": 126.0,
    "meta_value": 69.0
   },
   "2026-02-18": {
@@ -34884,6 +36288,10 @@
    "meta_spend": 44.13,
    "meta_clicks": 131.0,
    "meta_impr": 5652.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 27.0,
+   "meta_vc": 82.0,
    "meta_value": 40.8
   },
   "2026-02-19": {
@@ -34895,7 +36303,10 @@
    "cogs": 0.0,
    "meta_spend": 50.74,
    "meta_clicks": 137.0,
-   "meta_impr": 6081.0
+   "meta_impr": 6081.0,
+   "meta_ic": 2.0,
+   "meta_atc": 13.0,
+   "meta_vc": 91.0
   },
   "2026-02-20": {
    "orders": 2.0,
@@ -34912,6 +36323,10 @@
    "meta_spend": 47.54,
    "meta_clicks": 171.0,
    "meta_impr": 5490.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 21.0,
+   "meta_vc": 113.0,
    "meta_value": 236.7
   },
   "2026-02-21": {
@@ -34923,7 +36338,9 @@
    "cogs": 0.0,
    "meta_spend": 42.68,
    "meta_clicks": 127.0,
-   "meta_impr": 5144.0
+   "meta_impr": 5144.0,
+   "meta_atc": 6.0,
+   "meta_vc": 68.0
   },
   "2026-02-22": {
    "orders": 3.0,
@@ -34943,6 +36360,10 @@
    "meta_spend": 57.43,
    "meta_clicks": 148.0,
    "meta_impr": 6237.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 18.0,
+   "meta_vc": 86.0,
    "meta_value": 42.0
   },
   "2026-02-23": {
@@ -34963,6 +36384,10 @@
    "meta_spend": 53.29,
    "meta_clicks": 147.0,
    "meta_impr": 5611.0,
+   "meta_conv": 3.0,
+   "meta_ic": 7.0,
+   "meta_atc": 19.0,
+   "meta_vc": 102.0,
    "meta_value": 154.1
   },
   "2026-02-24": {
@@ -34980,6 +36405,10 @@
    "meta_spend": 50.57,
    "meta_clicks": 123.0,
    "meta_impr": 4454.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 20.0,
+   "meta_vc": 94.0,
    "meta_value": 90.0
   },
   "2026-02-25": {
@@ -34997,6 +36426,10 @@
    "meta_spend": 50.28,
    "meta_clicks": 150.0,
    "meta_impr": 5176.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 105.0,
    "meta_value": 48.0
   },
   "2026-02-26": {
@@ -35014,6 +36447,10 @@
    "meta_spend": 50.65,
    "meta_clicks": 127.0,
    "meta_impr": 4403.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 14.0,
+   "meta_vc": 82.0,
    "meta_value": 30.6
   },
   "2026-02-27": {
@@ -35031,6 +36468,10 @@
    "meta_spend": 45.2,
    "meta_clicks": 126.0,
    "meta_impr": 4312.0,
+   "meta_conv": 3.0,
+   "meta_ic": 6.0,
+   "meta_atc": 24.0,
+   "meta_vc": 90.0,
    "meta_value": 126.65
   },
   "2026-02-28": {
@@ -35046,7 +36487,11 @@
    "shopify_payments_orders": 1.0,
    "meta_spend": 42.3,
    "meta_clicks": 122.0,
-   "meta_impr": 4435.0
+   "meta_impr": 4435.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 19.0,
+   "meta_vc": 93.0
   },
   "2026-03-01": {
    "orders": 2.0,
@@ -35063,6 +36508,10 @@
    "meta_spend": 61.33,
    "meta_clicks": 182.0,
    "meta_impr": 6874.0,
+   "meta_conv": 3.0,
+   "meta_ic": 10.0,
+   "meta_atc": 26.0,
+   "meta_vc": 161.0,
    "meta_value": 155.87
   },
   "2026-03-02": {
@@ -35080,6 +36529,10 @@
    "meta_spend": 46.07,
    "meta_clicks": 128.0,
    "meta_impr": 5523.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 14.0,
+   "meta_vc": 91.0,
    "meta_value": 116.45
   },
   "2026-03-03": {
@@ -35097,6 +36550,10 @@
    "meta_spend": 48.97,
    "meta_clicks": 140.0,
    "meta_impr": 5365.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 11.0,
+   "meta_vc": 103.0,
    "meta_value": 54.4
   },
   "2026-03-04": {
@@ -35114,6 +36571,10 @@
    "meta_spend": 49.9,
    "meta_clicks": 135.0,
    "meta_impr": 5162.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 9.0,
+   "meta_vc": 106.0,
    "meta_value": 59.5
   },
   "2026-03-05": {
@@ -35131,6 +36592,10 @@
    "meta_spend": 49.73,
    "meta_clicks": 160.0,
    "meta_impr": 5401.0,
+   "meta_conv": 6.0,
+   "meta_ic": 10.0,
+   "meta_atc": 37.0,
+   "meta_vc": 151.0,
    "meta_value": 432.53
   },
   "2026-03-06": {
@@ -35148,6 +36613,10 @@
    "meta_spend": 46.29,
    "meta_clicks": 105.0,
    "meta_impr": 4785.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 105.0,
    "meta_value": 64.0
   },
   "2026-03-07": {
@@ -35159,7 +36628,10 @@
    "cogs": 0.0,
    "meta_spend": 46.44,
    "meta_clicks": 110.0,
-   "meta_impr": 4339.0
+   "meta_impr": 4339.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 102.0
   },
   "2026-03-08": {
    "orders": 5.0,
@@ -35176,6 +36648,10 @@
    "meta_spend": 172.65,
    "meta_clicks": 532.0,
    "meta_impr": 14006.0,
+   "meta_conv": 2.0,
+   "meta_ic": 6.0,
+   "meta_atc": 49.0,
+   "meta_vc": 439.0,
    "meta_value": 116.85
   },
   "2026-03-09": {
@@ -35193,6 +36669,10 @@
    "meta_spend": 52.95,
    "meta_clicks": 128.0,
    "meta_impr": 5197.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 12.0,
+   "meta_vc": 106.0,
    "meta_value": 54.4
   },
   "2026-03-10": {
@@ -35213,6 +36693,10 @@
    "meta_spend": 54.82,
    "meta_clicks": 162.0,
    "meta_impr": 4859.0,
+   "meta_conv": 4.0,
+   "meta_ic": 5.0,
+   "meta_atc": 29.0,
+   "meta_vc": 141.0,
    "meta_value": 442.95
   },
   "2026-03-11": {
@@ -35230,6 +36714,10 @@
    "meta_spend": 49.12,
    "meta_clicks": 140.0,
    "meta_impr": 4807.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 35.0,
+   "meta_vc": 118.0,
    "meta_value": 210.0
   },
   "2026-03-12": {
@@ -35247,6 +36735,10 @@
    "meta_spend": 45.47,
    "meta_clicks": 124.0,
    "meta_impr": 4701.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 105.0,
    "meta_value": 77.29
   },
   "2026-03-13": {
@@ -35263,7 +36755,10 @@
    "paypal_fees": 1.53,
    "meta_spend": 48.81,
    "meta_clicks": 184.0,
-   "meta_impr": 4967.0
+   "meta_impr": 4967.0,
+   "meta_ic": 4.0,
+   "meta_atc": 26.0,
+   "meta_vc": 179.0
   },
   "2026-03-14": {
    "orders": 2.0,
@@ -35280,6 +36775,10 @@
    "meta_spend": 43.82,
    "meta_clicks": 175.0,
    "meta_impr": 4547.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 13.0,
+   "meta_vc": 132.0,
    "meta_value": 76.5
   },
   "2026-03-15": {
@@ -35296,7 +36795,10 @@
    "sp_fees": 1.37,
    "meta_spend": 64.13,
    "meta_clicks": 227.0,
-   "meta_impr": 6838.0
+   "meta_impr": 6838.0,
+   "meta_ic": 2.0,
+   "meta_atc": 49.0,
+   "meta_vc": 207.0
   },
   "2026-03-16": {
    "orders": 2.0,
@@ -35316,6 +36818,10 @@
    "meta_spend": 48.96,
    "meta_clicks": 168.0,
    "meta_impr": 6156.0,
+   "meta_conv": 2.0,
+   "meta_ic": 6.0,
+   "meta_atc": 19.0,
+   "meta_vc": 148.0,
    "meta_value": 64.0
   },
   "2026-03-17": {
@@ -35336,6 +36842,10 @@
    "meta_spend": 53.99,
    "meta_clicks": 176.0,
    "meta_impr": 5648.0,
+   "meta_conv": 4.0,
+   "meta_ic": 7.0,
+   "meta_atc": 14.0,
+   "meta_vc": 137.0,
    "meta_value": 206.84
   },
   "2026-03-18": {
@@ -35347,7 +36857,10 @@
    "cogs": 0.0,
    "meta_spend": 48.12,
    "meta_clicks": 140.0,
-   "meta_impr": 5050.0
+   "meta_impr": 5050.0,
+   "meta_ic": 5.0,
+   "meta_atc": 25.0,
+   "meta_vc": 169.0
   },
   "2026-03-19": {
    "orders": 5.0,
@@ -35367,6 +36880,10 @@
    "meta_spend": 48.68,
    "meta_clicks": 162.0,
    "meta_impr": 5717.0,
+   "meta_conv": 3.0,
+   "meta_ic": 7.0,
+   "meta_atc": 19.0,
+   "meta_vc": 141.0,
    "meta_value": 106.4
   },
   "2026-03-20": {
@@ -35387,6 +36904,10 @@
    "meta_spend": 42.92,
    "meta_clicks": 159.0,
    "meta_impr": 5605.0,
+   "meta_conv": 3.0,
+   "meta_ic": 8.0,
+   "meta_atc": 22.0,
+   "meta_vc": 152.0,
    "meta_value": 135.2
   },
   "2026-03-21": {
@@ -35406,7 +36927,10 @@
    "paypal_fees": 2.96,
    "meta_spend": 42.78,
    "meta_clicks": 143.0,
-   "meta_impr": 5079.0
+   "meta_impr": 5079.0,
+   "meta_ic": 5.0,
+   "meta_atc": 15.0,
+   "meta_vc": 130.0
   },
   "2026-03-22": {
    "orders": 4.0,
@@ -35426,6 +36950,10 @@
    "meta_spend": 64.11,
    "meta_clicks": 279.0,
    "meta_impr": 8155.0,
+   "meta_conv": 4.0,
+   "meta_ic": 8.0,
+   "meta_atc": 35.0,
+   "meta_vc": 277.0,
    "meta_value": 340.5
   },
   "2026-03-23": {
@@ -35437,7 +36965,10 @@
    "cogs": 0.0,
    "meta_spend": 53.74,
    "meta_clicks": 205.0,
-   "meta_impr": 7102.0
+   "meta_impr": 7102.0,
+   "meta_ic": 2.0,
+   "meta_atc": 17.0,
+   "meta_vc": 164.0
   },
   "2026-03-24": {
    "orders": 2.0,
@@ -35454,6 +36985,10 @@
    "meta_spend": 48.64,
    "meta_clicks": 209.0,
    "meta_impr": 6184.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 18.0,
+   "meta_vc": 154.0,
    "meta_value": 23.0
   },
   "2026-03-25": {
@@ -35474,6 +37009,10 @@
    "meta_spend": 48.75,
    "meta_clicks": 186.0,
    "meta_impr": 6394.0,
+   "meta_conv": 3.0,
+   "meta_ic": 6.0,
+   "meta_atc": 17.0,
+   "meta_vc": 155.0,
    "meta_value": 148.87
   },
   "2026-03-26": {
@@ -35494,6 +37033,10 @@
    "meta_spend": 50.21,
    "meta_clicks": 204.0,
    "meta_impr": 5173.0,
+   "meta_conv": 3.0,
+   "meta_ic": 9.0,
+   "meta_atc": 39.0,
+   "meta_vc": 179.0,
    "meta_value": 103.0
   },
   "2026-03-27": {
@@ -35514,6 +37057,10 @@
    "meta_spend": 44.08,
    "meta_clicks": 160.0,
    "meta_impr": 4807.0,
+   "meta_conv": 3.0,
+   "meta_ic": 5.0,
+   "meta_atc": 22.0,
+   "meta_vc": 161.0,
    "meta_value": 316.22
   },
   "2026-03-28": {
@@ -35530,7 +37077,10 @@
    "sp_fees": 2.32,
    "meta_spend": 39.83,
    "meta_clicks": 136.0,
-   "meta_impr": 4065.0
+   "meta_impr": 4065.0,
+   "meta_ic": 3.0,
+   "meta_atc": 11.0,
+   "meta_vc": 119.0
   },
   "2026-03-29": {
    "orders": 2.0,
@@ -35550,6 +37100,10 @@
    "meta_spend": 61.71,
    "meta_clicks": 217.0,
    "meta_impr": 6826.0,
+   "meta_conv": 1.0,
+   "meta_ic": 8.0,
+   "meta_atc": 26.0,
+   "meta_vc": 168.0,
    "meta_value": 14.0
   },
   "2026-03-30": {
@@ -35567,6 +37121,10 @@
    "meta_spend": 51.91,
    "meta_clicks": 207.0,
    "meta_impr": 6211.0,
+   "meta_conv": 6.0,
+   "meta_ic": 8.0,
+   "meta_atc": 41.0,
+   "meta_vc": 247.0,
    "meta_value": 424.15
   },
   "2026-03-31": {
@@ -35578,7 +37136,10 @@
    "cogs": 0.0,
    "meta_spend": 51.56,
    "meta_clicks": 213.0,
-   "meta_impr": 5822.0
+   "meta_impr": 5822.0,
+   "meta_ic": 5.0,
+   "meta_atc": 33.0,
+   "meta_vc": 200.0
   },
   "2026-04-01": {
    "orders": 1.0,
@@ -35595,6 +37156,10 @@
    "meta_spend": 47.21,
    "meta_clicks": 187.0,
    "meta_impr": 6142.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 16.0,
+   "meta_vc": 170.0,
    "meta_value": 25.76
   },
   "2026-04-02": {
@@ -35606,7 +37171,9 @@
    "cogs": 0.0,
    "meta_spend": 45.81,
    "meta_clicks": 194.0,
-   "meta_impr": 5520.0
+   "meta_impr": 5520.0,
+   "meta_atc": 6.0,
+   "meta_vc": 164.0
   },
   "2026-04-03": {
    "orders": 0.0,
@@ -35617,7 +37184,10 @@
    "cogs": 0.0,
    "meta_spend": 139.13,
    "meta_clicks": 466.0,
-   "meta_impr": 12366.0
+   "meta_impr": 12366.0,
+   "meta_ic": 2.0,
+   "meta_atc": 56.0,
+   "meta_vc": 429.0
   },
   "2026-04-04": {
    "orders": 1.0,
@@ -35633,6 +37203,10 @@
    "meta_spend": 114.46,
    "meta_clicks": 370.0,
    "meta_impr": 8772.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 55.0,
+   "meta_vc": 378.0,
    "meta_value": 8.0
   },
   "2026-04-05": {
@@ -35653,6 +37227,10 @@
    "meta_spend": 56.24,
    "meta_clicks": 228.0,
    "meta_impr": 7056.0,
+   "meta_conv": 2.0,
+   "meta_ic": 8.0,
+   "meta_atc": 24.0,
+   "meta_vc": 197.0,
    "meta_value": 132.6
   },
   "2026-04-06": {
@@ -35670,6 +37248,10 @@
    "meta_spend": 55.41,
    "meta_clicks": 247.0,
    "meta_impr": 7061.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 32.0,
+   "meta_vc": 224.0,
    "meta_value": 65.0
   },
   "2026-04-07": {
@@ -35687,6 +37269,10 @@
    "meta_spend": 55.24,
    "meta_clicks": 223.0,
    "meta_impr": 6314.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 25.0,
+   "meta_vc": 257.0,
    "meta_value": 76.5
   },
   "2026-04-08": {
@@ -35707,6 +37293,10 @@
    "meta_spend": 57.58,
    "meta_clicks": 284.0,
    "meta_impr": 6564.0,
+   "meta_conv": 2.0,
+   "meta_ic": 13.0,
+   "meta_atc": 144.0,
+   "meta_vc": 636.0,
    "meta_value": 58.25
   },
   "2026-04-09": {
@@ -35727,6 +37317,10 @@
    "meta_spend": 47.13,
    "meta_clicks": 217.0,
    "meta_impr": 6082.0,
+   "meta_conv": 2.0,
+   "meta_ic": 17.0,
+   "meta_atc": 36.0,
+   "meta_vc": 328.0,
    "meta_value": 155.55
   },
   "2026-04-10": {
@@ -35744,6 +37338,10 @@
    "meta_spend": 42.37,
    "meta_clicks": 257.0,
    "meta_impr": 6904.0,
+   "meta_conv": 3.0,
+   "meta_ic": 12.0,
+   "meta_atc": 22.0,
+   "meta_vc": 414.0,
    "meta_value": 242.0
   },
   "2026-04-11": {
@@ -35764,6 +37362,10 @@
    "meta_spend": 48.15,
    "meta_clicks": 317.0,
    "meta_impr": 8717.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 28.0,
+   "meta_vc": 306.0,
    "meta_value": 372.7
   },
   "2026-04-12": {
@@ -35784,6 +37386,10 @@
    "meta_spend": 58.63,
    "meta_clicks": 332.0,
    "meta_impr": 10712.0,
+   "meta_conv": 2.0,
+   "meta_ic": 7.0,
+   "meta_atc": 35.0,
+   "meta_vc": 329.0,
    "meta_value": 96.98
   },
   "2026-04-13": {
@@ -35801,6 +37407,10 @@
    "meta_spend": 50.21,
    "meta_clicks": 395.0,
    "meta_impr": 10879.0,
+   "meta_conv": 3.0,
+   "meta_ic": 6.0,
+   "meta_atc": 49.0,
+   "meta_vc": 408.0,
    "meta_value": 482.0
   },
   "2026-04-14": {
@@ -35821,6 +37431,10 @@
    "meta_spend": 48.83,
    "meta_clicks": 312.0,
    "meta_impr": 9710.0,
+   "meta_conv": 2.0,
+   "meta_ic": 8.0,
+   "meta_atc": 30.0,
+   "meta_vc": 305.0,
    "meta_value": 107.0
   },
   "2026-04-15": {
@@ -35838,6 +37452,10 @@
    "meta_spend": 48.53,
    "meta_clicks": 241.0,
    "meta_impr": 7445.0,
+   "meta_conv": 2.0,
+   "meta_ic": 6.0,
+   "meta_atc": 16.0,
+   "meta_vc": 201.0,
    "meta_value": 148.33
   },
   "2026-04-16": {
@@ -35855,6 +37473,10 @@
    "meta_spend": 51.36,
    "meta_clicks": 209.0,
    "meta_impr": 6482.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 32.0,
+   "meta_vc": 232.0,
    "meta_value": 103.7
   },
   "2026-04-17": {
@@ -35875,6 +37497,10 @@
    "meta_spend": 47.03,
    "meta_clicks": 232.0,
    "meta_impr": 5997.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 23.0,
+   "meta_vc": 192.0,
    "meta_value": 119.7
   },
   "2026-04-18": {
@@ -35895,6 +37521,10 @@
    "meta_spend": 44.03,
    "meta_clicks": 216.0,
    "meta_impr": 5599.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 20.0,
+   "meta_vc": 241.0,
    "meta_value": 102.85
   },
   "2026-04-19": {
@@ -35912,6 +37542,10 @@
    "meta_spend": 64.72,
    "meta_clicks": 318.0,
    "meta_impr": 9046.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 14.0,
+   "meta_vc": 255.0,
    "meta_value": 198.0
   },
   "2026-04-20": {
@@ -35932,6 +37566,10 @@
    "meta_spend": 48.64,
    "meta_clicks": 252.0,
    "meta_impr": 7432.0,
+   "meta_conv": 3.0,
+   "meta_ic": 6.0,
+   "meta_atc": 32.0,
+   "meta_vc": 239.0,
    "meta_value": 326.4
   },
   "2026-04-21": {
@@ -35949,6 +37587,10 @@
    "meta_spend": 53.82,
    "meta_clicks": 222.0,
    "meta_impr": 6812.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 11.0,
+   "meta_vc": 221.0,
    "meta_value": 65.45
   },
   "2026-04-22": {
@@ -35969,6 +37611,10 @@
    "meta_spend": 51.75,
    "meta_clicks": 202.0,
    "meta_impr": 5623.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 38.0,
+   "meta_vc": 204.0,
    "meta_value": 38.95
   },
   "2026-04-23": {
@@ -35985,7 +37631,10 @@
    "sp_fees": 6.18,
    "meta_spend": 44.5,
    "meta_clicks": 206.0,
-   "meta_impr": 5856.0
+   "meta_impr": 5856.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 185.0
   },
   "2026-04-24": {
    "orders": 1.0,
@@ -36002,6 +37651,10 @@
    "meta_spend": 45.51,
    "meta_clicks": 178.0,
    "meta_impr": 6390.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 10.0,
+   "meta_vc": 133.0,
    "meta_value": 90.0
   },
   "2026-04-25": {
@@ -36019,6 +37672,10 @@
    "meta_spend": 50.21,
    "meta_clicks": 237.0,
    "meta_impr": 6809.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 42.0,
+   "meta_vc": 260.0,
    "meta_value": 277.95
   },
   "2026-04-26": {
@@ -36036,6 +37693,10 @@
    "meta_spend": 59.33,
    "meta_clicks": 293.0,
    "meta_impr": 7708.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 45.0,
+   "meta_vc": 278.0,
    "meta_value": 22.1
   },
   "2026-04-27": {
@@ -36053,6 +37714,10 @@
    "meta_spend": 48.16,
    "meta_clicks": 225.0,
    "meta_impr": 6463.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 18.0,
+   "meta_vc": 212.0,
    "meta_value": 42.0
   },
   "2026-04-28": {
@@ -36073,6 +37738,10 @@
    "meta_spend": 55.02,
    "meta_clicks": 337.0,
    "meta_impr": 6434.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 33.0,
+   "meta_vc": 266.0,
    "meta_value": 152.15
   },
   "2026-04-29": {
@@ -36091,7 +37760,10 @@
    "paypal_fees": 4.53,
    "meta_spend": 51.09,
    "meta_clicks": 253.0,
-   "meta_impr": 8046.0
+   "meta_impr": 8046.0,
+   "meta_ic": 1.0,
+   "meta_atc": 10.0,
+   "meta_vc": 213.0
   },
   "2026-04-30": {
    "orders": 1.0,
@@ -36108,6 +37780,10 @@
    "meta_spend": 50.78,
    "meta_clicks": 242.0,
    "meta_impr": 8415.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 27.0,
+   "meta_vc": 231.0,
    "meta_value": 68.0
   },
   "2026-05-01": {
@@ -36125,6 +37801,10 @@
    "meta_spend": 55.55,
    "meta_clicks": 305.0,
    "meta_impr": 7807.0,
+   "meta_conv": 4.0,
+   "meta_ic": 9.0,
+   "meta_atc": 64.0,
+   "meta_vc": 304.0,
    "meta_value": 724.2
   },
   "2026-05-02": {
@@ -36142,6 +37822,10 @@
    "meta_spend": 42.7,
    "meta_clicks": 266.0,
    "meta_impr": 7290.0,
+   "meta_conv": 3.0,
+   "meta_ic": 2.0,
+   "meta_atc": 60.0,
+   "meta_vc": 280.0,
    "meta_value": 189.4
   },
   "2026-05-03": {
@@ -36153,7 +37837,10 @@
    "cogs": 0.0,
    "meta_spend": 58.77,
    "meta_clicks": 342.0,
-   "meta_impr": 8867.0
+   "meta_impr": 8867.0,
+   "meta_ic": 4.0,
+   "meta_atc": 56.0,
+   "meta_vc": 320.0
   },
   "2026-05-04": {
    "orders": 3.0,
@@ -36170,6 +37857,10 @@
    "meta_spend": 50.23,
    "meta_clicks": 247.0,
    "meta_impr": 8442.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 63.0,
+   "meta_vc": 230.0,
    "meta_value": 1687.2
   },
   "2026-05-05": {
@@ -36187,6 +37878,10 @@
    "meta_spend": 47.85,
    "meta_clicks": 242.0,
    "meta_impr": 7633.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 38.0,
+   "meta_vc": 191.0,
    "meta_value": 38.25
   },
   "2026-05-06": {
@@ -36204,6 +37899,10 @@
    "meta_spend": 52.72,
    "meta_clicks": 232.0,
    "meta_impr": 7912.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 41.0,
+   "meta_vc": 241.0,
    "meta_value": 535.5
   },
   "2026-05-07": {
@@ -36221,6 +37920,10 @@
    "meta_spend": 46.28,
    "meta_clicks": 200.0,
    "meta_impr": 7531.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 10.0,
+   "meta_vc": 166.0,
    "meta_value": 48.0
   },
   "2026-05-08": {
@@ -36238,6 +37941,10 @@
    "meta_spend": 48.41,
    "meta_clicks": 256.0,
    "meta_impr": 7247.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 38.0,
+   "meta_vc": 251.0,
    "meta_value": 14.0
   },
   "2026-05-09": {
@@ -36255,6 +37962,10 @@
    "meta_spend": 44.96,
    "meta_clicks": 245.0,
    "meta_impr": 6515.0,
+   "meta_conv": 3.0,
+   "meta_ic": 7.0,
+   "meta_atc": 28.0,
+   "meta_vc": 220.0,
    "meta_value": 152.5
   },
   "2026-05-10": {
@@ -36272,6 +37983,10 @@
    "meta_spend": 55.31,
    "meta_clicks": 282.0,
    "meta_impr": 9415.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 9.0,
+   "meta_vc": 241.0,
    "meta_value": 102.0
   },
   "2026-05-11": {
@@ -36289,6 +38004,10 @@
    "meta_spend": 51.62,
    "meta_clicks": 203.0,
    "meta_impr": 6938.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 34.0,
+   "meta_vc": 196.0,
    "meta_value": 184.45
   },
   "2026-05-12": {
@@ -36300,7 +38019,9 @@
    "cogs": 0.0,
    "meta_spend": 43.95,
    "meta_clicks": 162.0,
-   "meta_impr": 6331.0
+   "meta_impr": 6331.0,
+   "meta_atc": 2.0,
+   "meta_vc": 128.0
   },
   "2026-05-13": {
    "orders": 7.0,
@@ -36320,6 +38041,10 @@
    "meta_spend": 130.88,
    "meta_clicks": 587.0,
    "meta_impr": 12413.0,
+   "meta_conv": 7.0,
+   "meta_ic": 12.0,
+   "meta_atc": 53.0,
+   "meta_vc": 473.0,
    "meta_value": 535.29
   },
   "2026-05-14": {
@@ -36337,6 +38062,10 @@
    "meta_spend": 166.29,
    "meta_clicks": 715.0,
    "meta_impr": 17014.0,
+   "meta_conv": 6.0,
+   "meta_ic": 15.0,
+   "meta_atc": 91.0,
+   "meta_vc": 702.0,
    "meta_value": 481.46
   },
   "2026-05-15": {
@@ -36357,6 +38086,10 @@
    "meta_spend": 51.36,
    "meta_clicks": 201.0,
    "meta_impr": 4091.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 23.0,
+   "meta_vc": 175.0,
    "meta_value": 163.56
   },
   "2026-05-16": {
@@ -36374,6 +38107,10 @@
    "meta_spend": 48.41,
    "meta_clicks": 248.0,
    "meta_impr": 6740.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 46.0,
+   "meta_vc": 259.0,
    "meta_value": 861.3
   },
   "2026-05-17": {
@@ -36385,7 +38122,10 @@
    "cogs": 0.0,
    "meta_spend": 53.17,
    "meta_clicks": 278.0,
-   "meta_impr": 6840.0
+   "meta_impr": 6840.0,
+   "meta_ic": 1.0,
+   "meta_atc": 30.0,
+   "meta_vc": 265.0
   },
   "2026-05-18": {
    "orders": 4.0,
@@ -36405,6 +38145,10 @@
    "meta_spend": 52.52,
    "meta_clicks": 291.0,
    "meta_impr": 7472.0,
+   "meta_conv": 3.0,
+   "meta_ic": 5.0,
+   "meta_atc": 30.0,
+   "meta_vc": 294.0,
    "meta_value": 176.0
   },
   "2026-05-19": {
@@ -36416,7 +38160,10 @@
    "cogs": 0.0,
    "meta_spend": 54.76,
    "meta_clicks": 293.0,
-   "meta_impr": 6775.0
+   "meta_impr": 6775.0,
+   "meta_ic": 2.0,
+   "meta_atc": 36.0,
+   "meta_vc": 288.0
   },
   "2026-05-20": {
    "orders": 4.0,
@@ -36436,6 +38183,10 @@
    "meta_spend": 50.95,
    "meta_clicks": 319.0,
    "meta_impr": 7847.0,
+   "meta_conv": 3.0,
+   "meta_ic": 13.0,
+   "meta_atc": 39.0,
+   "meta_vc": 321.0,
    "meta_value": 356.0
   },
   "2026-05-21": {
@@ -36453,6 +38204,10 @@
    "meta_spend": 46.91,
    "meta_clicks": 268.0,
    "meta_impr": 7548.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 49.0,
+   "meta_vc": 252.0,
    "meta_value": 20.0
   },
   "2026-05-22": {
@@ -36470,6 +38225,10 @@
    "meta_spend": 46.46,
    "meta_clicks": 257.0,
    "meta_impr": 7953.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 41.0,
+   "meta_vc": 230.0,
    "meta_value": 158.9
   },
   "2026-05-23": {
@@ -36486,7 +38245,10 @@
    "paypal_fees": 3.84,
    "meta_spend": 51.64,
    "meta_clicks": 331.0,
-   "meta_impr": 9371.0
+   "meta_impr": 9371.0,
+   "meta_ic": 4.0,
+   "meta_atc": 20.0,
+   "meta_vc": 329.0
   },
   "2026-05-24": {
    "orders": 2.0,
@@ -36506,6 +38268,10 @@
    "meta_spend": 59.04,
    "meta_clicks": 271.0,
    "meta_impr": 7759.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 21.0,
+   "meta_vc": 253.0,
    "meta_value": 81.6
   },
   "2026-05-25": {
@@ -36523,6 +38289,10 @@
    "meta_spend": 47.67,
    "meta_clicks": 180.0,
    "meta_impr": 6783.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 156.0,
    "meta_value": 28.9
   },
   "2026-05-26": {
@@ -36540,6 +38310,10 @@
    "meta_spend": 48.57,
    "meta_clicks": 183.0,
    "meta_impr": 6365.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 16.0,
+   "meta_vc": 166.0,
    "meta_value": 49.3
   },
   "2026-05-27": {
@@ -36560,6 +38334,10 @@
    "meta_spend": 41.2,
    "meta_clicks": 204.0,
    "meta_impr": 5165.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 14.0,
+   "meta_vc": 176.0,
    "meta_value": 67.0
   },
   "2026-05-28": {
@@ -36571,7 +38349,10 @@
    "cogs": 0.0,
    "meta_spend": 49.04,
    "meta_clicks": 154.0,
-   "meta_impr": 3936.0
+   "meta_impr": 3936.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 159.0
   },
   "2026-05-29": {
    "orders": 1.0,
@@ -36587,7 +38368,10 @@
    "sp_fees": 2.05,
    "meta_spend": 70.82,
    "meta_clicks": 228.0,
-   "meta_impr": 5793.0
+   "meta_impr": 5793.0,
+   "meta_ic": 1.0,
+   "meta_atc": 24.0,
+   "meta_vc": 205.0
   },
   "2026-05-30": {
    "orders": 1.0,
@@ -36604,6 +38388,10 @@
    "meta_spend": 57.67,
    "meta_clicks": 187.0,
    "meta_impr": 4307.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 16.0,
+   "meta_vc": 197.0,
    "meta_value": 90.0
   },
   "2026-05-31": {
@@ -36613,7 +38401,11 @@
    "discounts": 0.0,
    "refunds": 144.0,
    "cogs": -62.82,
-   "paypal_fees": 4.18
+   "paypal_fees": 4.18,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 7.0
   },
   "2026-06-01": {
    "orders": 4.0,
@@ -36633,6 +38425,10 @@
    "meta_spend": 95.72,
    "meta_clicks": 435.0,
    "meta_impr": 11895.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 41.0,
+   "meta_vc": 378.0,
    "meta_value": 78.28
   },
   "2026-06-02": {
@@ -36653,6 +38449,10 @@
    "meta_spend": 196.86,
    "meta_clicks": 999.0,
    "meta_impr": 22900.0,
+   "meta_conv": 5.0,
+   "meta_ic": 6.0,
+   "meta_atc": 68.0,
+   "meta_vc": 1001.0,
    "meta_value": 331.5
   },
   "2026-06-03": {
@@ -36670,6 +38470,10 @@
    "meta_spend": 128.31,
    "meta_clicks": 784.0,
    "meta_impr": 17908.0,
+   "meta_conv": 3.0,
+   "meta_ic": 8.0,
+   "meta_atc": 34.0,
+   "meta_vc": 660.0,
    "meta_value": 195.45
   },
   "2026-06-04": {
@@ -36687,6 +38491,10 @@
    "meta_spend": 60.29,
    "meta_clicks": 260.0,
    "meta_impr": 9432.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 19.0,
+   "meta_vc": 245.0,
    "meta_value": 49.0
   },
   "2026-06-05": {
@@ -36704,6 +38512,10 @@
    "meta_spend": 57.58,
    "meta_clicks": 240.0,
    "meta_impr": 8570.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 35.0,
+   "meta_vc": 239.0,
    "meta_value": 269.75
   },
   "2026-06-06": {
@@ -36724,6 +38536,10 @@
    "meta_spend": 52.82,
    "meta_clicks": 260.0,
    "meta_impr": 7080.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 31.0,
+   "meta_vc": 169.0,
    "meta_value": 413.75
   },
   "2026-06-07": {
@@ -36735,7 +38551,10 @@
    "cogs": 0.0,
    "meta_spend": 56.45,
    "meta_clicks": 221.0,
-   "meta_impr": 7950.0
+   "meta_impr": 7950.0,
+   "meta_ic": 4.0,
+   "meta_atc": 16.0,
+   "meta_vc": 208.0
   },
   "2026-06-08": {
    "orders": 4.0,
@@ -36755,6 +38574,10 @@
    "meta_spend": 51.69,
    "meta_clicks": 224.0,
    "meta_impr": 7381.0,
+   "meta_conv": 4.0,
+   "meta_ic": 5.0,
+   "meta_atc": 14.0,
+   "meta_vc": 188.0,
    "meta_value": 152.55
   },
   "2026-06-09": {
@@ -36772,6 +38595,10 @@
    "meta_spend": 60.38,
    "meta_clicks": 230.0,
    "meta_impr": 7876.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 22.0,
+   "meta_vc": 196.0,
    "meta_value": 339.8
   },
   "2026-06-10": {
@@ -36783,7 +38610,10 @@
    "cogs": 0.0,
    "meta_spend": 58.01,
    "meta_clicks": 239.0,
-   "meta_impr": 7928.0
+   "meta_impr": 7928.0,
+   "meta_ic": 6.0,
+   "meta_atc": 19.0,
+   "meta_vc": 235.0
   },
   "2026-06-11": {
    "orders": 2.0,
@@ -36800,6 +38630,10 @@
    "meta_spend": 58.86,
    "meta_clicks": 503.0,
    "meta_impr": 9538.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 359.0,
    "meta_value": 30.0
   },
   "2026-06-12": {
@@ -36817,6 +38651,10 @@
    "meta_spend": 49.43,
    "meta_clicks": 442.0,
    "meta_impr": 9208.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 24.0,
+   "meta_vc": 317.0,
    "meta_value": 81.0
   },
   "2026-06-13": {
@@ -36837,6 +38675,10 @@
    "meta_spend": 45.82,
    "meta_clicks": 272.0,
    "meta_impr": 5487.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 11.0,
+   "meta_vc": 191.0,
    "meta_value": 153.15
   },
   "2026-06-14": {
@@ -36857,6 +38699,10 @@
    "meta_spend": 60.98,
    "meta_clicks": 208.0,
    "meta_impr": 5839.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 14.0,
+   "meta_vc": 198.0,
    "meta_value": 91.4
   },
   "2026-06-15": {
@@ -36874,6 +38720,10 @@
    "meta_spend": 52.4,
    "meta_clicks": 210.0,
    "meta_impr": 5858.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 27.0,
+   "meta_vc": 219.0,
    "meta_value": 80.25
   },
   "2026-06-16": {
@@ -36885,7 +38735,10 @@
    "cogs": 0.0,
    "meta_spend": 48.39,
    "meta_clicks": 168.0,
-   "meta_impr": 6032.0
+   "meta_impr": 6032.0,
+   "meta_ic": 1.0,
+   "meta_atc": 10.0,
+   "meta_vc": 141.0
   },
   "2026-06-17": {
    "orders": 1.0,
@@ -36901,7 +38754,9 @@
    "paypal_fees": 1.39,
    "meta_spend": 47.75,
    "meta_clicks": 191.0,
-   "meta_impr": 7998.0
+   "meta_impr": 7998.0,
+   "meta_atc": 4.0,
+   "meta_vc": 171.0
   },
   "2026-06-18": {
    "orders": 2.0,
@@ -36918,6 +38773,10 @@
    "meta_spend": 48.56,
    "meta_clicks": 183.0,
    "meta_impr": 7075.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 15.0,
+   "meta_vc": 182.0,
    "meta_value": 96.0
   },
   "2026-06-19": {
@@ -36935,6 +38794,10 @@
    "meta_spend": 61.21,
    "meta_clicks": 258.0,
    "meta_impr": 6991.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 212.0,
    "meta_value": 159.8
   },
   "2026-06-20": {
@@ -36955,6 +38818,10 @@
    "meta_spend": 55.61,
    "meta_clicks": 238.0,
    "meta_impr": 5602.0,
+   "meta_conv": 2.0,
+   "meta_ic": 6.0,
+   "meta_atc": 23.0,
+   "meta_vc": 209.0,
    "meta_value": 28.0
   },
   "2026-06-21": {
@@ -36975,6 +38842,10 @@
    "meta_spend": 61.08,
    "meta_clicks": 266.0,
    "meta_impr": 9342.0,
+   "meta_conv": 5.0,
+   "meta_ic": 10.0,
+   "meta_atc": 42.0,
+   "meta_vc": 238.0,
    "meta_value": 330.1
   },
   "2026-06-22": {
@@ -36995,6 +38866,10 @@
    "meta_spend": 61.86,
    "meta_clicks": 459.0,
    "meta_impr": 12612.0,
+   "meta_conv": 3.0,
+   "meta_ic": 8.0,
+   "meta_atc": 52.0,
+   "meta_vc": 326.0,
    "meta_value": 91.6
   },
   "2026-06-23": {
@@ -37011,7 +38886,10 @@
    "sp_fees": 1.22,
    "meta_spend": 51.19,
    "meta_clicks": 267.0,
-   "meta_impr": 8265.0
+   "meta_impr": 8265.0,
+   "meta_ic": 2.0,
+   "meta_atc": 52.0,
+   "meta_vc": 188.0
   },
   "2026-06-24": {
    "orders": 2.0,
@@ -37028,6 +38906,10 @@
    "meta_spend": 45.4,
    "meta_clicks": 221.0,
    "meta_impr": 7907.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 41.0,
+   "meta_vc": 170.0,
    "meta_value": 40.8
   },
   "2026-06-25": {
@@ -37039,7 +38921,9 @@
    "cogs": 0.0,
    "meta_spend": 44.51,
    "meta_clicks": 233.0,
-   "meta_impr": 7946.0
+   "meta_impr": 7946.0,
+   "meta_atc": 2.0,
+   "meta_vc": 159.0
   },
   "2026-06-26": {
    "orders": 1.0,
@@ -37055,7 +38939,10 @@
    "sp_fees": 1.22,
    "meta_spend": 43.93,
    "meta_clicks": 231.0,
-   "meta_impr": 7588.0
+   "meta_impr": 7588.0,
+   "meta_ic": 2.0,
+   "meta_atc": 19.0,
+   "meta_vc": 153.0
   },
   "2026-06-27": {
    "orders": 1.0,
@@ -37072,6 +38959,10 @@
    "meta_spend": 42.05,
    "meta_clicks": 187.0,
    "meta_impr": 5994.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 37.0,
+   "meta_vc": 141.0,
    "meta_value": 113.05
   },
   "2026-06-28": {
@@ -37083,7 +38974,8 @@
    "cogs": 0.0,
    "meta_spend": 2.86,
    "meta_clicks": 13.0,
-   "meta_impr": 516.0
+   "meta_impr": 516.0,
+   "meta_vc": 16.0
   },
   "2026-06-29": {
    "orders": 1.0,
@@ -37109,7 +39001,11 @@
    "repeat_orders": 0.0,
    "shopify_payments_amount": 34.0,
    "shopify_payments_orders": 1.0,
-   "sp_fees": 1.01
+   "sp_fees": 1.01,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 3.0
   },
   "2026-07-01": {
    "orders": 7.0,
@@ -37129,6 +39025,10 @@
    "meta_spend": 142.93,
    "meta_clicks": 720.0,
    "meta_impr": 12962.0,
+   "meta_conv": 6.0,
+   "meta_ic": 11.0,
+   "meta_atc": 69.0,
+   "meta_vc": 559.0,
    "meta_value": 471.89
   },
   "2026-07-02": {
@@ -37149,6 +39049,10 @@
    "meta_spend": 212.71,
    "meta_clicks": 968.0,
    "meta_impr": 22630.0,
+   "meta_conv": 8.0,
+   "meta_ic": 18.0,
+   "meta_atc": 82.0,
+   "meta_vc": 846.0,
    "meta_value": 446.07
   },
   "2026-07-03": {
@@ -37166,6 +39070,10 @@
    "meta_spend": 75.05,
    "meta_clicks": 406.0,
    "meta_impr": 11199.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 23.0,
+   "meta_vc": 319.0,
    "meta_value": 241.4
   },
   "2026-07-04": {
@@ -37186,6 +39094,10 @@
    "meta_spend": 76.72,
    "meta_clicks": 454.0,
    "meta_impr": 12299.0,
+   "meta_conv": 3.0,
+   "meta_ic": 7.0,
+   "meta_atc": 37.0,
+   "meta_vc": 308.0,
    "meta_value": 112.9
   },
   "2026-07-05": {
@@ -37206,6 +39118,10 @@
    "meta_spend": 52.27,
    "meta_clicks": 280.0,
    "meta_impr": 9166.0,
+   "meta_conv": 4.0,
+   "meta_ic": 6.0,
+   "meta_atc": 38.0,
+   "meta_vc": 228.0,
    "meta_value": 104.7
   },
   "2026-07-06": {
@@ -37222,7 +39138,10 @@
    "sp_fees": 11.75,
    "meta_spend": 42.6,
    "meta_clicks": 240.0,
-   "meta_impr": 8124.0
+   "meta_impr": 8124.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 145.0
   },
   "2026-07-07": {
    "orders": 2.0,
@@ -37239,6 +39158,10 @@
    "meta_spend": 49.3,
    "meta_clicks": 251.0,
    "meta_impr": 8071.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 18.0,
+   "meta_vc": 131.0,
    "meta_value": 21.25
   },
   "2026-07-08": {
@@ -37256,6 +39179,10 @@
    "meta_spend": 41.94,
    "meta_clicks": 176.0,
    "meta_impr": 5893.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 77.0,
    "meta_value": 64.0
   },
   "2026-07-09": {
@@ -37276,6 +39203,10 @@
    "meta_spend": 42.93,
    "meta_clicks": 200.0,
    "meta_impr": 5742.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 131.0,
    "meta_value": 70.9
   },
   "2026-07-10": {
@@ -37293,6 +39224,10 @@
    "meta_spend": 43.82,
    "meta_clicks": 207.0,
    "meta_impr": 5256.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 10.0,
+   "meta_vc": 97.0,
    "meta_value": 54.4
   },
   "2026-07-11": {
@@ -37310,6 +39245,10 @@
    "meta_spend": 41.19,
    "meta_clicks": 189.0,
    "meta_impr": 5030.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 29.0,
+   "meta_vc": 141.0,
    "meta_value": 42.0
   },
   "2026-07-12": {
@@ -37330,6 +39269,10 @@
    "meta_spend": 57.18,
    "meta_clicks": 240.0,
    "meta_impr": 6773.0,
+   "meta_conv": 3.0,
+   "meta_ic": 6.0,
+   "meta_atc": 46.0,
+   "meta_vc": 152.0,
    "meta_value": 352.0
   },
   "2026-07-13": {
@@ -37347,6 +39290,10 @@
    "meta_spend": 44.8,
    "meta_clicks": 180.0,
    "meta_impr": 5341.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 31.0,
+   "meta_vc": 133.0,
    "meta_value": 20.4
   },
   "2026-07-14": {
@@ -37367,6 +39314,10 @@
    "meta_spend": 44.69,
    "meta_clicks": 201.0,
    "meta_impr": 5771.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 13.0,
+   "meta_vc": 100.0,
    "meta_value": 173.0
   },
   "2026-07-15": {
@@ -37387,6 +39338,10 @@
    "meta_spend": 39.57,
    "meta_clicks": 180.0,
    "meta_impr": 6351.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 18.0,
+   "meta_vc": 105.0,
    "meta_value": 84.7
   },
   "2026-07-16": {
@@ -37407,6 +39362,10 @@
    "meta_spend": 38.26,
    "meta_clicks": 173.0,
    "meta_impr": 5836.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 11.0,
+   "meta_vc": 96.0,
    "meta_value": 75.2
   },
   "2026-07-17": {
@@ -37418,7 +39377,9 @@
    "cogs": 0.0,
    "meta_spend": 39.98,
    "meta_clicks": 174.0,
-   "meta_impr": 4694.0
+   "meta_impr": 4694.0,
+   "meta_atc": 12.0,
+   "meta_vc": 98.0
   },
   "2026-07-18": {
    "orders": 3.0,
@@ -37438,6 +39399,10 @@
    "meta_spend": 34.32,
    "meta_clicks": 135.0,
    "meta_impr": 3999.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 19.0,
+   "meta_vc": 88.0,
    "meta_value": 226.2
   },
   "2026-07-19": {
@@ -37455,6 +39420,10 @@
    "meta_spend": 65.16,
    "meta_clicks": 315.0,
    "meta_impr": 8784.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 34.0,
+   "meta_vc": 154.0,
    "meta_value": 143.6
   },
   "2026-07-20": {
@@ -37472,6 +39441,10 @@
    "meta_spend": 27.4,
    "meta_clicks": 108.0,
    "meta_impr": 2758.0,
+   "meta_conv": 1.0,
+   "meta_ic": 5.0,
+   "meta_atc": 30.0,
+   "meta_vc": 94.0,
    "meta_value": 99.0
   },
   "2026-07-21": {
@@ -37489,6 +39462,10 @@
    "meta_spend": 15.61,
    "meta_clicks": 91.0,
    "meta_impr": 2570.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 5.0,
+   "meta_vc": 62.0,
    "meta_value": 158.75
   },
   "2026-07-22": {
@@ -37506,6 +39483,10 @@
    "meta_spend": 40.54,
    "meta_clicks": 170.0,
    "meta_impr": 5828.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 106.0,
    "meta_value": 99.0
   },
   "2026-07-23": {
@@ -37523,6 +39504,10 @@
    "meta_spend": 42.89,
    "meta_clicks": 203.0,
    "meta_impr": 6114.0,
+   "meta_conv": 3.0,
+   "meta_ic": 6.0,
+   "meta_atc": 40.0,
+   "meta_vc": 143.0,
    "meta_value": 198.4
   },
   "2026-07-24": {
@@ -37543,6 +39528,10 @@
    "meta_spend": 46.67,
    "meta_clicks": 227.0,
    "meta_impr": 6627.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 23.0,
+   "meta_vc": 146.0,
    "meta_value": 43.2
   },
   "2026-07-25": {
@@ -37560,6 +39549,10 @@
    "meta_spend": 41.12,
    "meta_clicks": 163.0,
    "meta_impr": 5792.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 9.0,
+   "meta_vc": 110.0,
    "meta_value": 45.9
   },
   "2026-07-26": {
@@ -37576,7 +39569,10 @@
    "sp_fees": 1.62,
    "meta_spend": 49.15,
    "meta_clicks": 254.0,
-   "meta_impr": 7867.0
+   "meta_impr": 7867.0,
+   "meta_ic": 3.0,
+   "meta_atc": 20.0,
+   "meta_vc": 159.0
   },
   "2026-07-27": {
    "orders": 2.0,
@@ -37593,6 +39589,10 @@
    "meta_spend": 37.37,
    "meta_clicks": 152.0,
    "meta_impr": 5767.0,
+   "meta_conv": 2.0,
+   "meta_ic": 2.0,
+   "meta_atc": 4.0,
+   "meta_vc": 95.0,
    "meta_value": 62.0
   },
   "2026-07-28": {
@@ -37610,6 +39610,10 @@
    "meta_spend": 39.87,
    "meta_clicks": 183.0,
    "meta_impr": 6699.0,
+   "meta_conv": 4.0,
+   "meta_ic": 5.0,
+   "meta_atc": 21.0,
+   "meta_vc": 115.0,
    "meta_value": 196.2
   },
   "2026-07-29": {
@@ -37627,6 +39631,10 @@
    "meta_spend": 37.9,
    "meta_clicks": 155.0,
    "meta_impr": 5513.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 38.0,
+   "meta_vc": 106.0,
    "meta_value": 90.0
   },
   "2026-07-30": {
@@ -37644,6 +39652,10 @@
    "meta_spend": 41.2,
    "meta_clicks": 190.0,
    "meta_impr": 6262.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 22.0,
+   "meta_vc": 131.0,
    "meta_value": 42.0
   },
   "2026-07-31": {
@@ -37661,6 +39673,10 @@
    "meta_spend": 39.98,
    "meta_clicks": 199.0,
    "meta_impr": 5871.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 14.0,
+   "meta_vc": 100.0,
    "meta_value": 37.8
   },
   "2026-08-01": {
@@ -37681,6 +39697,10 @@
    "meta_spend": 216.96,
    "meta_clicks": 1383.0,
    "meta_impr": 30057.0,
+   "meta_conv": 7.0,
+   "meta_ic": 20.0,
+   "meta_atc": 97.0,
+   "meta_vc": 1173.0,
    "meta_value": 303.42
   },
   "2026-08-02": {
@@ -37698,6 +39718,10 @@
    "meta_spend": 164.74,
    "meta_clicks": 1074.0,
    "meta_impr": 20829.0,
+   "meta_conv": 8.0,
+   "meta_ic": 19.0,
+   "meta_atc": 163.0,
+   "meta_vc": 1038.0,
    "meta_value": 887.77
   },
   "2026-08-03": {
@@ -37718,6 +39742,10 @@
    "meta_spend": 27.51,
    "meta_clicks": 192.0,
    "meta_impr": 6859.0,
+   "meta_conv": 3.0,
+   "meta_ic": 3.0,
+   "meta_atc": 33.0,
+   "meta_vc": 183.0,
    "meta_value": 152.2
   },
   "2026-08-04": {
@@ -37735,6 +39763,10 @@
    "meta_spend": 20.21,
    "meta_clicks": 165.0,
    "meta_impr": 5661.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 158.0,
    "meta_value": 48.0
   },
   "2026-08-05": {
@@ -37752,6 +39784,10 @@
    "meta_spend": 23.76,
    "meta_clicks": 123.0,
    "meta_impr": 5276.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 6.0,
+   "meta_vc": 109.0,
    "meta_value": 48.0
   },
   "2026-08-06": {
@@ -37769,6 +39805,10 @@
    "meta_spend": 22.12,
    "meta_clicks": 137.0,
    "meta_impr": 4550.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 17.0,
+   "meta_vc": 91.0,
    "meta_value": 161.0
   },
   "2026-08-07": {
@@ -37785,7 +39825,10 @@
    "paypal_fees": 0.79,
    "meta_spend": 21.67,
    "meta_clicks": 108.0,
-   "meta_impr": 4266.0
+   "meta_impr": 4266.0,
+   "meta_ic": 2.0,
+   "meta_atc": 7.0,
+   "meta_vc": 62.0
   },
   "2026-08-08": {
    "orders": 1.0,
@@ -37802,6 +39845,10 @@
    "meta_spend": 17.79,
    "meta_clicks": 102.0,
    "meta_impr": 3291.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 22.0,
+   "meta_vc": 78.0,
    "meta_value": 60.3
   },
   "2026-08-09": {
@@ -37813,7 +39860,10 @@
    "cogs": 0.0,
    "meta_spend": 26.38,
    "meta_clicks": 186.0,
-   "meta_impr": 6514.0
+   "meta_impr": 6514.0,
+   "meta_ic": 1.0,
+   "meta_atc": 15.0,
+   "meta_vc": 133.0
   },
   "2026-08-10": {
    "orders": 1.0,
@@ -37829,7 +39879,10 @@
    "sp_fees": 2.17,
    "meta_spend": 20.66,
    "meta_clicks": 102.0,
-   "meta_impr": 4014.0
+   "meta_impr": 4014.0,
+   "meta_ic": 6.0,
+   "meta_atc": 3.0,
+   "meta_vc": 67.0
   },
   "2026-08-11": {
    "orders": 2.0,
@@ -37849,6 +39902,10 @@
    "meta_spend": 19.93,
    "meta_clicks": 95.0,
    "meta_impr": 3574.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 21.0,
+   "meta_vc": 90.0,
    "meta_value": 277.0
   },
   "2026-08-12": {
@@ -37866,6 +39923,10 @@
    "meta_spend": 21.72,
    "meta_clicks": 94.0,
    "meta_impr": 4280.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 15.0,
+   "meta_vc": 63.0,
    "meta_value": 28.0
   },
   "2026-08-13": {
@@ -37886,6 +39947,10 @@
    "meta_spend": 19.38,
    "meta_clicks": 82.0,
    "meta_impr": 3927.0,
+   "meta_conv": 3.0,
+   "meta_ic": 3.0,
+   "meta_atc": 10.0,
+   "meta_vc": 56.0,
    "meta_value": 227.4
   },
   "2026-08-14": {
@@ -37906,6 +39971,10 @@
    "meta_spend": 19.84,
    "meta_clicks": 129.0,
    "meta_impr": 4713.0,
+   "meta_conv": 3.0,
+   "meta_ic": 2.0,
+   "meta_atc": 10.0,
+   "meta_vc": 81.0,
    "meta_value": 178.41
   },
   "2026-08-15": {
@@ -37917,7 +39986,10 @@
    "cogs": 0.0,
    "meta_spend": 18.93,
    "meta_clicks": 76.0,
-   "meta_impr": 3013.0
+   "meta_impr": 3013.0,
+   "meta_ic": 1.0,
+   "meta_atc": 7.0,
+   "meta_vc": 50.0
   },
   "2026-08-16": {
    "orders": 5.0,
@@ -37933,7 +40005,10 @@
    "sp_fees": 1.58,
    "meta_spend": 21.77,
    "meta_clicks": 148.0,
-   "meta_impr": 5489.0
+   "meta_impr": 5489.0,
+   "meta_ic": 1.0,
+   "meta_atc": 7.0,
+   "meta_vc": 107.0
   },
   "2026-08-17": {
    "orders": 4.0,
@@ -37949,7 +40024,9 @@
    "sp_fees": 5.83,
    "meta_spend": 18.6,
    "meta_clicks": 104.0,
-   "meta_impr": 3835.0
+   "meta_impr": 3835.0,
+   "meta_atc": 9.0,
+   "meta_vc": 69.0
   },
   "2026-08-18": {
    "orders": 1.0,
@@ -37965,7 +40042,9 @@
    "sp_fees": 0.64,
    "meta_spend": 19.7,
    "meta_clicks": 107.0,
-   "meta_impr": 3746.0
+   "meta_impr": 3746.0,
+   "meta_atc": 15.0,
+   "meta_vc": 99.0
   },
   "2026-08-19": {
    "orders": 1.0,
@@ -37982,6 +40061,10 @@
    "meta_spend": 24.37,
    "meta_clicks": 103.0,
    "meta_impr": 4239.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 11.0,
+   "meta_vc": 96.0,
    "meta_value": 54.0
   },
   "2026-08-20": {
@@ -37993,7 +40076,10 @@
    "cogs": 0.0,
    "meta_spend": 21.13,
    "meta_clicks": 166.0,
-   "meta_impr": 3342.0
+   "meta_impr": 3342.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 132.0
   },
   "2026-08-21": {
    "orders": 1.0,
@@ -38010,6 +40096,10 @@
    "meta_spend": 33.78,
    "meta_clicks": 257.0,
    "meta_impr": 5915.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 33.0,
+   "meta_vc": 280.0,
    "meta_value": 90.0
   },
   "2026-08-22": {
@@ -38027,6 +40117,10 @@
    "meta_spend": 28.13,
    "meta_clicks": 344.0,
    "meta_impr": 5630.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 49.0,
+   "meta_vc": 309.0,
    "meta_value": 115.2
   },
   "2026-08-23": {
@@ -38043,7 +40137,10 @@
    "sp_fees": 1.53,
    "meta_spend": 26.11,
    "meta_clicks": 267.0,
-   "meta_impr": 5287.0
+   "meta_impr": 5287.0,
+   "meta_ic": 3.0,
+   "meta_atc": 26.0,
+   "meta_vc": 246.0
   },
   "2026-08-24": {
    "orders": 1.0,
@@ -38060,6 +40157,10 @@
    "meta_spend": 9.01,
    "meta_clicks": 90.0,
    "meta_impr": 1961.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 18.0,
+   "meta_vc": 99.0,
    "meta_value": 187.0
   },
   "2026-08-25": {
@@ -38071,7 +40172,10 @@
    "cogs": 0.0,
    "meta_spend": 15.81,
    "meta_clicks": 170.0,
-   "meta_impr": 4577.0
+   "meta_impr": 4577.0,
+   "meta_ic": 2.0,
+   "meta_atc": 27.0,
+   "meta_vc": 148.0
   },
   "2026-08-26": {
    "orders": 4.0,
@@ -38090,7 +40194,10 @@
    "paypal_fees": 2.24,
    "meta_spend": 19.95,
    "meta_clicks": 220.0,
-   "meta_impr": 6003.0
+   "meta_impr": 6003.0,
+   "meta_ic": 1.0,
+   "meta_atc": 23.0,
+   "meta_vc": 198.0
   },
   "2026-08-27": {
    "orders": 2.0,
@@ -38109,7 +40216,10 @@
    "paypal_fees": 1.86,
    "meta_spend": 23.4,
    "meta_clicks": 210.0,
-   "meta_impr": 5308.0
+   "meta_impr": 5308.0,
+   "meta_ic": 2.0,
+   "meta_atc": 8.0,
+   "meta_vc": 214.0
   },
   "2026-08-28": {
    "orders": 2.0,
@@ -38126,6 +40236,10 @@
    "meta_spend": 23.27,
    "meta_clicks": 162.0,
    "meta_impr": 5083.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 33.0,
+   "meta_vc": 177.0,
    "meta_value": 586.15
   },
   "2026-08-29": {
@@ -38137,7 +40251,9 @@
    "cogs": 0.0,
    "meta_spend": 22.39,
    "meta_clicks": 345.0,
-   "meta_impr": 7102.0
+   "meta_impr": 7102.0,
+   "meta_atc": 10.0,
+   "meta_vc": 262.0
   },
   "2026-08-30": {
    "orders": 1.0,
@@ -38153,7 +40269,10 @@
    "paypal_fees": 1.08,
    "meta_spend": 17.53,
    "meta_clicks": 174.0,
-   "meta_impr": 4110.0
+   "meta_impr": 4110.0,
+   "meta_ic": 3.0,
+   "meta_atc": 24.0,
+   "meta_vc": 147.0
   },
   "2026-08-31": {
    "orders": 1.0,
@@ -38170,6 +40289,10 @@
    "meta_spend": 20.32,
    "meta_clicks": 156.0,
    "meta_impr": 5052.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 20.0,
+   "meta_vc": 159.0,
    "meta_value": 30.6
   },
   "2026-09-01": {
@@ -38187,6 +40310,10 @@
    "meta_spend": 55.02,
    "meta_clicks": 374.0,
    "meta_impr": 9070.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 32.0,
+   "meta_vc": 306.0,
    "meta_value": 27.0
   },
   "2026-09-02": {
@@ -38207,6 +40334,10 @@
    "meta_spend": 99.79,
    "meta_clicks": 583.0,
    "meta_impr": 15208.0,
+   "meta_conv": 5.0,
+   "meta_ic": 12.0,
+   "meta_atc": 42.0,
+   "meta_vc": 468.0,
    "meta_value": 337.2
   },
   "2026-09-03": {
@@ -38224,6 +40355,10 @@
    "meta_spend": 63.37,
    "meta_clicks": 298.0,
    "meta_impr": 8761.0,
+   "meta_conv": 3.0,
+   "meta_ic": 8.0,
+   "meta_atc": 36.0,
+   "meta_vc": 232.0,
    "meta_value": 90.24
   },
   "2026-09-04": {
@@ -38240,7 +40375,9 @@
    "sp_fees": 4.22,
    "meta_spend": 29.33,
    "meta_clicks": 148.0,
-   "meta_impr": 4965.0
+   "meta_impr": 4965.0,
+   "meta_atc": 8.0,
+   "meta_vc": 102.0
   },
   "2026-09-05": {
    "orders": 2.0,
@@ -38257,6 +40394,10 @@
    "meta_spend": 29.81,
    "meta_clicks": 162.0,
    "meta_impr": 4097.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 12.0,
+   "meta_vc": 97.0,
    "meta_value": 52.0
   },
   "2026-09-06": {
@@ -38268,7 +40409,10 @@
    "cogs": 0.0,
    "meta_spend": 35.13,
    "meta_clicks": 156.0,
-   "meta_impr": 5263.0
+   "meta_impr": 5263.0,
+   "meta_ic": 4.0,
+   "meta_atc": 13.0,
+   "meta_vc": 148.0
   },
   "2026-09-07": {
    "orders": 2.0,
@@ -38285,6 +40429,10 @@
    "meta_spend": 71.08,
    "meta_clicks": 377.0,
    "meta_impr": 12215.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 28.0,
+   "meta_vc": 285.0,
    "meta_value": 14.0
   },
   "2026-09-08": {
@@ -38305,6 +40453,10 @@
    "meta_spend": 91.41,
    "meta_clicks": 532.0,
    "meta_impr": 13078.0,
+   "meta_conv": 1.0,
+   "meta_ic": 6.0,
+   "meta_atc": 33.0,
+   "meta_vc": 446.0,
    "meta_value": 72.0
   },
   "2026-09-09": {
@@ -38325,6 +40477,10 @@
    "meta_spend": 73.29,
    "meta_clicks": 361.0,
    "meta_impr": 9812.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 15.0,
+   "meta_vc": 298.0,
    "meta_value": 67.5
   },
   "2026-09-10": {
@@ -38336,7 +40492,9 @@
    "cogs": 0.0,
    "meta_spend": 62.05,
    "meta_clicks": 193.0,
-   "meta_impr": 5778.0
+   "meta_impr": 5778.0,
+   "meta_atc": 6.0,
+   "meta_vc": 182.0
   },
   "2026-09-11": {
    "orders": 1.0,
@@ -38353,6 +40511,10 @@
    "meta_spend": 25.46,
    "meta_clicks": 96.0,
    "meta_impr": 2383.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 101.0,
    "meta_value": 100.8
   },
   "2026-09-12": {
@@ -38364,7 +40526,9 @@
    "cogs": 0.0,
    "meta_spend": 21.14,
    "meta_clicks": 74.0,
-   "meta_impr": 1417.0
+   "meta_impr": 1417.0,
+   "meta_atc": 2.0,
+   "meta_vc": 69.0
   },
   "2026-09-13": {
    "orders": 1.0,
@@ -38380,7 +40544,8 @@
    "sp_fees": 1.36,
    "meta_spend": 3.83,
    "meta_clicks": 6.0,
-   "meta_impr": 142.0
+   "meta_impr": 142.0,
+   "meta_vc": 4.0
   },
   "2026-09-14": {
    "orders": 2.0,
@@ -38397,6 +40562,13 @@
    "shopify_payments_orders": 1.0,
    "sp_fees": 6.48,
    "paypal_fees": 2.79,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 1.0,
    "meta_value": 84.0
   },
   "2026-09-15": {
@@ -38405,7 +40577,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2026-09-16": {
    "orders": 1.0,
@@ -38418,7 +40594,11 @@
    "repeat_orders": 0.0,
    "shopify_payments_amount": 14.4,
    "shopify_payments_orders": 1.0,
-   "sp_fees": 0.6
+   "sp_fees": 0.6,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2026-09-17": {
    "orders": 0.0,
@@ -38426,7 +40606,11 @@
    "shipping_charged": 0.0,
    "discounts": 0.0,
    "refunds": 0.0,
-   "cogs": 0.0
+   "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0
   },
   "2026-09-18": {
    "orders": 0.0,
@@ -38560,6 +40744,10 @@
    "meta_spend": 153.37,
    "meta_clicks": 550.0,
    "meta_impr": 16170.0,
+   "meta_conv": 2.0,
+   "meta_ic": 10.0,
+   "meta_atc": 45.0,
+   "meta_vc": 335.0,
    "meta_value": 117.9
   },
   "2026-10-02": {
@@ -38580,6 +40768,10 @@
    "meta_spend": 176.23,
    "meta_clicks": 700.0,
    "meta_impr": 19951.0,
+   "meta_conv": 4.0,
+   "meta_ic": 9.0,
+   "meta_atc": 71.0,
+   "meta_vc": 491.0,
    "meta_value": 180.2
   },
   "2026-10-03": {
@@ -38600,6 +40792,10 @@
    "meta_spend": 58.79,
    "meta_clicks": 281.0,
    "meta_impr": 6885.0,
+   "meta_conv": 4.0,
+   "meta_ic": 8.0,
+   "meta_atc": 30.0,
+   "meta_vc": 331.0,
    "meta_value": 470.0
   },
   "2026-10-04": {
@@ -38617,6 +40813,10 @@
    "meta_spend": 85.16,
    "meta_clicks": 614.0,
    "meta_impr": 9982.0,
+   "meta_conv": 2.0,
+   "meta_ic": 5.0,
+   "meta_atc": 69.0,
+   "meta_vc": 561.0,
    "meta_value": 300.0
   },
   "2026-10-05": {
@@ -38628,7 +40828,10 @@
    "cogs": 0.0,
    "meta_spend": 38.97,
    "meta_clicks": 357.0,
-   "meta_impr": 6528.0
+   "meta_impr": 6528.0,
+   "meta_ic": 2.0,
+   "meta_atc": 15.0,
+   "meta_vc": 287.0
   },
   "2026-10-06": {
    "orders": 4.0,
@@ -38648,6 +40851,10 @@
    "meta_spend": 33.89,
    "meta_clicks": 291.0,
    "meta_impr": 5884.0,
+   "meta_conv": 3.0,
+   "meta_ic": 6.0,
+   "meta_atc": 28.0,
+   "meta_vc": 259.0,
    "meta_value": 174.0,
    "google_spend": 21.55,
    "google_clicks": 19.0,
@@ -38665,6 +40872,8 @@
    "meta_spend": 19.27,
    "meta_clicks": 179.0,
    "meta_impr": 4917.0,
+   "meta_atc": 20.0,
+   "meta_vc": 180.0,
    "google_spend": 21.83,
    "google_clicks": 31.0,
    "google_conv": 0.0,
@@ -38689,6 +40898,9 @@
    "meta_spend": 18.26,
    "meta_clicks": 157.0,
    "meta_impr": 4377.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 153.0,
    "google_spend": 20.14,
    "google_clicks": 32.0,
    "google_conv": 0.0,
@@ -38710,6 +40922,9 @@
    "meta_spend": 19.07,
    "meta_clicks": 143.0,
    "meta_impr": 4230.0,
+   "meta_ic": 3.0,
+   "meta_atc": 13.0,
+   "meta_vc": 136.0,
    "google_spend": 19.75,
    "google_clicks": 43.0,
    "google_conv": 4.0,
@@ -38731,6 +40946,9 @@
    "meta_spend": 21.99,
    "meta_clicks": 175.0,
    "meta_impr": 4711.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 137.0,
    "google_spend": 21.15,
    "google_clicks": 33.0,
    "google_conv": 2.0,
@@ -38755,6 +40973,10 @@
    "meta_spend": 22.1,
    "meta_clicks": 226.0,
    "meta_impr": 5278.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 7.0,
+   "meta_vc": 182.0,
    "meta_value": 137.0,
    "google_spend": 22.44,
    "google_clicks": 42.0,
@@ -38778,6 +41000,9 @@
    "meta_spend": 22.18,
    "meta_clicks": 196.0,
    "meta_impr": 4115.0,
+   "meta_ic": 1.0,
+   "meta_atc": 11.0,
+   "meta_vc": 154.0,
    "google_spend": 18.64,
    "google_clicks": 32.0,
    "google_conv": 1.0,
@@ -38796,6 +41021,10 @@
    "shopify_payments_amount": 10.8,
    "shopify_payments_orders": 1.0,
    "sp_fees": 0.51,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 8.0,
    "google_spend": 19.82,
    "google_clicks": 36.0,
    "google_conv": 1.0,
@@ -38832,6 +41061,10 @@
    "shopify_payments_amount": 133.58,
    "shopify_payments_orders": 1.0,
    "sp_fees": 7.2,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 3.0,
    "google_spend": 20.02,
    "google_clicks": 49.0,
    "google_conv": 1.0,
@@ -38850,6 +41083,10 @@
    "shopify_payments_amount": 53.9,
    "shopify_payments_orders": 1.0,
    "sp_fees": 1.43,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0,
    "google_spend": 19.14,
    "google_clicks": 34.0,
    "google_conv": 1.0,
@@ -38868,6 +41105,10 @@
    "paypal_amount": 20.3,
    "paypal_orders": 1.0,
    "paypal_fees": 0.94,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 1.0,
    "google_spend": 23.0,
    "google_clicks": 39.0,
    "google_conv": 2.0,
@@ -39132,6 +41373,9 @@
    "meta_spend": 6.99,
    "meta_clicks": 31.0,
    "meta_impr": 643.0,
+   "meta_conv": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 35.0,
    "meta_value": 80.9,
    "google_spend": 22.48,
    "google_clicks": 57.0,
@@ -39157,6 +41401,10 @@
    "meta_spend": 11.3,
    "meta_clicks": 54.0,
    "meta_impr": 1253.0,
+   "meta_conv": 3.0,
+   "meta_ic": 4.0,
+   "meta_atc": 10.0,
+   "meta_vc": 60.0,
    "meta_value": 115.7,
    "google_spend": 19.18,
    "google_clicks": 42.0,
@@ -39179,6 +41427,10 @@
    "meta_spend": 8.9,
    "meta_clicks": 34.0,
    "meta_impr": 1353.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 9.0,
+   "meta_vc": 36.0,
    "meta_value": 13.1,
    "google_spend": 14.7,
    "google_clicks": 34.0,
@@ -39201,6 +41453,10 @@
    "meta_spend": 10.67,
    "meta_clicks": 76.0,
    "meta_impr": 1759.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 5.0,
+   "meta_vc": 53.0,
    "meta_value": 35.9,
    "google_spend": 15.74,
    "google_clicks": 35.0,
@@ -39223,6 +41479,10 @@
    "meta_spend": 11.12,
    "meta_clicks": 99.0,
    "meta_impr": 1699.0,
+   "meta_conv": 3.0,
+   "meta_ic": 3.0,
+   "meta_atc": 8.0,
+   "meta_vc": 93.0,
    "meta_value": 279.3,
    "google_spend": 13.25,
    "google_clicks": 46.0,
@@ -39240,6 +41500,8 @@
    "meta_spend": 14.44,
    "meta_clicks": 77.0,
    "meta_impr": 2270.0,
+   "meta_atc": 7.0,
+   "meta_vc": 70.0,
    "google_spend": 16.93,
    "google_clicks": 48.0,
    "google_conv": 0.0,
@@ -39256,6 +41518,9 @@
    "meta_spend": 15.56,
    "meta_clicks": 66.0,
    "meta_impr": 2300.0,
+   "meta_ic": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 78.0,
    "google_spend": 29.5,
    "google_clicks": 75.0,
    "google_conv": 1.6667,
@@ -39277,6 +41542,8 @@
    "meta_spend": 18.57,
    "meta_clicks": 102.0,
    "meta_impr": 2625.0,
+   "meta_atc": 4.0,
+   "meta_vc": 87.0,
    "google_spend": 22.07,
    "google_clicks": 65.0,
    "google_conv": 2.3333,
@@ -39298,6 +41565,8 @@
    "meta_spend": 15.25,
    "meta_clicks": 80.0,
    "meta_impr": 2346.0,
+   "meta_atc": 2.0,
+   "meta_vc": 107.0,
    "google_spend": 19.67,
    "google_clicks": 49.0,
    "google_conv": 3.0,
@@ -39319,6 +41588,8 @@
    "meta_spend": 17.2,
    "meta_clicks": 76.0,
    "meta_impr": 2730.0,
+   "meta_atc": 2.0,
+   "meta_vc": 61.0,
    "google_spend": 10.36,
    "google_clicks": 34.0,
    "google_conv": 0.0,
@@ -39340,6 +41611,10 @@
    "meta_spend": 14.97,
    "meta_clicks": 65.0,
    "meta_impr": 2538.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 80.0,
    "meta_value": 91.4,
    "google_spend": 22.51,
    "google_clicks": 62.0,
@@ -39362,6 +41637,9 @@
    "meta_spend": 10.97,
    "meta_clicks": 52.0,
    "meta_impr": 1748.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_vc": 56.0,
    "meta_value": 82.9,
    "google_spend": 22.44,
    "google_clicks": 51.0,
@@ -39400,6 +41678,10 @@
    "meta_spend": 20.73,
    "meta_clicks": 117.0,
    "meta_impr": 2607.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 13.0,
+   "meta_vc": 94.0,
    "meta_value": 23.9,
    "google_spend": 25.54,
    "google_clicks": 64.0,
@@ -39422,6 +41704,10 @@
    "meta_spend": 16.02,
    "meta_clicks": 74.0,
    "meta_impr": 2354.0,
+   "meta_conv": 2.0,
+   "meta_ic": 3.0,
+   "meta_atc": 9.0,
+   "meta_vc": 75.0,
    "meta_value": 81.8,
    "google_spend": 23.8,
    "google_clicks": 63.0,
@@ -39444,6 +41730,10 @@
    "meta_spend": 14.64,
    "meta_clicks": 98.0,
    "meta_impr": 2649.0,
+   "meta_conv": 2.0,
+   "meta_ic": 4.0,
+   "meta_atc": 14.0,
+   "meta_vc": 102.0,
    "meta_value": 184.65,
    "google_spend": 12.53,
    "google_clicks": 29.0,
@@ -39466,6 +41756,9 @@
    "meta_spend": 14.01,
    "meta_clicks": 126.0,
    "meta_impr": 2964.0,
+   "meta_ic": 3.0,
+   "meta_atc": 4.0,
+   "meta_vc": 123.0,
    "google_spend": 3.88,
    "google_clicks": 26.0,
    "google_conv": 0.0,
@@ -39482,6 +41775,9 @@
    "meta_spend": 11.14,
    "meta_clicks": 53.0,
    "meta_impr": 1827.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 51.0,
    "google_spend": 21.41,
    "google_clicks": 60.0,
    "google_conv": 0.0,
@@ -39506,6 +41802,10 @@
    "meta_spend": 9.93,
    "meta_clicks": 52.0,
    "meta_impr": 1966.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 59.0,
    "meta_value": 19.4,
    "google_spend": 12.04,
    "google_clicks": 36.0,
@@ -39531,6 +41831,9 @@
    "meta_spend": 11.01,
    "meta_clicks": 75.0,
    "meta_impr": 1946.0,
+   "meta_conv": 1.0,
+   "meta_atc": 4.0,
+   "meta_vc": 75.0,
    "meta_value": 36.5,
    "google_spend": 23.1,
    "google_clicks": 36.0,
@@ -39553,6 +41856,8 @@
    "meta_spend": 10.49,
    "meta_clicks": 50.0,
    "meta_impr": 1642.0,
+   "meta_atc": 8.0,
+   "meta_vc": 56.0,
    "google_spend": 45.7,
    "google_clicks": 27.0,
    "google_conv": 0.0,
@@ -39574,6 +41879,8 @@
    "meta_spend": 16.23,
    "meta_clicks": 75.0,
    "meta_impr": 2434.0,
+   "meta_atc": 5.0,
+   "meta_vc": 67.0,
    "google_spend": 21.61,
    "google_clicks": 75.0,
    "google_conv": 2.0,
@@ -39590,6 +41897,7 @@
    "meta_spend": 12.07,
    "meta_clicks": 51.0,
    "meta_impr": 1754.0,
+   "meta_vc": 44.0,
    "google_spend": 19.74,
    "google_clicks": 52.0,
    "google_conv": 0.0,
@@ -39611,6 +41919,8 @@
    "meta_spend": 11.54,
    "meta_clicks": 61.0,
    "meta_impr": 1728.0,
+   "meta_atc": 9.0,
+   "meta_vc": 60.0,
    "google_spend": 41.74,
    "google_clicks": 57.0,
    "google_conv": 2.0,
@@ -39632,6 +41942,10 @@
    "meta_spend": 12.53,
    "meta_clicks": 70.0,
    "meta_impr": 1963.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 1.0,
+   "meta_vc": 77.0,
    "meta_value": 169.0,
    "google_spend": 21.73,
    "google_clicks": 47.0,
@@ -39654,6 +41968,10 @@
    "meta_spend": 12.99,
    "meta_clicks": 61.0,
    "meta_impr": 1707.0,
+   "meta_conv": 1.0,
+   "meta_ic": 2.0,
+   "meta_atc": 11.0,
+   "meta_vc": 67.0,
    "meta_value": 156.0,
    "google_spend": 22.79,
    "google_clicks": 32.0,
@@ -39676,6 +41994,9 @@
    "meta_spend": 12.18,
    "meta_clicks": 46.0,
    "meta_impr": 1403.0,
+   "meta_ic": 1.0,
+   "meta_atc": 3.0,
+   "meta_vc": 45.0,
    "google_spend": 21.97,
    "google_clicks": 31.0,
    "google_conv": 1.0293,
@@ -39700,6 +42021,9 @@
    "meta_spend": 9.76,
    "meta_clicks": 60.0,
    "meta_impr": 1336.0,
+   "meta_ic": 2.0,
+   "meta_atc": 27.0,
+   "meta_vc": 78.0,
    "google_spend": 22.98,
    "google_clicks": 43.0,
    "google_conv": 1.0,
@@ -39724,6 +42048,10 @@
    "meta_spend": 16.74,
    "meta_clicks": 75.0,
    "meta_impr": 2198.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 47.0,
+   "meta_vc": 137.0,
    "meta_value": 29.9,
    "google_spend": 16.68,
    "google_clicks": 41.0,
@@ -39746,6 +42074,10 @@
    "meta_spend": 13.64,
    "meta_clicks": 85.0,
    "meta_impr": 2158.0,
+   "meta_conv": 1.0,
+   "meta_ic": 3.0,
+   "meta_atc": 4.0,
+   "meta_vc": 109.0,
    "meta_value": 75.9,
    "google_spend": 9.16,
    "google_clicks": 20.0,
@@ -39763,6 +42095,9 @@
    "meta_spend": 13.73,
    "meta_clicks": 78.0,
    "meta_impr": 2444.0,
+   "meta_ic": 1.0,
+   "meta_atc": 5.0,
+   "meta_vc": 95.0,
    "google_spend": 23.86,
    "google_clicks": 22.0,
    "google_conv": 0.0293,
@@ -39787,6 +42122,10 @@
    "meta_spend": 14.41,
    "meta_clicks": 80.0,
    "meta_impr": 1926.0,
+   "meta_conv": 1.0,
+   "meta_ic": 1.0,
+   "meta_atc": 6.0,
+   "meta_vc": 82.0,
    "meta_value": 153.0,
    "google_spend": 19.77,
    "google_clicks": 38.0,
@@ -39812,6 +42151,8 @@
    "meta_spend": 12.01,
    "meta_clicks": 79.0,
    "meta_impr": 2023.0,
+   "meta_atc": 2.0,
+   "meta_vc": 79.0,
    "google_spend": 19.04,
    "google_clicks": 32.0,
    "google_conv": 3.9707,
@@ -39836,6 +42177,9 @@
    "meta_spend": 16.65,
    "meta_clicks": 147.0,
    "meta_impr": 3110.0,
+   "meta_ic": 1.0,
+   "meta_atc": 7.0,
+   "meta_vc": 147.0,
    "google_spend": 20.98,
    "google_clicks": 26.0,
    "google_conv": 2.0,
@@ -39857,6 +42201,9 @@
    "meta_spend": 12.66,
    "meta_clicks": 84.0,
    "meta_impr": 1934.0,
+   "meta_ic": 1.0,
+   "meta_atc": 3.0,
+   "meta_vc": 89.0,
    "google_spend": 19.17,
    "google_clicks": 45.0,
    "google_conv": 0.0,
@@ -39878,6 +42225,10 @@
    "meta_spend": 17.26,
    "meta_clicks": 121.0,
    "meta_impr": 2389.0,
+   "meta_conv": 1.0,
+   "meta_ic": 4.0,
+   "meta_atc": 12.0,
+   "meta_vc": 143.0,
    "meta_value": 73.9,
    "google_spend": 19.4,
    "google_clicks": 17.0,
@@ -39900,6 +42251,8 @@
    "meta_spend": 12.07,
    "meta_clicks": 52.0,
    "meta_impr": 1749.0,
+   "meta_atc": 5.0,
+   "meta_vc": 58.0,
    "google_spend": 19.54,
    "google_clicks": 47.0,
    "google_conv": 1.0,
@@ -39916,6 +42269,8 @@
    "meta_spend": 15.11,
    "meta_clicks": 97.0,
    "meta_impr": 2285.0,
+   "meta_ic": 1.0,
+   "meta_vc": 84.0,
    "google_spend": 19.24,
    "google_clicks": 34.0,
    "google_conv": 0.0,
@@ -39932,6 +42287,9 @@
    "meta_spend": 12.48,
    "meta_clicks": 80.0,
    "meta_impr": 1844.0,
+   "meta_ic": 1.0,
+   "meta_atc": 2.0,
+   "meta_vc": 77.0,
    "google_spend": 22.01,
    "google_clicks": 23.0,
    "google_conv": 0.0,
@@ -39953,6 +42311,7 @@
    "meta_spend": 13.99,
    "meta_clicks": 62.0,
    "meta_impr": 1798.0,
+   "meta_vc": 71.0,
    "google_spend": 18.89,
    "google_clicks": 57.0,
    "google_conv": 2.0199,
@@ -39974,6 +42333,7 @@
    "meta_spend": 8.0,
    "meta_clicks": 53.0,
    "meta_impr": 1186.0,
+   "meta_vc": 68.0,
    "google_spend": 21.86,
    "google_clicks": 52.0,
    "google_conv": 1.0,
@@ -39987,6 +42347,10 @@
    "discounts": 0.0,
    "refunds": 0.0,
    "cogs": 0.0,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 15.0,
    "google_spend": 25.7,
    "google_clicks": 97.0,
    "google_conv": 1.0199,
@@ -40005,6 +42369,11 @@
    "shopify_payments_amount": 215.26,
    "shopify_payments_orders": 2.0,
    "sp_fees": 10.57,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_atc": 2.0,
+   "meta_vc": 9.0,
    "google_spend": 48.87,
    "google_clicks": 122.0,
    "google_conv": 1.0,
@@ -40026,6 +42395,10 @@
    "paypal_orders": 1.0,
    "sp_fees": 6.23,
    "paypal_fees": 2.15,
+   "meta_spend": 0.0,
+   "meta_clicks": 0.0,
+   "meta_impr": 0.0,
+   "meta_vc": 4.0,
    "google_spend": 32.5,
    "google_clicks": 44.0,
    "google_conv": 3.4801,
@@ -40269,11 +42642,24 @@
    "shopify_payments_orders": 2.0,
    "sp_fees": 3.16,
    "paypal_fees": 3.74,
-   "google_spend": 4.42,
-   "google_clicks": 18.0,
-   "google_conv": 2.0,
-   "google_value": 93.0,
-   "google_impr": 712.0
+   "google_spend": 40.83,
+   "google_clicks": 155.0,
+   "google_conv": 4.0,
+   "google_value": 192.0,
+   "google_impr": 10690.0
+  },
+  "2026-12-29": {
+   "orders": 0.0,
+   "gross": 0.0,
+   "shipping_charged": 0.0,
+   "discounts": 0.0,
+   "refunds": 0.0,
+   "cogs": 0.0,
+   "google_spend": 2.62,
+   "google_clicks": 12.0,
+   "google_conv": 0.0,
+   "google_value": 0.0,
+   "google_impr": 948.0
   }
  },
  "meta_campaigns": [
@@ -57463,10 +59849,18 @@
   {
    "d": "2026-12-28",
    "n": "Sales-Shopping-1",
-   "sp": 4.42,
-   "cl": 18,
-   "cv": 2.0,
-   "val": 93.0
+   "sp": 40.83,
+   "cl": 155,
+   "cv": 4.0,
+   "val": 192.0
+  },
+  {
+   "d": "2026-12-29",
+   "n": "Sales-Shopping-1",
+   "sp": 2.62,
+   "cl": 12,
+   "cv": 0.0,
+   "val": 0.0
   }
  ],
  "config": {
