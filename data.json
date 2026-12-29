@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 11:52",
+ "generated": "2026-12-29 17:48",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21627,6 +21627,74 @@
      12.9
     ]
    ]
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ES",
+   "g": 64.4,
+   "s": 5.9,
+   "k": 27.1,
+   "u": "112b53d7",
+   "r": 0,
+   "i": [
+    [
+     "Ajedrez Cl\u00e1sico, Printworks",
+     1,
+     65.0,
+     27.1
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ES",
+   "g": 73.9,
+   "s": 5.9,
+   "k": 28.0,
+   "u": "9bab15c9",
+   "r": 0,
+   "i": [
+    [
+     "Grifo de jard\u00edn con roseta Gentle Greige, LIVLIG",
+     2,
+     68.0,
+     28.0
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "c": "DE",
+   "g": 29.9,
+   "s": 9.9,
+   "k": 6.7,
+   "u": "7d9edf6c",
+   "r": 0,
+   "i": [
+    [
+     "Botella Poisson, C\u00f4t\u00e9 Table, 1,1 L, azul",
+     1,
+     20.0,
+     6.7
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "c": "PT",
+   "g": 28.9,
+   "s": 6.9,
+   "k": 9.46,
+   "u": "14b349dd",
+   "r": 0,
+   "i": [
+    [
+     "Puzle Frida Kahlo 500 piezas, Thames & Hudson",
+     1,
+     22.0,
+     9.46
+    ]
+   ]
   }
  ],
  "days": {
@@ -42649,12 +42717,17 @@
    "google_impr": 10690.0
   },
   "2026-12-29": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
-   "discounts": 0.0,
+   "orders": 4.0,
+   "gross": 197.1,
+   "tax": 34.1805,
+   "shipping_charged": 28.6,
+   "discounts": 6.5,
    "refunds": 0.0,
-   "cogs": 0.0,
+   "cogs": 71.26,
+   "repeat_orders": 0.0,
+   "shopify_payments_amount": 197.1,
+   "shopify_payments_orders": 4.0,
+   "sp_fees": 5.34,
    "google_spend": 2.62,
    "google_clicks": 12.0,
    "google_conv": 0.0,
@@ -59865,67 +59938,67 @@
  ],
  "stock": {
   "summary": {
-   "as_of": "2026-12-29 11:52",
+   "as_of": "2026-12-29 17:48",
    "window_start": "2025-12-29",
    "window_end": "2026-12-28",
    "active_products": 277,
    "active_variants": 289,
-   "total_units": 2576,
-   "current_stock_cost": 25731.56,
-   "current_stock_retail": 56693.0,
+   "total_units": 2571,
+   "current_stock_cost": 25660.3,
+   "current_stock_retail": 56518.0,
    "cogs_30d": 2452.16,
    "net_rev_30d": 4967.2,
    "eff_net_ratio": 0.8343,
-   "projected_30d_no_buy": 23279.4,
+   "projected_30d_no_buy": 23208.14,
    "baseline_target_stock": 26000.0,
-   "baseline_buy_budget": 2720.6,
+   "baseline_buy_budget": 2791.86,
    "lead_time_days": 25,
    "optimal_horizon_days": 90,
-   "optimal_buy_cost": 5996.84,
-   "optimal_buy_skus": 44,
-   "optimal_buy_units": 369,
-   "optimal_rev_unlock": 10184.63,
-   "optimal_gm_unlock": 4187.79,
+   "optimal_buy_cost": 6105.24,
+   "optimal_buy_skus": 45,
+   "optimal_buy_units": 373,
+   "optimal_rev_unlock": 10401.53,
+   "optimal_gm_unlock": 4296.29,
    "recommended_short_term_stock": 29300.0,
-   "baseline_covered_skus": 13,
+   "baseline_covered_skus": 14,
    "baseline_deferred_skus": 31,
-   "baseline_allocated_cost": 2720.46,
-   "baseline_rev_unlock": 4643.48,
-   "baseline_gm_unlock": 1923.02,
-   "excess_overstock_cost": 16561.86,
-   "liquidatable_30pct_cost": 4968.56,
-   "liquidatable_cash_net": 8694.98,
+   "baseline_allocated_cost": 2791.0,
+   "baseline_rev_unlock": 4785.31,
+   "baseline_gm_unlock": 1994.31,
+   "excess_overstock_cost": 16566.44,
+   "liquidatable_30pct_cost": 4969.93,
+   "liquidatable_cash_net": 8697.38,
    "structural_steady_stock": 24300.0,
    "buckets": {
     "overstock": {
-     "count": 105,
-     "units": 1164,
-     "cost": 10681.16,
-     "monthly_cogs_vel": 566.92
+     "count": 107,
+     "units": 1180,
+     "cost": 10802.16,
+     "monthly_cogs_vel": 581.84
     },
     "no_sales": {
-     "count": 71,
-     "units": 469,
-     "cost": 8146.89,
+     "count": 70,
+     "units": 463,
+     "cost": 8090.13,
      "monthly_cogs_vel": 0.0
     },
     "healthy": {
-     "count": 35,
-     "units": 615,
-     "cost": 3818.93,
-     "monthly_cogs_vel": 923.1
+     "count": 34,
+     "units": 609,
+     "cost": 3682.53,
+     "monthly_cogs_vel": 902.63
+    },
+    "soon": {
+     "count": 18,
+     "units": 74,
+     "cost": 760.81,
+     "monthly_cogs_vel": 558.31
     },
     "oos_demand": {
      "count": 14,
      "units": 0,
      "cost": 0.0,
      "monthly_cogs_vel": 993.28
-    },
-    "soon": {
-     "count": 17,
-     "units": 71,
-     "cost": 679.51,
-     "monthly_cogs_vel": 512.24
     },
     "critical": {
      "count": 10,
@@ -59934,18 +60007,18 @@
      "monthly_cogs_vel": 475.1
     },
     "new_launch": {
-     "count": 37,
-     "units": 219,
-     "cost": 2047.9,
+     "count": 36,
+     "units": 207,
+     "cost": 1967.5,
      "monthly_cogs_vel": 0.0
     }
    },
    "lost_365": {
     "impacted_skus": 83,
-    "lost_units": 162.5,
-    "lost_gross_eur": 5721.2,
-    "lost_net_eur": 4772.99,
-    "lost_margin_eur": 1984.34,
+    "lost_units": 162.9,
+    "lost_gross_eur": 5737.9,
+    "lost_net_eur": 4786.92,
+    "lost_margin_eur": 1991.36,
     "bis_365_total": 98,
     "by_month": {
      "2025-12": {
@@ -59974,18 +60047,18 @@
       "units": 13.2
      },
      "2026-05": {
-      "net": 172.92,
-      "gm": 88.16,
-      "units": 11.2
+      "net": 175.96,
+      "gm": 89.69,
+      "units": 11.3
      },
      "2026-06": {
-      "net": 526.79,
-      "gm": 255.78,
-      "units": 15.1
+      "net": 538.26,
+      "gm": 261.56,
+      "units": 15.4
      },
      "2026-07": {
-      "net": 223.79,
-      "gm": 106.09,
+      "net": 224.97,
+      "gm": 106.68,
       "units": 5.8
      },
      "2026-08": {
@@ -60323,29 +60396,29 @@
     "cr": "2024-09-19",
     "age": 831,
     "new": 0,
-    "q": 4,
+    "q": 3,
     "uc": 27.1,
     "pr": 65.0,
-    "sc": 108.4,
-    "sr": 260.0,
+    "sc": 81.3,
+    "sr": 195.0,
     "ps": 2,
-    "u30": 1,
-    "u90": 3,
-    "u365": 5,
-    "r365": 321.4,
-    "iv": 0.0155,
-    "dv": 0.0333,
-    "cd": 120.0,
-    "st": "healthy",
+    "u30": 2,
+    "u90": 4,
+    "u365": 6,
+    "r365": 379.9,
+    "iv": 0.0186,
+    "dv": 0.0567,
+    "cd": 52.9,
+    "st": "soon",
     "bis": 0,
     "bisa": 2,
     "ow": 7.0,
-    "lu": 0.8,
-    "lg": 52.0,
-    "ln": 43.38,
-    "lm": 21.7,
-    "psc": 1.039,
-    "ar": 0
+    "lu": 0.9,
+    "lg": 58.5,
+    "ln": 48.8,
+    "lm": 24.41,
+    "psc": 7.436,
+    "ar": 1
    },
    {
     "vid": "43378177966220",
@@ -67187,28 +67260,28 @@
     "cr": "2026-05-10",
     "age": 233,
     "new": 0,
-    "q": 11,
+    "q": 9,
     "uc": 14.0,
     "pr": 34.0,
-    "sc": 154.0,
-    "sr": 374.0,
+    "sc": 126.0,
+    "sr": 306.0,
     "ps": 4,
-    "u30": 0,
-    "u90": 10,
-    "u365": 17,
-    "r365": 542.91,
-    "iv": 0.0796,
-    "dv": 0.0954,
-    "cd": 115.3,
+    "u30": 2,
+    "u90": 12,
+    "u365": 19,
+    "r365": 610.91,
+    "iv": 0.089,
+    "dv": 0.1112,
+    "cd": 81.0,
     "st": "healthy",
     "bis": 5,
     "bisa": 5,
     "ow": 4.5,
-    "lu": 2.2,
-    "lg": 74.8,
-    "ln": 62.4,
-    "lm": 31.6,
-    "psc": 1.147,
+    "lu": 2.5,
+    "lg": 85.0,
+    "ln": 70.91,
+    "lm": 35.91,
+    "psc": 4.711,
     "ar": 0
    },
    {
@@ -67913,20 +67986,20 @@
     "cr": "2026-11-10",
     "age": 49,
     "new": 0,
-    "q": 6,
+    "q": 5,
     "uc": 9.46,
     "pr": 22.0,
-    "sc": 56.76,
-    "sr": 132.0,
+    "sc": 47.3,
+    "sr": 110.0,
     "ps": 4,
-    "u30": 0,
-    "u90": 0,
-    "u365": 0,
-    "r365": 0,
-    "iv": 0.0,
-    "dv": 0.0,
-    "cd": 9999.0,
-    "st": "no_sales",
+    "u30": 1,
+    "u90": 1,
+    "u365": 1,
+    "r365": 22.0,
+    "iv": 0.0204,
+    "dv": 0.0233,
+    "cd": 214.3,
+    "st": "overstock",
     "bis": 0,
     "bisa": 0,
     "ow": 0.5,
@@ -67934,7 +68007,7 @@
     "lg": 0.0,
     "ln": 0.0,
     "lm": 0.0,
-    "psc": 0.0,
+    "psc": 0.714,
     "ar": 0
    },
    {
@@ -69398,20 +69471,20 @@
     "cr": "2026-12-17",
     "age": 12,
     "new": 1,
-    "q": 12,
+    "q": 11,
     "uc": 6.7,
     "pr": 20.0,
-    "sc": 80.4,
-    "sr": 240.0,
+    "sc": 73.7,
+    "sr": 220.0,
     "ps": 4,
-    "u30": 0,
-    "u90": 0,
-    "u365": 0,
-    "r365": 0,
-    "iv": 0.0,
-    "dv": 0.0,
-    "cd": 9999.0,
-    "st": "new_launch",
+    "u30": 1,
+    "u90": 1,
+    "u365": 1,
+    "r365": 20.0,
+    "iv": 0.0714,
+    "dv": 0.0413,
+    "cd": 266.5,
+    "st": "overstock",
     "bis": 0,
     "bisa": 0,
     "ow": 0.5,
@@ -69419,7 +69492,7 @@
     "lg": 0.0,
     "ln": 0.0,
     "lm": 0.0,
-    "psc": 0.0,
+    "psc": 1.266,
     "ar": 0
    },
    {
