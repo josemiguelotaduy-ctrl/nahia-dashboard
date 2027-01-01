@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 10:37",
+ "generated": "2027-01-01 17:57",
  "start": "2022-08-01",
  "orders": [
   {
@@ -21999,6 +21999,29 @@
      29.96
     ]
    ]
+  },
+  {
+   "d": "2027-01-01",
+   "c": "GR",
+   "g": 210.4,
+   "s": 16.9,
+   "k": 82.0,
+   "u": "15acdac2",
+   "r": 0,
+   "i": [
+    [
+     "Tenedor peque\u00f1o Panda Bamboo, Sabre Paris",
+     5,
+     100.0,
+     38.5
+    ],
+    [
+     "Tenedor de mesa Panda Bamboo, Sabre Paris",
+     5,
+     115.0,
+     43.5
+    ]
+   ]
   }
  ],
  "days": {
@@ -43078,12 +43101,17 @@
    "google_impr": 3952.0
   },
   "2027-01-01": {
-   "orders": 0.0,
-   "gross": 0.0,
-   "shipping_charged": 0.0,
-   "discounts": 0.0,
+   "orders": 1.0,
+   "gross": 210.4,
+   "tax": 40.7226,
+   "shipping_charged": 16.9,
+   "discounts": 21.5,
    "refunds": 0.0,
-   "cogs": 0.0,
+   "cogs": 82.0,
+   "repeat_orders": 0.0,
+   "paypal_amount": 210.4,
+   "paypal_orders": 1.0,
+   "paypal_fees": 6.45,
    "google_spend": 0.68,
    "google_clicks": 4.0,
    "google_conv": 0.0,
@@ -60318,37 +60346,37 @@
  ],
  "stock": {
   "summary": {
-   "as_of": "2027-01-01 10:37",
+   "as_of": "2027-01-01 17:57",
    "window_start": "2026-01-01",
    "window_end": "2026-12-31",
-   "active_products": 277,
-   "active_variants": 289,
-   "total_units": 2516,
-   "current_stock_cost": 25434.16,
-   "current_stock_retail": 56061.0,
+   "active_products": 276,
+   "active_variants": 288,
+   "total_units": 2512,
+   "current_stock_cost": 25352.16,
+   "current_stock_retail": 56916.0,
    "cogs_30d": 2869.33,
    "net_rev_30d": 5820.8,
    "eff_net_ratio": 0.835,
-   "projected_30d_no_buy": 22564.83,
+   "projected_30d_no_buy": 22482.83,
    "baseline_target_stock": 26000.0,
-   "baseline_buy_budget": 3435.17,
+   "baseline_buy_budget": 3517.17,
    "lead_time_days": 25,
    "optimal_horizon_days": 90,
-   "optimal_buy_cost": 6680.5,
-   "optimal_buy_skus": 49,
-   "optimal_buy_units": 451,
-   "optimal_rev_unlock": 11409.87,
-   "optimal_gm_unlock": 4729.37,
+   "optimal_buy_cost": 6746.9,
+   "optimal_buy_skus": 48,
+   "optimal_buy_units": 463,
+   "optimal_rev_unlock": 11576.87,
+   "optimal_gm_unlock": 4829.97,
    "recommended_short_term_stock": 29200.0,
-   "baseline_covered_skus": 19,
+   "baseline_covered_skus": 18,
    "baseline_deferred_skus": 30,
-   "baseline_allocated_cost": 3422.24,
-   "baseline_rev_unlock": 6090.72,
-   "baseline_gm_unlock": 2668.48,
-   "excess_overstock_cost": 16386.77,
-   "liquidatable_30pct_cost": 4916.03,
-   "liquidatable_cash_net": 8603.05,
-   "structural_steady_stock": 24300.0,
+   "baseline_allocated_cost": 3483.54,
+   "baseline_rev_unlock": 6222.65,
+   "baseline_gm_unlock": 2739.11,
+   "excess_overstock_cost": 16156.87,
+   "liquidatable_30pct_cost": 4847.06,
+   "liquidatable_cash_net": 8482.36,
+   "structural_steady_stock": 24400.0,
    "buckets": {
     "overstock": {
      "count": 103,
@@ -60357,16 +60385,16 @@
      "monthly_cogs_vel": 673.78
     },
     "no_sales": {
-     "count": 70,
-     "units": 463,
-     "cost": 7994.45,
+     "count": 68,
+     "units": 436,
+     "cost": 7764.55,
      "monthly_cogs_vel": 0.0
     },
     "healthy": {
-     "count": 38,
-     "units": 460,
-     "cost": 3419.13,
-     "monthly_cogs_vel": 906.46
+     "count": 39,
+     "units": 477,
+     "cost": 3567.03,
+     "monthly_cogs_vel": 936.91
     },
     "critical": {
      "count": 14,
@@ -60381,24 +60409,24 @@
      "monthly_cogs_vel": 461.81
     },
     "oos_demand": {
-     "count": 15,
+     "count": 14,
      "units": 0,
      "cost": 0.0,
-     "monthly_cogs_vel": 1035.43
+     "monthly_cogs_vel": 1057.73
     },
     "new_launch": {
-     "count": 35,
-     "units": 195,
+     "count": 36,
+     "units": 201,
      "cost": 1887.1,
      "monthly_cogs_vel": 0.0
     }
    },
    "lost_365": {
-    "impacted_skus": 86,
-    "lost_units": 163.7,
-    "lost_gross_eur": 5704.1,
-    "lost_net_eur": 4763.12,
-    "lost_margin_eur": 1983.45,
+    "impacted_skus": 85,
+    "lost_units": 163.0,
+    "lost_gross_eur": 5695.7,
+    "lost_net_eur": 4756.11,
+    "lost_margin_eur": 1980.64,
     "bis_365_total": 96,
     "by_month": {
      "2026-01": {
@@ -60447,19 +60475,19 @@
       "units": 17.5
      },
      "2026-10": {
-      "net": 478.87,
-      "gm": 170.76,
-      "units": 7.3
+      "net": 477.16,
+      "gm": 170.07,
+      "units": 7.1
      },
      "2026-11": {
-      "net": 851.19,
-      "gm": 287.59,
-      "units": 19.7
+      "net": 848.34,
+      "gm": 286.45,
+      "units": 19.5
      },
      "2026-12": {
-      "net": 794.81,
-      "gm": 277.94,
-      "units": 18.2
+      "net": 792.53,
+      "gm": 277.02,
+      "units": 18.0
      }
     }
    }
@@ -61893,28 +61921,28 @@
     "cr": "2024-10-04",
     "age": 819,
     "new": 0,
-    "q": 22,
+    "q": 17,
     "uc": 8.7,
     "pr": 21.0,
-    "sc": 191.4,
-    "sr": 462.0,
+    "sc": 147.9,
+    "sr": 357.0,
     "ps": 6,
-    "u30": 0,
-    "u90": 0,
-    "u365": 0,
-    "r365": 0,
-    "iv": 0.0,
-    "dv": 0.0,
-    "cd": 9999.0,
-    "st": "no_sales",
+    "u30": 5,
+    "u90": 5,
+    "u365": 5,
+    "r365": 103.5,
+    "iv": 0.0183,
+    "dv": 0.1167,
+    "cd": 145.7,
+    "st": "healthy",
     "bis": 0,
     "bisa": 0,
     "ow": 0.5,
-    "lu": 0.0,
+    "lu": 0.12820512820512822,
     "lg": 0.0,
     "ln": 0.0,
     "lm": 0.0,
-    "psc": 0.0,
+    "psc": 1.079,
     "ar": 0
    },
    {
@@ -61926,20 +61954,20 @@
     "cr": "2024-10-08",
     "age": 815,
     "new": 0,
-    "q": 5,
+    "q": 0,
     "uc": 7.7,
     "pr": 18.0,
-    "sc": 38.5,
-    "sr": 90.0,
+    "sc": 0.0,
+    "sr": 0.0,
     "ps": 6,
-    "u30": 0,
-    "u90": 0,
-    "u365": 0,
-    "r365": 0,
-    "iv": 0.0,
-    "dv": 0.0,
-    "cd": 9999.0,
-    "st": "no_sales",
+    "u30": 5,
+    "u90": 5,
+    "u365": 5,
+    "r365": 90.0,
+    "iv": 0.0135,
+    "dv": 0.1667,
+    "cd": 0.0,
+    "st": "oos_demand",
     "bis": 0,
     "bisa": 0,
     "ow": 0.0,
@@ -61947,8 +61975,8 @@
     "lg": 0.0,
     "ln": 0.0,
     "lm": 0.0,
-    "psc": 0.0,
-    "ar": 0
+    "psc": 20.986,
+    "ar": 1
    },
    {
     "vid": "43428229841036",
@@ -63403,39 +63431,6 @@
     "ar": 0
    },
    {
-    "vid": "43481682018444",
-    "h": "desmaquillante-para-unas-100ml",
-    "t": "Desmaquillante Para U\u00f1as, 100ml",
-    "vn": "Manucurist",
-    "sku": "31502",
-    "cr": "2024-10-25",
-    "age": 798,
-    "new": 0,
-    "q": 0,
-    "uc": 7.0,
-    "pr": 14.0,
-    "sc": 0.0,
-    "sr": 0.0,
-    "ps": 4,
-    "u30": 0,
-    "u90": 0,
-    "u365": 2,
-    "r365": 11.9,
-    "iv": 0.007,
-    "dv": 0.007,
-    "cd": 0.0,
-    "st": "oos_demand",
-    "bis": 0,
-    "bisa": 0,
-    "ow": 11.5,
-    "lu": 0.6,
-    "lg": 8.4,
-    "ln": 7.01,
-    "lm": 2.81,
-    "psc": 5.553,
-    "ar": 1
-   },
-   {
     "vid": "43482741112972",
     "h": "jabon-de-lavanderia-para-ropa-deportiva-no-14-botella-1l-home-healthy-home",
     "t": "Jab\u00f3n de lavander\u00eda para ropa deportiva N\u00ba14, Botella 1L, HOME HEALTHY HOME",
@@ -63467,39 +63462,6 @@
     "lm": 0.0,
     "psc": 0.0,
     "ar": 0
-   },
-   {
-    "vid": "43482754842764",
-    "h": "jabon-de-lavanderia-para-seda-lana-y-plumon-no-13-botella-1l-home-healthy-home",
-    "t": "Jab\u00f3n de lavander\u00eda para seda, lana y plum\u00f3n N\u00ba13, Botella 1L, HOME HEALTHY HOME",
-    "vn": "Home Healthy Home",
-    "sku": "LV-13-R",
-    "cr": "2024-10-26",
-    "age": 797,
-    "new": 0,
-    "q": 0,
-    "uc": 22.1,
-    "pr": 34.0,
-    "sc": 0.0,
-    "sr": 0.0,
-    "ps": 2,
-    "u30": 0,
-    "u90": 2,
-    "u365": 2,
-    "r365": 66.06,
-    "iv": 0.0063,
-    "dv": 0.0222,
-    "cd": 0.0,
-    "st": "oos_demand",
-    "bis": 0,
-    "bisa": 0,
-    "ow": 7.5,
-    "lu": 0.3076923076923077,
-    "lg": 0.0,
-    "ln": 0.0,
-    "lm": 0.0,
-    "psc": 4.741,
-    "ar": 1
    },
    {
     "vid": "43482769457292",
@@ -70000,6 +69962,39 @@
     "ln": 0.0,
     "lm": 0.0,
     "psc": 1.341,
+    "ar": 0
+   },
+   {
+    "vid": "65282606039180",
+    "h": "juego-de-backgammon-lacado-printworks",
+    "t": "Juego de Backgammon lacado, Printworks",
+    "vn": "Printworks",
+    "sku": "PW00722",
+    "cr": "2026-12-30",
+    "age": 2,
+    "new": 1,
+    "q": 6,
+    "uc": 0.0,
+    "pr": 175.0,
+    "sc": 0.0,
+    "sr": 1050.0,
+    "ps": 4,
+    "u30": 0,
+    "u90": 0,
+    "u365": 0,
+    "r365": 0,
+    "iv": 0.0,
+    "dv": 0.0,
+    "cd": 9999.0,
+    "st": "new_launch",
+    "bis": 0,
+    "bisa": 0,
+    "ow": 0.5,
+    "lu": 0.0,
+    "lg": 0.0,
+    "ln": 0.0,
+    "lm": 0.0,
+    "psc": 0.0,
     "ar": 0
    }
   ]
